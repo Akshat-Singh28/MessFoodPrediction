@@ -1,0 +1,49 @@
+{
+  "dataset_status": "synthetic",
+  "residual_definition": "actual_consumed_kg - predicted_consumed_kg; positive means underprediction",
+  "mean_signed_error_kg": -2.102581043375299,
+  "mean_absolute_error_kg": 12.968958066235105,
+  "underprediction_count": 106,
+  "overprediction_count": 114,
+  "exact_prediction_count": 0,
+  "by_meal": [
+    {
+      "meal_period": "Breakfast",
+      "mae": 8.719435393133494,
+      "rmse": 10.481225874413989,
+      "r2": 0.8633957815098532
+    },
+    {
+      "meal_period": "Dinner",
+      "mae": 18.184695783472932,
+      "rmse": 21.883787551677642,
+      "r2": 0.8396546335268145
+    },
+    {
+      "meal_period": "Lunch",
+      "mae": 19.895906271652745,
+      "rmse": 24.46637464829748,
+      "r2": 0.8673321804159444
+    },
+    {
+      "meal_period": "Snacks",
+      "mae": 5.0757948166812445,
+      "rmse": 6.24027802944594,
+      "r2": 0.828127507291281
+    }
+  ],
+  "by_month": [
+    {
+      "month": "2025-11",
+      "mae": 12.33070071089889,
+      "rmse": 16.77523864706305,
+      "r2": 0.9711292761672132
+    },
+    {
+      "month": "2025-12",
+      "mae": 13.46309279294701,
+      "rmse": 18.057103866687815,
+      "r2": 0.9649499728515065
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+feature,importance,dataset_type,interpretation
+expected_students,0.9111108904676006,synthetic,"tree impurity importance; association only, not causation"
+meal_period_Breakfast,0.03900877044739903,synthetic,"tree impurity importance; association only, not causation"
+meal_period_Snacks,0.02395550306121074,synthetic,"tree impurity importance; association only, not causation"
+temperature_c,0.006265305563118465,synthetic,"tree impurity importance; association only, not causation"
+meal_period_Lunch,0.0054766249577243905,synthetic,"tree impurity importance; association only, not causation"
+meal_period_Dinner,0.005420892804699885,synthetic,"tree impurity importance; association only, not causation"
+month,0.0035421131256286958,synthetic,"tree impurity importance; association only, not causation"
+day_of_week,0.002913444585084935,synthetic,"tree impurity importance; association only, not causation"
+rainfall_mm,0.0021995615763288367,synthetic,"tree impurity importance; association only, not causation"
+exam_day,8.239334233645506e-05,synthetic,"tree impurity importance; association only, not causation"
+special_event,1.2284921978494576e-05,synthetic,"tree impurity importance; association only, not causation"
+holiday,1.22151468894095e-05,synthetic,"tree impurity importance; association only, not causation"

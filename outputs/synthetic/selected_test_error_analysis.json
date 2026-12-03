@@ -1,0 +1,139 @@
+{
+  "dataset_status": "synthetic",
+  "residual_definition": "actual_consumed_kg - predicted_consumed_kg; positive means underprediction",
+  "mean_signed_error_kg": 0.3770396722903796,
+  "mean_absolute_error_kg": 15.716548260887954,
+  "underprediction_count": 104,
+  "overprediction_count": 116,
+  "exact_prediction_count": 0,
+  "by_meal": [
+    {
+      "meal_period": "Breakfast",
+      "records": 55,
+      "within_training_range_records": 55,
+      "outside_training_range_records": 0,
+      "within_training_range_metrics": {
+        "mae": 11.019930083711882,
+        "rmse": 13.533678827007648,
+        "r2": 0.8959572121581653
+      },
+      "mae": 11.019930083711882,
+      "rmse": 13.533678827007648,
+      "r2": 0.8959572121581653
+    },
+    {
+      "meal_period": "Dinner",
+      "records": 55,
+      "within_training_range_records": 55,
+      "outside_training_range_records": 0,
+      "within_training_range_metrics": {
+        "mae": 21.17434049554024,
+        "rmse": 27.382400393831627,
+        "r2": 0.8693898445035909
+      },
+      "mae": 21.17434049554024,
+      "rmse": 27.382400393831627,
+      "r2": 0.8693898445035909
+    },
+    {
+      "meal_period": "Lunch",
+      "records": 55,
+      "within_training_range_records": 54,
+      "outside_training_range_records": 1,
+      "within_training_range_metrics": {
+        "mae": 24.591925965321327,
+        "rmse": 30.30997157185169,
+        "r2": 0.8853784351077773
+      },
+      "mae": 25.063084816915307,
+      "rmse": 30.795607218101754,
+      "r2": 0.8883567468211174
+    },
+    {
+      "meal_period": "Snacks",
+      "records": 55,
+      "within_training_range_records": 55,
+      "outside_training_range_records": 0,
+      "within_training_range_metrics": {
+        "mae": 5.608837647384387,
+        "rmse": 7.201785347159528,
+        "r2": 0.8669718511601572
+      },
+      "mae": 5.608837647384387,
+      "rmse": 7.201785347159528,
+      "r2": 0.8669718511601572
+    }
+  ],
+  "by_expected_students_band": [
+    {
+      "expected_students_band": "0-250",
+      "records": 25,
+      "within_training_range_records": 25,
+      "outside_training_range_records": 0,
+      "within_training_range_metrics": {
+        "mae": 4.036758083297932,
+        "rmse": 5.022511423597839,
+        "r2": 0.8808951033963841
+      },
+      "mae": 4.036758083297932,
+      "rmse": 5.022511423597839,
+      "r2": 0.8808951033963841
+    },
+    {
+      "expected_students_band": "251-500",
+      "records": 108,
+      "within_training_range_records": 108,
+      "outside_training_range_records": 0,
+      "within_training_range_metrics": {
+        "mae": 11.065416716481229,
+        "rmse": 14.479565902617129,
+        "r2": 0.9318700635314511
+      },
+      "mae": 11.065416716481229,
+      "rmse": 14.479565902617129,
+      "r2": 0.9318700635314511
+    },
+    {
+      "expected_students_band": "501-750",
+      "records": 67,
+      "within_training_range_records": 67,
+      "outside_training_range_records": 0,
+      "within_training_range_metrics": {
+        "mae": 21.408924312823252,
+        "rmse": 26.723810769260794,
+        "r2": 0.809779141424442
+      },
+      "mae": 21.408924312823252,
+      "rmse": 26.723810769260794,
+      "r2": 0.809779141424442
+    },
+    {
+      "expected_students_band": "751-1000",
+      "records": 20,
+      "within_training_range_records": 19,
+      "outside_training_range_records": 1,
+      "within_training_range_metrics": {
+        "mae": 35.61858253530424,
+        "rmse": 41.45521590775981,
+        "r2": 0.4075685032747174
+      },
+      "mae": 36.36293654868854,
+      "rmse": 41.95413303143684,
+      "r2": 0.45512088826906116
+    }
+  ],
+  "by_month": [
+    {
+      "month": "2025-11",
+      "mae": 16.83532064426572,
+      "rmse": 23.053789091134387,
+      "r2": 0.958100267975063
+    },
+    {
+      "month": "2025-12",
+      "mae": 14.850401899563229,
+      "rmse": 21.11865850076525,
+      "r2": 0.9668887194600415
+    }
+  ]
+}

@@ -1,0 +1,1461 @@
+date,meal_period,menu_category,expected_students,actual_students,exam_day,holiday,special_event,temperature_c,rainfall_mm,prepared_kg,consumed_kg,edible_leftover_kg,discarded_waste_kg,dataset_type
+2025-01-01,Breakfast,Continental,513,490,true,false,false,34.9,0.0,192.261965,171.935590,14.525110,5.801265,synthetic
+2025-01-01,Lunch,Rice-based,830,783,true,false,false,34.9,0.0,448.869787,382.641243,33.458828,32.769716,synthetic
+2025-01-01,Snacks,Savory,371,385,true,false,false,34.9,0.0,105.391745,91.293378,10.342172,3.756195,synthetic
+2025-01-01,Dinner,Rice-based,719,685,true,false,false,34.9,0.0,355.756792,301.316729,32.576065,21.863998,synthetic
+2025-01-02,Breakfast,Indian,287,281,false,false,false,35.4,19.9,99.305481,84.372879,10.177662,4.754940,synthetic
+2025-01-02,Lunch,North Indian,434,445,false,false,false,35.4,19.9,274.221079,233.346093,31.581947,9.293039,synthetic
+2025-01-02,Snacks,Savory,201,192,false,false,false,35.4,19.9,53.074093,45.405321,4.329400,3.339372,synthetic
+2025-01-02,Dinner,Rice-based,382,366,false,false,false,35.4,19.9,189.679750,167.286629,12.143285,10.249836,synthetic
+2025-01-03,Breakfast,Light,469,451,false,false,false,21.2,0.0,158.690910,141.100092,10.875342,6.715476,synthetic
+2025-01-03,Lunch,Rice-based,743,684,false,false,false,21.2,0.0,333.008791,301.096105,16.670240,15.242446,synthetic
+2025-01-03,Snacks,Beverage and snack,345,364,false,false,false,21.2,0.0,86.263290,78.596889,3.609202,4.057199,synthetic
+2025-01-03,Dinner,South Indian,663,601,false,false,false,21.2,0.0,345.059715,295.631230,25.549944,23.878541,synthetic
+2025-01-04,Breakfast,Indian,265,278,false,false,false,23.0,0.0,97.286803,81.478766,10.983024,4.825013,synthetic
+2025-01-04,Lunch,South Indian,399,425,false,false,false,23.0,0.0,230.249214,198.681183,20.517442,11.050589,synthetic
+2025-01-04,Snacks,Savory,182,193,false,false,false,23.0,0.0,48.297218,45.536719,1.520377,1.240122,synthetic
+2025-01-04,Dinner,Mixed,352,339,false,false,false,23.0,0.0,179.811695,158.952214,11.075731,9.783750,synthetic
+2025-01-05,Breakfast,Indian,363,397,false,false,false,33.5,0.0,153.964839,138.186074,10.739313,5.039452,synthetic
+2025-01-05,Lunch,South Indian,573,580,false,false,false,33.5,0.0,281.808807,255.581017,17.348804,8.878986,synthetic
+2025-01-05,Snacks,Savory,271,282,false,false,false,33.5,0.0,66.443528,56.463706,4.822722,5.157100,synthetic
+2025-01-05,Dinner,South Indian,511,525,false,false,false,33.5,0.0,280.644345,238.632555,25.435380,16.576410,synthetic
+2025-01-06,Breakfast,Indian,449,470,false,false,false,30.8,0.0,169.579619,152.431547,9.121135,8.026937,synthetic
+2025-01-06,Lunch,North Indian,692,737,false,false,false,30.8,0.0,390.523090,349.736747,29.174820,11.611523,synthetic
+2025-01-06,Snacks,Beverage and snack,330,313,false,false,false,30.8,0.0,76.572236,66.099868,5.999155,4.473213,synthetic
+2025-01-06,Dinner,South Indian,600,587,false,false,false,30.8,0.0,286.480933,240.334005,35.644231,10.502697,synthetic
+2025-01-07,Breakfast,Continental,590,616,false,false,false,29.4,0.0,214.336604,178.763733,16.089920,19.482951,synthetic
+2025-01-07,Lunch,South Indian,923,954,false,false,false,29.4,0.0,481.862353,451.610998,20.312587,9.938768,synthetic
+2025-01-07,Snacks,Fried,416,408,false,false,false,29.4,0.0,95.593224,88.145149,3.496788,3.951287,synthetic
+2025-01-07,Dinner,South Indian,816,751,false,false,false,29.4,0.0,348.232996,321.769787,14.515988,11.947221,synthetic
+2025-01-08,Breakfast,Indian,346,342,false,false,false,17.2,0.0,127.961337,108.191201,10.114930,9.655206,synthetic
+2025-01-08,Lunch,South Indian,534,514,false,false,false,17.2,0.0,290.640579,242.410485,34.374587,13.855507,synthetic
+2025-01-08,Snacks,Savory,253,245,false,false,false,17.2,0.0,59.097297,50.548585,5.861329,2.687383,synthetic
+2025-01-08,Dinner,South Indian,475,504,false,false,false,17.2,0.0,251.514872,232.264467,12.721599,6.528806,synthetic
+2025-01-09,Breakfast,Indian,395,392,false,false,false,25.1,0.0,150.490252,133.582687,11.332025,5.575540,synthetic
+2025-01-09,Lunch,North Indian,597,586,false,false,false,25.1,0.0,331.358620,302.738920,20.783885,7.835815,synthetic
+2025-01-09,Snacks,Savory,270,266,false,false,false,25.1,0.0,65.081561,56.504899,4.525121,4.051541,synthetic
+2025-01-09,Dinner,Mixed,521,495,false,false,false,25.1,0.0,261.802067,232.250996,21.310193,8.240878,synthetic
+2025-01-10,Breakfast,Indian,416,404,true,false,false,31.7,0.0,136.702304,118.793677,10.664716,7.243911,synthetic
+2025-01-10,Lunch,Rice-based,641,634,true,false,false,31.7,0.0,346.894088,317.557573,15.882659,13.453856,synthetic
+2025-01-10,Snacks,Fried,299,304,true,false,false,31.7,0.0,85.896523,73.045360,5.879940,6.971223,synthetic
+2025-01-10,Dinner,Mixed,563,567,true,false,false,31.7,0.0,281.349831,235.973393,31.962685,13.413753,synthetic
+2025-01-11,Breakfast,Light,421,395,false,false,false,26.5,0.7,147.727100,129.093392,13.000697,5.633011,synthetic
+2025-01-11,Lunch,Mixed,652,676,false,false,false,26.5,0.7,345.226773,306.956933,18.523197,19.746643,synthetic
+2025-01-11,Snacks,Savory,293,278,false,false,false,26.5,0.7,75.650903,65.362690,4.719735,5.568478,synthetic
+2025-01-11,Dinner,Mixed,543,572,false,false,false,26.5,0.7,295.198731,272.026399,16.987305,6.185027,synthetic
+2025-01-12,Breakfast,Continental,351,380,false,false,false,24.0,0.0,136.166982,116.406495,9.438182,10.322305,synthetic
+2025-01-12,Lunch,Mixed,535,515,false,false,false,24.0,0.0,320.666857,276.516819,34.046182,10.103856,synthetic
+2025-01-12,Snacks,Fried,247,241,false,false,false,24.0,0.0,63.706468,59.999585,2.216915,1.489968,synthetic
+2025-01-12,Dinner,Rice-based,485,504,false,false,false,24.0,0.0,250.849040,211.501403,28.343457,11.004180,synthetic
+2025-01-13,Breakfast,Continental,294,295,false,false,false,26.7,0.0,115.084700,101.052562,9.120188,4.911950,synthetic
+2025-01-13,Lunch,North Indian,455,478,false,false,false,26.7,0.0,292.157202,255.886531,26.344725,9.925946,synthetic
+2025-01-13,Snacks,Savory,199,194,false,false,false,26.7,0.0,47.339428,40.983504,3.823413,2.532511,synthetic
+2025-01-13,Dinner,Mixed,399,418,false,false,false,26.7,0.0,233.199144,203.909969,17.811053,11.478122,synthetic
+2025-01-14,Breakfast,Continental,473,429,false,false,false,32.8,0.0,149.350437,125.811631,11.814905,11.723901,synthetic
+2025-01-14,Lunch,Mixed,697,689,false,false,false,32.8,0.0,333.196572,310.017692,13.748105,9.430775,synthetic
+2025-01-14,Snacks,Fried,324,317,false,false,false,32.8,0.0,77.103005,64.866140,9.477103,2.759762,synthetic
+2025-01-14,Dinner,South Indian,619,643,false,false,false,32.8,0.0,324.103439,290.731980,19.498742,13.872717,synthetic
+2025-01-15,Breakfast,Continental,367,385,false,false,false,35.1,0.0,127.835166,117.504377,5.579912,4.750877,synthetic
+2025-01-15,Lunch,South Indian,580,603,false,false,false,35.1,0.0,316.337546,288.358922,13.416913,14.561711,synthetic
+2025-01-15,Snacks,Savory,264,273,false,false,false,35.1,0.0,70.561216,60.497164,5.088396,4.975656,synthetic
+2025-01-15,Dinner,Mixed,500,491,false,false,false,35.1,0.0,269.817640,226.598845,22.448216,20.770579,synthetic
+2025-01-16,Breakfast,Light,620,592,false,false,false,19.9,2.3,190.403555,170.030219,10.721149,9.652187,synthetic
+2025-01-16,Lunch,South Indian,949,883,false,false,false,19.9,2.3,439.649013,381.855134,42.585102,15.208777,synthetic
+2025-01-16,Snacks,Fried,427,431,false,false,false,19.9,2.3,112.577978,98.654328,7.547762,6.375888,synthetic
+2025-01-16,Dinner,Rice-based,814,767,false,false,false,19.9,2.3,370.508789,337.032815,18.743889,14.732085,synthetic
+2025-01-17,Breakfast,Continental,333,312,false,false,false,34.5,0.0,129.767845,108.212075,13.885091,7.670679,synthetic
+2025-01-17,Lunch,Rice-based,494,519,false,false,false,34.5,0.0,245.911791,226.490465,9.932885,9.488441,synthetic
+2025-01-17,Snacks,Beverage and snack,236,214,false,false,false,34.5,0.0,58.515167,49.512131,6.489193,2.513843,synthetic
+2025-01-17,Dinner,North Indian,443,407,false,false,false,34.5,0.0,186.530334,166.511027,13.512315,6.506992,synthetic
+2025-01-18,Breakfast,Light,355,359,false,false,false,18.3,0.0,134.577692,117.495969,9.509258,7.572465,synthetic
+2025-01-18,Lunch,South Indian,563,520,false,false,false,18.3,0.0,272.949039,229.814680,23.320476,19.813883,synthetic
+2025-01-18,Snacks,Beverage and snack,260,240,false,false,false,18.3,0.0,62.753417,52.621227,5.119305,5.012885,synthetic
+2025-01-18,Dinner,Mixed,486,451,false,false,false,18.3,0.0,207.777400,183.998435,12.614696,11.164269,synthetic
+2025-01-19,Breakfast,Indian,375,373,false,false,false,24.7,7.9,134.987267,126.429463,4.073830,4.483974,synthetic
+2025-01-19,Lunch,Mixed,569,602,false,false,false,24.7,7.9,353.392140,323.293216,13.850528,16.248396,synthetic
+2025-01-19,Snacks,Beverage and snack,263,265,false,false,false,24.7,7.9,63.861047,54.625750,4.622882,4.612415,synthetic
+2025-01-19,Dinner,North Indian,509,511,false,false,false,24.7,7.9,247.520477,213.960979,18.365540,15.193958,synthetic
+2025-01-20,Breakfast,Continental,449,456,false,false,false,32.8,0.0,142.374138,132.505174,6.436827,3.432137,synthetic
+2025-01-20,Lunch,South Indian,697,699,false,false,false,32.8,0.0,450.682855,375.654360,44.628829,30.399666,synthetic
+2025-01-20,Snacks,Beverage and snack,322,318,false,false,false,32.8,0.0,88.457635,76.692228,8.419027,3.346380,synthetic
+2025-01-20,Dinner,North Indian,607,630,false,false,false,32.8,0.0,361.160536,301.215606,46.157158,13.787772,synthetic
+2025-01-21,Breakfast,Light,598,542,false,false,false,31.0,0.0,187.883320,167.170103,9.787959,10.925258,synthetic
+2025-01-21,Lunch,Mixed,905,842,false,false,false,31.0,0.0,486.242357,444.067927,25.368652,16.805778,synthetic
+2025-01-21,Snacks,Savory,416,436,false,false,false,31.0,0.0,117.445590,103.398781,7.882373,6.164436,synthetic
+2025-01-21,Dinner,South Indian,828,770,false,false,false,31.0,0.0,403.627586,360.741761,29.370855,13.514970,synthetic
+2025-01-22,Breakfast,Light,316,324,true,false,false,22.1,0.0,124.863865,114.972812,5.639229,4.251824,synthetic
+2025-01-22,Lunch,South Indian,472,461,true,false,false,22.1,0.0,254.542458,230.316463,18.591703,5.634292,synthetic
+2025-01-22,Snacks,Beverage and snack,224,233,true,false,false,22.1,0.0,48.215644,45.431988,1.461562,1.322094,synthetic
+2025-01-22,Dinner,North Indian,410,452,true,false,false,22.1,0.0,255.580396,231.243646,15.886507,8.450243,synthetic
+2025-01-23,Breakfast,Light,492,455,false,false,false,24.3,0.0,165.450597,149.390404,11.051075,5.009118,synthetic
+2025-01-23,Lunch,South Indian,760,726,false,false,false,24.3,0.0,388.111247,353.541589,25.410966,9.158692,synthetic
+2025-01-23,Snacks,Beverage and snack,343,315,false,false,false,24.3,0.0,81.936488,76.101270,4.005772,1.829446,synthetic
+2025-01-23,Dinner,Mixed,665,667,false,false,false,24.3,0.0,316.139595,295.196773,15.307559,5.635263,synthetic
+2025-01-24,Breakfast,Light,375,367,false,false,false,22.4,0.0,132.781565,124.692795,5.692537,2.396233,synthetic
+2025-01-24,Lunch,North Indian,575,527,false,false,false,22.4,0.0,260.804015,236.923147,15.701316,8.179552,synthetic
+2025-01-24,Snacks,Fried,265,274,false,false,false,22.4,0.0,74.307984,64.645139,5.326628,4.336217,synthetic
+2025-01-24,Dinner,North Indian,517,490,false,false,false,22.4,0.0,264.366944,233.534866,15.436415,15.395663,synthetic
+2025-01-25,Breakfast,Indian,235,221,false,false,false,35.8,22.7,86.244910,73.355053,5.948496,6.941361,synthetic
+2025-01-25,Lunch,Rice-based,378,367,false,false,false,35.8,22.7,221.697692,187.995639,15.593271,18.108782,synthetic
+2025-01-25,Snacks,Beverage and snack,167,176,false,false,false,35.8,22.7,46.041812,39.746091,3.698115,2.597606,synthetic
+2025-01-25,Dinner,South Indian,323,324,false,false,false,35.8,22.7,143.024905,126.168060,7.724069,9.132776,synthetic
+2025-01-26,Breakfast,Light,318,315,false,false,false,26.5,0.0,124.539872,104.893866,13.162967,6.483039,synthetic
+2025-01-26,Lunch,Mixed,510,468,false,false,false,26.5,0.0,253.275028,231.770072,14.001565,7.503391,synthetic
+2025-01-26,Snacks,Savory,238,243,false,false,false,26.5,0.0,59.141926,52.565944,4.656057,1.919925,synthetic
+2025-01-26,Dinner,South Indian,432,436,false,false,false,26.5,0.0,205.073786,189.511303,7.720840,7.841643,synthetic
+2025-01-27,Breakfast,Indian,61,64,false,true,false,27.1,5.7,26.009803,22.612314,2.319031,1.078458,synthetic
+2025-01-27,Lunch,Mixed,98,100,false,true,false,27.1,5.7,50.253805,45.411060,2.482378,2.360367,synthetic
+2025-01-27,Snacks,Beverage and snack,44,45,false,true,false,27.1,5.7,11.625967,10.352015,0.976054,0.297898,synthetic
+2025-01-27,Dinner,North Indian,86,92,false,true,false,27.1,5.7,46.609082,41.543598,2.414926,2.650558,synthetic
+2025-01-28,Breakfast,Light,325,309,false,false,false,33.3,0.0,93.922079,87.968531,2.998589,2.954959,synthetic
+2025-01-28,Lunch,Rice-based,500,509,false,false,false,33.3,0.0,286.791300,241.545061,32.874808,12.371431,synthetic
+2025-01-28,Snacks,Beverage and snack,226,221,false,false,false,33.3,0.0,48.872891,43.895294,3.809408,1.168189,synthetic
+2025-01-28,Dinner,Mixed,421,401,false,false,false,33.3,0.0,196.934825,173.526862,12.513196,10.894767,synthetic
+2025-01-29,Breakfast,Light,354,383,false,false,false,21.6,0.0,130.777086,110.801750,14.064248,5.911088,synthetic
+2025-01-29,Lunch,Rice-based,551,531,false,false,false,21.6,0.0,309.108072,270.224887,20.817538,18.065647,synthetic
+2025-01-29,Snacks,Savory,259,242,false,false,false,21.6,0.0,54.227509,47.852067,3.894013,2.481429,synthetic
+2025-01-29,Dinner,Mixed,489,503,false,false,false,21.6,0.0,275.334997,252.645880,11.673564,11.015553,synthetic
+2025-01-30,Breakfast,Continental,554,605,false,false,false,19.0,0.0,204.582822,181.427323,12.658803,10.496696,synthetic
+2025-01-30,Lunch,Mixed,866,819,false,false,false,19.0,0.0,477.330834,419.996120,39.117237,18.217477,synthetic
+2025-01-30,Snacks,Beverage and snack,395,381,false,false,false,19.0,0.0,102.460245,92.390079,5.733420,4.336746,synthetic
+2025-01-30,Dinner,Rice-based,783,822,false,false,false,19.0,0.0,363.257008,338.865099,12.344125,12.047784,synthetic
+2025-01-31,Breakfast,Indian,379,373,false,false,false,19.5,0.0,125.843574,115.136456,7.317720,3.389398,synthetic
+2025-01-31,Lunch,Mixed,591,554,false,false,false,19.5,0.0,345.013427,294.818601,35.972646,14.222180,synthetic
+2025-01-31,Snacks,Fried,260,254,false,false,false,19.5,0.0,66.804844,58.738253,4.303731,3.762860,synthetic
+2025-01-31,Dinner,South Indian,500,498,false,false,false,19.5,0.0,259.375807,227.749469,20.610376,11.015962,synthetic
+2025-02-01,Breakfast,Light,578,574,false,false,true,34.6,0.0,234.963258,203.303620,24.114020,7.545618,synthetic
+2025-02-01,Lunch,South Indian,881,871,false,false,true,34.6,0.0,464.674245,430.459794,21.454260,12.760191,synthetic
+2025-02-01,Snacks,Fried,410,383,false,false,true,34.6,0.0,111.876281,95.348320,11.715877,4.812084,synthetic
+2025-02-01,Dinner,Rice-based,786,789,false,false,true,34.6,0.0,412.386636,363.051007,30.989813,18.345816,synthetic
+2025-02-02,Breakfast,Indian,283,305,false,false,false,21.5,0.0,123.391313,106.068020,9.397570,7.925723,synthetic
+2025-02-02,Lunch,North Indian,438,485,false,false,false,21.5,0.0,274.509137,249.714672,12.490571,12.303894,synthetic
+2025-02-02,Snacks,Savory,211,216,false,false,false,21.5,0.0,45.853795,43.082247,2.152222,0.619326,synthetic
+2025-02-02,Dinner,Rice-based,388,409,false,false,false,21.5,0.0,219.742321,188.061616,15.585020,16.095685,synthetic
+2025-02-03,Breakfast,Indian,548,529,false,false,false,20.6,0.0,208.904750,180.120877,14.175001,14.608872,synthetic
+2025-02-03,Lunch,North Indian,852,817,false,false,false,20.6,0.0,450.930170,396.497936,33.826325,20.605909,synthetic
+2025-02-03,Snacks,Fried,388,395,false,false,false,20.6,0.0,100.982531,92.058034,6.940495,1.984002,synthetic
+2025-02-03,Dinner,Rice-based,752,715,false,false,false,20.6,0.0,392.857389,334.387417,40.800632,17.669340,synthetic
+2025-02-04,Breakfast,Light,452,444,true,false,false,23.7,0.0,181.649767,152.656858,19.839628,9.153281,synthetic
+2025-02-04,Lunch,South Indian,696,709,true,false,false,23.7,0.0,389.528523,328.795413,37.682557,23.050553,synthetic
+2025-02-04,Snacks,Fried,328,301,true,false,false,23.7,0.0,85.176148,75.411501,6.903175,2.861472,synthetic
+2025-02-04,Dinner,Rice-based,619,611,true,false,false,23.7,0.0,320.887707,270.036847,31.002763,19.848097,synthetic
+2025-02-05,Breakfast,Indian,528,522,false,false,false,21.5,0.0,203.935733,185.930033,9.181500,8.824200,synthetic
+2025-02-05,Lunch,Mixed,830,793,false,false,false,21.5,0.0,425.536810,369.438383,36.966222,19.132205,synthetic
+2025-02-05,Snacks,Savory,386,412,false,false,false,21.5,0.0,103.217986,89.545027,6.703351,6.969608,synthetic
+2025-02-05,Dinner,Mixed,731,767,false,false,false,21.5,0.0,424.197792,379.542644,27.752594,16.902554,synthetic
+2025-02-06,Breakfast,Continental,393,407,false,false,false,24.9,10.5,165.197441,145.331043,10.874288,8.992110,synthetic
+2025-02-06,Lunch,Rice-based,594,578,false,false,false,24.9,10.5,315.279238,277.313596,25.759717,12.205925,synthetic
+2025-02-06,Snacks,Savory,276,293,false,false,false,24.9,10.5,83.300169,71.676373,8.671145,2.952651,synthetic
+2025-02-06,Dinner,North Indian,515,482,false,false,false,24.9,10.5,243.905981,205.581279,26.444693,11.880009,synthetic
+2025-02-07,Breakfast,Continental,285,271,false,false,false,17.3,0.0,99.188618,84.351660,10.750679,4.086279,synthetic
+2025-02-07,Lunch,Rice-based,461,432,false,false,false,17.3,0.0,271.523376,228.904752,27.861254,14.757370,synthetic
+2025-02-07,Snacks,Fried,210,218,false,false,false,17.3,0.0,49.897972,44.642872,2.877919,2.377181,synthetic
+2025-02-07,Dinner,Mixed,392,411,false,false,false,17.3,0.0,217.521701,188.226612,15.932071,13.363018,synthetic
+2025-02-08,Breakfast,Continental,309,292,false,false,false,32.0,0.0,114.689816,101.443956,9.703861,3.541999,synthetic
+2025-02-08,Lunch,Mixed,485,513,false,false,false,32.0,0.0,334.289958,284.775593,29.529854,19.984511,synthetic
+2025-02-08,Snacks,Savory,220,236,false,false,false,32.0,0.0,63.068092,56.682419,4.672314,1.713359,synthetic
+2025-02-08,Dinner,Mixed,429,405,false,false,false,32.0,0.0,239.144633,203.565254,26.276692,9.302687,synthetic
+2025-02-09,Breakfast,Light,516,477,false,false,false,22.5,0.0,161.621817,143.225337,8.740574,9.655906,synthetic
+2025-02-09,Lunch,South Indian,801,837,false,false,false,22.5,0.0,407.100783,375.055925,22.595825,9.449033,synthetic
+2025-02-09,Snacks,Beverage and snack,380,382,false,false,false,22.5,0.0,93.696133,81.927772,8.921934,2.846427,synthetic
+2025-02-09,Dinner,Rice-based,717,688,false,false,false,22.5,0.0,309.111135,289.015896,13.193112,6.902127,synthetic
+2025-02-10,Breakfast,Light,579,549,false,false,false,28.7,0.0,204.495143,170.742982,24.613484,9.138677,synthetic
+2025-02-10,Lunch,North Indian,902,850,false,false,false,28.7,0.0,440.146388,377.132912,48.014760,14.998716,synthetic
+2025-02-10,Snacks,Savory,407,411,false,false,false,28.7,0.0,107.100342,90.095388,11.829416,5.175538,synthetic
+2025-02-10,Dinner,North Indian,776,781,false,false,false,28.7,0.0,373.135709,328.340004,21.059915,23.735790,synthetic
+2025-02-11,Breakfast,Light,514,498,false,false,false,27.8,0.0,160.570595,142.388240,11.697350,6.485005,synthetic
+2025-02-11,Lunch,Rice-based,795,782,false,false,false,27.8,0.0,447.419166,393.118014,40.042786,14.258366,synthetic
+2025-02-11,Snacks,Fried,372,389,false,false,false,27.8,0.0,93.966663,79.352925,8.386503,6.227235,synthetic
+2025-02-11,Dinner,South Indian,708,661,false,false,false,27.8,0.0,334.664275,299.004777,20.569251,15.090247,synthetic
+2025-02-12,Breakfast,Indian,457,476,false,false,false,27.3,0.0,171.800904,149.782484,12.213569,9.804851,synthetic
+2025-02-12,Lunch,South Indian,704,742,false,false,false,27.3,0.0,373.837511,337.206359,25.388254,11.242898,synthetic
+2025-02-12,Snacks,Savory,334,317,false,false,false,27.3,0.0,84.153026,73.851444,6.827421,3.474161,synthetic
+2025-02-12,Dinner,Rice-based,632,583,false,false,false,27.3,0.0,270.496398,250.799453,11.523260,8.173685,synthetic
+2025-02-13,Breakfast,Indian,553,516,false,false,false,18.0,0.0,192.767183,164.115796,16.121714,12.529673,synthetic
+2025-02-13,Lunch,Rice-based,836,781,false,false,false,18.0,0.0,402.359014,359.288341,32.821169,10.249504,synthetic
+2025-02-13,Snacks,Savory,395,409,false,false,false,18.0,0.0,108.747664,96.691826,7.397686,4.658152,synthetic
+2025-02-13,Dinner,Rice-based,720,671,false,false,false,18.0,0.0,318.854725,286.280847,16.614338,15.959540,synthetic
+2025-02-14,Breakfast,Light,341,346,false,false,false,18.9,0.0,116.796091,109.820875,3.318481,3.656735,synthetic
+2025-02-14,Lunch,Mixed,525,473,false,false,false,18.9,0.0,238.701596,214.627936,15.641474,8.432186,synthetic
+2025-02-14,Snacks,Beverage and snack,232,254,false,false,false,18.9,0.0,57.136836,50.648322,4.357155,2.131359,synthetic
+2025-02-14,Dinner,South Indian,441,414,false,false,false,18.9,0.0,205.875375,173.883233,16.404533,15.587609,synthetic
+2025-02-15,Breakfast,Light,447,427,false,false,false,24.2,0.0,143.918644,122.829710,13.353382,7.735552,synthetic
+2025-02-15,Lunch,South Indian,687,728,false,false,false,24.2,0.0,359.089646,311.092979,33.840490,14.156177,synthetic
+2025-02-15,Snacks,Savory,315,326,false,false,false,24.2,0.0,76.540062,65.455787,6.773231,4.311044,synthetic
+2025-02-15,Dinner,South Indian,610,572,false,false,false,24.2,0.0,287.252367,257.587145,18.041417,11.623805,synthetic
+2025-02-16,Breakfast,Continental,449,471,false,false,false,31.9,0.0,174.420332,159.077626,10.882850,4.459856,synthetic
+2025-02-16,Lunch,Rice-based,696,689,false,false,false,31.9,0.0,398.300280,341.786469,39.012132,17.501679,synthetic
+2025-02-16,Snacks,Fried,308,325,false,false,false,31.9,0.0,83.640279,76.830858,4.583259,2.226162,synthetic
+2025-02-16,Dinner,South Indian,583,607,false,false,false,31.9,0.0,287.932485,247.882908,20.843503,19.206074,synthetic
+2025-02-17,Breakfast,Continental,418,379,false,false,false,28.8,0.0,145.038677,135.650246,5.755141,3.633290,synthetic
+2025-02-17,Lunch,Rice-based,614,623,false,false,false,28.8,0.0,394.727830,329.146080,40.391886,25.189864,synthetic
+2025-02-17,Snacks,Savory,292,272,false,false,false,28.8,0.0,63.907744,59.183564,2.609197,2.114983,synthetic
+2025-02-17,Dinner,Rice-based,546,521,false,false,false,28.8,0.0,276.085995,239.347792,26.344044,10.394159,synthetic
+2025-02-18,Breakfast,Indian,441,488,false,false,false,21.4,0.0,184.456438,171.581610,6.923702,5.951126,synthetic
+2025-02-18,Lunch,North Indian,685,679,false,false,false,21.4,0.0,425.579653,372.506894,38.582007,14.490752,synthetic
+2025-02-18,Snacks,Fried,326,339,false,false,false,21.4,0.0,84.559634,78.046325,2.997321,3.515988,synthetic
+2025-02-18,Dinner,Rice-based,620,609,false,false,false,21.4,0.0,272.100245,249.323662,10.697997,12.078586,synthetic
+2025-02-19,Breakfast,Continental,567,578,false,false,false,32.2,0.0,191.098569,168.166531,16.021371,6.910667,synthetic
+2025-02-19,Lunch,Rice-based,886,898,false,false,false,32.2,0.0,564.736508,472.919434,58.751234,33.065840,synthetic
+2025-02-19,Snacks,Beverage and snack,396,398,false,false,false,32.2,0.0,103.434055,87.961734,10.692401,4.779920,synthetic
+2025-02-19,Dinner,South Indian,757,752,false,false,false,32.2,0.0,437.329529,365.672912,55.808473,15.848144,synthetic
+2025-02-20,Breakfast,Indian,293,303,false,false,false,33.6,0.0,117.517633,107.293272,7.158819,3.065542,synthetic
+2025-02-20,Lunch,Mixed,448,466,false,false,false,33.6,0.0,245.162387,216.122194,18.980934,10.059259,synthetic
+2025-02-20,Snacks,Beverage and snack,201,208,false,false,false,33.6,0.0,51.849765,45.832482,4.431544,1.585739,synthetic
+2025-02-20,Dinner,South Indian,388,374,false,false,false,33.6,0.0,175.544872,152.231599,16.672034,6.641239,synthetic
+2025-02-21,Breakfast,Indian,487,497,false,false,false,24.0,19.6,162.563809,144.117330,9.638441,8.808038,synthetic
+2025-02-21,Lunch,Rice-based,767,746,false,false,false,24.0,19.6,449.505606,394.929302,33.419885,21.156419,synthetic
+2025-02-21,Snacks,Fried,364,330,false,false,false,24.0,19.6,82.096253,70.523654,7.160326,4.412273,synthetic
+2025-02-21,Dinner,North Indian,670,653,false,false,false,24.0,19.6,303.140374,276.145222,13.071468,13.923684,synthetic
+2025-02-22,Breakfast,Continental,355,378,false,false,false,19.9,0.0,134.135795,117.973462,11.497932,4.664401,synthetic
+2025-02-22,Lunch,Rice-based,554,541,false,false,false,19.9,0.0,305.684550,272.045762,15.297333,18.341455,synthetic
+2025-02-22,Snacks,Savory,258,271,false,false,false,19.9,0.0,75.603915,64.525411,6.805980,4.272524,synthetic
+2025-02-22,Dinner,Rice-based,480,454,false,false,false,19.9,0.0,213.596966,180.362013,25.094037,8.140916,synthetic
+2025-02-23,Breakfast,Indian,95,100,false,true,false,28.6,18.7,41.213303,35.579886,4.269320,1.364097,synthetic
+2025-02-23,Lunch,South Indian,145,138,false,true,false,28.6,18.7,72.857887,62.918613,5.962412,3.976862,synthetic
+2025-02-23,Snacks,Savory,67,64,false,true,false,28.6,18.7,16.513556,14.603100,1.193703,0.716753,synthetic
+2025-02-23,Dinner,Rice-based,126,130,false,true,false,28.6,18.7,67.673182,57.416448,7.768487,2.488247,synthetic
+2025-02-24,Breakfast,Indian,507,527,false,false,false,25.3,0.0,167.298149,156.417875,5.532705,5.347569,synthetic
+2025-02-24,Lunch,North Indian,764,782,false,false,false,25.3,0.0,407.169783,357.188523,29.640566,20.340694,synthetic
+2025-02-24,Snacks,Fried,358,379,false,false,false,25.3,0.0,87.292512,81.344517,3.728563,2.219432,synthetic
+2025-02-24,Dinner,South Indian,653,698,false,false,false,25.3,0.0,381.102021,341.087725,21.591542,18.422754,synthetic
+2025-02-25,Breakfast,Continental,406,385,false,false,false,21.6,9.9,133.835161,116.690403,11.150688,5.994070,synthetic
+2025-02-25,Lunch,North Indian,614,634,false,false,false,21.6,9.9,321.425793,285.465456,20.024243,15.936094,synthetic
+2025-02-25,Snacks,Beverage and snack,285,299,false,false,false,21.6,9.9,78.945041,67.389399,8.477411,3.078231,synthetic
+2025-02-25,Dinner,Rice-based,543,559,false,false,false,21.6,9.9,274.436921,236.362210,23.777527,14.297184,synthetic
+2025-02-26,Breakfast,Continental,590,620,false,false,false,21.2,12.2,225.258582,190.488358,15.823969,18.946255,synthetic
+2025-02-26,Lunch,South Indian,942,857,false,false,false,21.2,12.2,465.305482,425.840234,20.159535,19.305713,synthetic
+2025-02-26,Snacks,Savory,428,411,false,false,false,21.2,12.2,117.287740,101.230890,12.115336,3.941514,synthetic
+2025-02-26,Dinner,Rice-based,847,795,false,false,false,21.2,12.2,387.830367,350.949908,19.128439,17.752020,synthetic
+2025-02-27,Breakfast,Continental,510,472,false,false,false,20.4,0.0,167.163072,156.021419,8.010129,3.131524,synthetic
+2025-02-27,Lunch,South Indian,770,706,false,false,false,20.4,0.0,380.382370,351.529190,19.121887,9.731293,synthetic
+2025-02-27,Snacks,Savory,352,371,false,false,false,20.4,0.0,91.808252,78.220125,6.275562,7.312565,synthetic
+2025-02-27,Dinner,South Indian,684,709,false,false,false,20.4,0.0,327.888292,281.135768,24.662275,22.090249,synthetic
+2025-02-28,Breakfast,Light,515,513,false,false,false,17.6,0.0,166.755495,154.348975,8.922031,3.484489,synthetic
+2025-02-28,Lunch,South Indian,829,791,false,false,false,17.6,0.0,401.265490,336.844419,43.868791,20.552280,synthetic
+2025-02-28,Snacks,Fried,372,380,false,false,false,17.6,0.0,90.500368,82.795402,5.901490,1.803476,synthetic
+2025-02-28,Dinner,South Indian,696,753,false,false,false,17.6,0.0,351.006756,301.414971,28.058969,21.532816,synthetic
+2025-03-01,Breakfast,Light,500,511,false,false,false,26.3,0.0,170.530221,154.338806,7.300764,8.890651,synthetic
+2025-03-01,Lunch,Rice-based,752,827,false,false,false,26.3,0.0,411.411332,353.412209,34.135637,23.863486,synthetic
+2025-03-01,Snacks,Beverage and snack,347,367,false,false,false,26.3,0.0,103.504830,88.795038,11.405651,3.304141,synthetic
+2025-03-01,Dinner,Rice-based,691,720,false,false,false,26.3,0.0,381.411149,346.550556,19.627514,15.233079,synthetic
+2025-03-02,Breakfast,Indian,252,270,false,false,false,17.0,15.4,100.639933,86.659964,10.174608,3.805361,synthetic
+2025-03-02,Lunch,South Indian,394,403,false,false,false,17.0,15.4,246.911684,216.218940,22.316105,8.376639,synthetic
+2025-03-02,Snacks,Beverage and snack,184,191,false,false,false,17.0,15.4,42.002998,37.860802,2.188975,1.953221,synthetic
+2025-03-02,Dinner,North Indian,351,371,false,false,false,17.0,15.4,200.237574,176.998065,17.485501,5.754008,synthetic
+2025-03-03,Breakfast,Light,579,560,false,false,false,22.8,0.0,233.272382,198.561547,21.583553,13.127282,synthetic
+2025-03-03,Lunch,South Indian,870,835,false,false,false,22.8,0.0,428.041456,368.542833,28.521427,30.977196,synthetic
+2025-03-03,Snacks,Beverage and snack,425,426,false,false,false,22.8,0.0,113.972209,102.043251,7.603973,4.324985,synthetic
+2025-03-03,Dinner,Rice-based,802,806,false,false,false,22.8,0.0,429.864623,363.097043,33.913914,32.853666,synthetic
+2025-03-04,Breakfast,Indian,492,514,false,false,false,23.9,4.8,181.697231,155.003380,17.868715,8.825136,synthetic
+2025-03-04,Lunch,Rice-based,792,755,false,false,false,23.9,4.8,441.946457,375.166542,40.861796,25.918119,synthetic
+2025-03-04,Snacks,Savory,352,336,false,false,false,23.9,4.8,73.756531,66.735476,4.669720,2.351335,synthetic
+2025-03-04,Dinner,North Indian,675,684,false,false,false,23.9,4.8,372.021343,334.303309,18.751300,18.966734,synthetic
+2025-03-05,Breakfast,Indian,84,78,false,true,false,20.0,0.0,31.623374,27.172350,2.699955,1.751069,synthetic
+2025-03-05,Lunch,Rice-based,129,133,false,true,false,20.0,0.0,71.488719,63.569609,4.495702,3.423408,synthetic
+2025-03-05,Snacks,Savory,60,56,false,true,false,20.0,0.0,14.635833,12.717010,1.427349,0.491474,synthetic
+2025-03-05,Dinner,North Indian,112,105,false,true,false,20.0,0.0,53.384609,47.459831,2.944648,2.980130,synthetic
+2025-03-06,Breakfast,Continental,452,462,false,false,false,33.6,11.9,176.164354,162.706200,6.396049,7.062105,synthetic
+2025-03-06,Lunch,Rice-based,711,647,false,false,false,33.6,11.9,369.460761,319.294784,30.923488,19.242489,synthetic
+2025-03-06,Snacks,Fried,324,318,false,false,false,33.6,11.9,77.756904,68.740879,6.573977,2.442048,synthetic
+2025-03-06,Dinner,North Indian,599,603,false,false,false,33.6,11.9,355.949314,300.628608,38.041389,17.279317,synthetic
+2025-03-07,Breakfast,Indian,439,393,false,false,false,26.3,0.0,157.743717,131.705781,19.988762,6.049174,synthetic
+2025-03-07,Lunch,Rice-based,656,683,false,false,false,26.3,0.0,318.154076,289.909338,14.043676,14.201062,synthetic
+2025-03-07,Snacks,Beverage and snack,309,312,false,false,false,26.3,0.0,84.992034,72.168190,7.012789,5.811055,synthetic
+2025-03-07,Dinner,Rice-based,598,621,false,false,false,26.3,0.0,311.669314,262.627173,22.074412,26.967729,synthetic
+2025-03-08,Breakfast,Continental,256,266,false,false,false,20.8,20.1,96.051854,85.138494,7.876502,3.036858,synthetic
+2025-03-08,Lunch,Rice-based,391,359,false,false,false,20.8,20.1,184.030141,164.311255,9.995676,9.723210,synthetic
+2025-03-08,Snacks,Fried,184,176,false,false,false,20.8,20.1,48.115602,41.601986,4.336338,2.177278,synthetic
+2025-03-08,Dinner,Rice-based,335,343,false,false,false,20.8,20.1,169.162515,146.036832,17.887215,5.238468,synthetic
+2025-03-09,Breakfast,Light,293,282,false,false,false,25.5,0.0,102.010509,88.893477,7.942362,5.174670,synthetic
+2025-03-09,Lunch,Rice-based,476,472,false,false,false,25.5,0.0,256.965077,234.542561,16.181053,6.241463,synthetic
+2025-03-09,Snacks,Beverage and snack,214,223,false,false,false,25.5,0.0,55.752046,51.042647,3.023333,1.686066,synthetic
+2025-03-09,Dinner,South Indian,400,383,false,false,false,25.5,0.0,164.741280,148.332497,9.673067,6.735716,synthetic
+2025-03-10,Breakfast,Continental,265,246,true,false,false,35.6,0.9,77.711950,70.979031,4.185521,2.547398,synthetic
+2025-03-10,Lunch,Mixed,409,423,true,false,false,35.6,0.9,264.178947,228.928343,20.783063,14.467541,synthetic
+2025-03-10,Snacks,Beverage and snack,190,187,true,false,false,35.6,0.9,41.882185,36.649457,3.495748,1.736980,synthetic
+2025-03-10,Dinner,South Indian,365,347,true,false,false,35.6,0.9,159.061084,148.734096,6.669635,3.657353,synthetic
+2025-03-11,Breakfast,Indian,511,517,false,false,false,33.0,7.3,202.493875,180.212849,14.608494,7.672532,synthetic
+2025-03-11,Lunch,North Indian,809,793,false,false,false,33.0,7.3,490.552827,415.671320,48.445033,26.436474,synthetic
+2025-03-11,Snacks,Fried,363,347,false,false,false,33.0,7.3,103.559636,86.361609,12.907822,4.290205,synthetic
+2025-03-11,Dinner,Mixed,708,653,false,false,false,33.0,7.3,354.650735,315.233967,18.206384,21.210384,synthetic
+2025-03-12,Breakfast,Indian,326,316,false,false,false,20.3,16.3,110.050558,100.784516,4.991313,4.274729,synthetic
+2025-03-12,Lunch,Rice-based,526,540,false,false,false,20.3,16.3,323.748890,276.265553,31.844264,15.639073,synthetic
+2025-03-12,Snacks,Beverage and snack,231,242,false,false,false,20.3,16.3,54.503962,51.120895,1.531775,1.851292,synthetic
+2025-03-12,Dinner,North Indian,450,481,false,false,false,20.3,16.3,245.271016,225.001250,14.708680,5.561086,synthetic
+2025-03-13,Breakfast,Continental,289,296,false,false,false,30.2,0.0,112.557625,103.752108,6.724806,2.080711,synthetic
+2025-03-13,Lunch,Rice-based,470,491,false,false,false,30.2,0.0,276.106549,255.760009,11.049225,9.297315,synthetic
+2025-03-13,Snacks,Savory,213,202,false,false,false,30.2,0.0,52.214787,48.508765,2.476252,1.229770,synthetic
+2025-03-13,Dinner,Rice-based,391,431,false,false,false,30.2,0.0,242.144124,207.174713,24.313275,10.656136,synthetic
+2025-03-14,Breakfast,Light,438,440,false,false,false,23.8,23.5,146.295065,134.541433,8.635293,3.118339,synthetic
+2025-03-14,Lunch,North Indian,685,680,false,false,false,23.8,23.5,437.815348,378.211022,33.692707,25.911619,synthetic
+2025-03-14,Snacks,Beverage and snack,314,303,false,false,false,23.8,23.5,67.012792,59.738519,5.140088,2.134185,synthetic
+2025-03-14,Dinner,Mixed,614,574,false,false,false,23.8,23.5,290.693752,270.321660,15.727272,4.644820,synthetic
+2025-03-15,Breakfast,Light,359,376,true,false,false,33.8,6.7,147.431909,127.455889,10.217889,9.758131,synthetic
+2025-03-15,Lunch,Rice-based,558,559,true,false,false,33.8,6.7,323.865713,288.787670,19.336043,15.742000,synthetic
+2025-03-15,Snacks,Fried,250,240,true,false,false,33.8,6.7,60.958580,55.297319,2.629327,3.031934,synthetic
+2025-03-15,Dinner,Rice-based,467,512,true,false,false,33.8,6.7,225.386265,200.558522,13.550456,11.277287,synthetic
+2025-03-16,Breakfast,Indian,368,356,false,false,false,17.0,16.8,124.815152,115.976718,5.874675,2.963759,synthetic
+2025-03-16,Lunch,Mixed,565,529,false,false,false,17.0,16.8,297.192987,262.766059,22.670669,11.756259,synthetic
+2025-03-16,Snacks,Savory,255,237,false,false,false,17.0,16.8,56.026802,50.673350,2.624090,2.729362,synthetic
+2025-03-16,Dinner,Rice-based,496,460,false,false,false,17.0,16.8,239.469899,211.862145,16.974418,10.633336,synthetic
+2025-03-17,Breakfast,Indian,551,602,false,false,false,30.0,0.0,234.510065,198.982355,21.923330,13.604380,synthetic
+2025-03-17,Lunch,Rice-based,859,942,false,false,false,30.0,0.0,550.700456,476.247980,53.415840,21.036636,synthetic
+2025-03-17,Snacks,Savory,394,429,false,false,false,30.0,0.0,119.203595,100.102866,14.022516,5.078213,synthetic
+2025-03-17,Dinner,North Indian,767,708,false,false,false,30.0,0.0,359.803445,316.002504,31.745492,12.055449,synthetic
+2025-03-18,Breakfast,Light,545,529,false,false,false,31.3,9.0,198.080663,179.169256,12.453464,6.457943,synthetic
+2025-03-18,Lunch,South Indian,821,874,false,false,false,31.3,9.0,467.941423,437.887082,14.759691,15.294650,synthetic
+2025-03-18,Snacks,Savory,389,361,false,false,false,31.3,9.0,88.949080,83.244292,4.107811,1.596977,synthetic
+2025-03-18,Dinner,South Indian,704,706,false,false,false,31.3,9.0,356.174797,306.614312,34.058846,15.501639,synthetic
+2025-03-19,Breakfast,Continental,403,386,false,false,false,34.3,0.0,146.788236,130.913362,9.458671,6.416203,synthetic
+2025-03-19,Lunch,Rice-based,615,592,false,false,false,34.3,0.0,364.854369,305.609252,34.792048,24.453069,synthetic
+2025-03-19,Snacks,Beverage and snack,282,290,false,false,false,34.3,0.0,74.906021,63.795323,6.943948,4.166750,synthetic
+2025-03-19,Dinner,Mixed,560,589,false,false,false,34.3,0.0,313.004027,266.002080,30.776016,16.225931,synthetic
+2025-03-20,Breakfast,Continental,553,559,false,false,false,27.4,0.0,175.318685,162.440241,7.210847,5.667597,synthetic
+2025-03-20,Lunch,South Indian,861,804,false,false,false,27.4,0.0,396.891306,348.622986,30.423857,17.844463,synthetic
+2025-03-20,Snacks,Fried,379,400,false,false,false,27.4,0.0,117.210441,98.765579,9.653783,8.791079,synthetic
+2025-03-20,Dinner,South Indian,730,767,false,false,false,27.4,0.0,401.545944,361.245790,19.875638,20.424516,synthetic
+2025-03-21,Breakfast,Indian,575,590,false,false,false,17.9,16.2,247.655049,210.098943,18.997034,18.559072,synthetic
+2025-03-21,Lunch,Mixed,874,963,false,false,false,17.9,16.2,492.801217,432.867949,39.769676,20.163592,synthetic
+2025-03-21,Snacks,Fried,412,431,false,false,false,17.9,16.2,106.224300,89.237591,12.517446,4.469263,synthetic
+2025-03-21,Dinner,Mixed,784,843,false,false,false,17.9,16.2,490.411928,425.155889,49.148818,16.107221,synthetic
+2025-03-22,Breakfast,Indian,254,240,true,false,false,21.9,0.0,95.213281,84.253343,8.261928,2.698010,synthetic
+2025-03-22,Lunch,Rice-based,400,408,true,false,false,21.9,0.0,205.182587,184.232143,13.173141,7.777303,synthetic
+2025-03-22,Snacks,Beverage and snack,184,186,true,false,false,21.9,0.0,38.911662,36.566268,1.306264,1.039130,synthetic
+2025-03-22,Dinner,North Indian,351,352,true,false,false,21.9,0.0,191.335785,166.379508,16.870795,8.085482,synthetic
+2025-03-23,Breakfast,Light,466,430,false,false,false,35.3,0.0,141.207593,128.334536,6.692691,6.180366,synthetic
+2025-03-23,Lunch,North Indian,732,669,false,false,false,35.3,0.0,394.448932,334.363881,44.897859,15.187192,synthetic
+2025-03-23,Snacks,Fried,336,359,false,false,false,35.3,0.0,93.020938,81.321063,7.553167,4.146708,synthetic
+2025-03-23,Dinner,South Indian,644,608,false,false,false,35.3,0.0,291.136235,251.598471,26.136895,13.400869,synthetic
+2025-03-24,Breakfast,Continental,392,363,false,false,true,26.8,0.0,140.059069,121.806398,10.382775,7.869896,synthetic
+2025-03-24,Lunch,South Indian,595,567,false,false,true,26.8,0.0,266.858588,242.279057,15.998519,8.581012,synthetic
+2025-03-24,Snacks,Savory,279,262,false,false,true,26.8,0.0,74.033396,61.994994,7.460472,4.577930,synthetic
+2025-03-24,Dinner,Mixed,522,515,false,false,true,26.8,0.0,271.248847,226.960745,24.515303,19.772799,synthetic
+2025-03-25,Breakfast,Indian,479,471,false,false,false,35.3,15.4,165.469561,141.698401,13.918810,9.852350,synthetic
+2025-03-25,Lunch,South Indian,709,777,false,false,false,35.3,15.4,489.916545,415.832377,37.674980,36.409188,synthetic
+2025-03-25,Snacks,Beverage and snack,332,330,false,false,false,35.3,15.4,89.052718,75.960302,9.616334,3.476082,synthetic
+2025-03-25,Dinner,Rice-based,653,590,false,false,false,35.3,15.4,299.590333,258.882552,25.302503,15.405278,synthetic
+2025-03-26,Breakfast,Light,547,583,false,false,false,25.5,0.0,197.791880,177.223769,15.465553,5.102558,synthetic
+2025-03-26,Lunch,South Indian,833,791,false,false,false,25.5,0.0,430.916871,405.079398,17.179108,8.658365,synthetic
+2025-03-26,Snacks,Fried,389,394,false,false,false,25.5,0.0,107.460544,94.528148,8.929287,4.003109,synthetic
+2025-03-26,Dinner,Mixed,732,688,false,false,false,25.5,0.0,358.016003,315.843250,30.373243,11.799510,synthetic
+2025-03-27,Breakfast,Indian,322,325,false,false,false,33.0,6.8,134.440925,116.213637,11.652002,6.575286,synthetic
+2025-03-27,Lunch,Rice-based,508,508,false,false,false,33.0,6.8,252.282251,235.169015,8.705838,8.407398,synthetic
+2025-03-27,Snacks,Savory,232,236,false,false,false,33.0,6.8,56.063338,49.803048,3.645884,2.614406,synthetic
+2025-03-27,Dinner,Mixed,445,402,false,false,false,33.0,6.8,222.933131,192.266719,16.976899,13.689513,synthetic
+2025-03-28,Breakfast,Light,368,381,false,false,false,22.4,2.9,129.629987,121.097673,5.171676,3.360638,synthetic
+2025-03-28,Lunch,Rice-based,557,544,false,false,false,22.4,2.9,326.152025,286.603727,21.899946,17.648352,synthetic
+2025-03-28,Snacks,Fried,254,238,false,false,false,22.4,2.9,57.863022,49.780685,4.075104,4.007233,synthetic
+2025-03-28,Dinner,Mixed,483,505,false,false,false,22.4,2.9,279.647315,233.365501,22.703044,23.578770,synthetic
+2025-03-29,Breakfast,Continental,115,110,false,true,false,18.8,0.0,38.490621,35.139085,1.717448,1.634088,synthetic
+2025-03-29,Lunch,Rice-based,178,164,false,true,false,18.8,0.0,80.119551,72.270079,3.572283,4.277189,synthetic
+2025-03-29,Snacks,Beverage and snack,81,85,false,true,false,18.8,0.0,18.794082,16.861237,1.401120,0.531725,synthetic
+2025-03-29,Dinner,Mixed,154,151,false,true,false,18.8,0.0,71.415009,64.967460,4.088796,2.358753,synthetic
+2025-03-30,Breakfast,Indian,305,328,false,false,false,28.5,0.0,114.960711,98.390526,10.455722,6.114463,synthetic
+2025-03-30,Lunch,North Indian,472,506,false,false,false,28.5,0.0,245.383561,225.238992,13.306635,6.837934,synthetic
+2025-03-30,Snacks,Savory,222,231,false,false,false,28.5,0.0,54.643935,47.115429,3.775789,3.752717,synthetic
+2025-03-30,Dinner,North Indian,437,433,false,false,false,28.5,0.0,234.031886,196.993403,28.630494,8.407989,synthetic
+2025-03-31,Breakfast,Light,464,430,false,false,false,20.1,0.0,147.262653,130.352621,11.047953,5.862079,synthetic
+2025-03-31,Lunch,North Indian,731,748,false,false,false,20.1,0.0,371.744381,338.362972,18.522484,14.858925,synthetic
+2025-03-31,Snacks,Beverage and snack,331,328,false,false,false,20.1,0.0,76.222681,67.337408,4.803204,4.082069,synthetic
+2025-03-31,Dinner,Rice-based,612,588,false,false,false,20.1,0.0,322.057137,274.073743,30.288212,17.695182,synthetic
+2025-04-01,Breakfast,Continental,439,464,false,false,false,24.1,0.0,147.540271,132.784256,10.317721,4.438294,synthetic
+2025-04-01,Lunch,North Indian,688,670,false,false,false,24.1,0.0,348.989629,309.825999,22.564812,16.598818,synthetic
+2025-04-01,Snacks,Fried,311,297,false,false,false,24.1,0.0,79.814224,74.733225,3.345599,1.735400,synthetic
+2025-04-01,Dinner,North Indian,612,571,false,false,false,24.1,0.0,268.447196,244.753714,11.902718,11.790764,synthetic
+2025-04-02,Breakfast,Light,612,599,false,false,false,20.6,16.8,217.770298,201.422765,10.168371,6.179162,synthetic
+2025-04-02,Lunch,North Indian,917,929,false,false,false,20.6,16.8,570.483659,478.844947,63.356396,28.282316,synthetic
+2025-04-02,Snacks,Beverage and snack,423,389,false,false,false,20.6,16.8,101.466811,89.068438,8.919050,3.479323,synthetic
+2025-04-02,Dinner,Mixed,805,858,false,false,false,20.6,16.8,387.993224,354.027709,17.809990,16.155525,synthetic
+2025-04-03,Breakfast,Continental,284,299,false,false,false,22.0,19.9,117.529198,106.418026,8.545727,2.565445,synthetic
+2025-04-03,Lunch,Rice-based,457,419,false,false,false,22.0,19.9,252.309661,223.465503,16.175197,12.668961,synthetic
+2025-04-03,Snacks,Savory,200,206,false,false,false,22.0,19.9,49.763122,45.571418,2.237004,1.954700,synthetic
+2025-04-03,Dinner,North Indian,383,376,false,false,false,22.0,19.9,192.594185,180.986876,5.945136,5.662173,synthetic
+2025-04-04,Breakfast,Indian,304,315,false,false,false,19.6,9.5,102.947003,93.884520,6.201673,2.860810,synthetic
+2025-04-04,Lunch,Mixed,467,440,false,false,false,19.6,9.5,253.791005,216.350012,26.031620,11.409373,synthetic
+2025-04-04,Snacks,Beverage and snack,211,200,false,false,false,19.6,9.5,48.386064,44.538172,2.079559,1.768333,synthetic
+2025-04-04,Dinner,North Indian,396,418,false,false,false,19.6,9.5,219.126506,186.655467,21.926363,10.544676,synthetic
+2025-04-05,Breakfast,Indian,499,478,false,false,false,23.5,0.0,195.831794,167.475988,18.414077,9.941729,synthetic
+2025-04-05,Lunch,Rice-based,765,725,false,false,false,23.5,0.0,420.455178,375.261981,30.356300,14.836897,synthetic
+2025-04-05,Snacks,Beverage and snack,339,331,false,false,false,23.5,0.0,92.635360,77.965252,8.340802,6.329306,synthetic
+2025-04-05,Dinner,Mixed,646,618,false,false,false,23.5,0.0,295.056539,268.648449,14.175652,12.232438,synthetic
+2025-04-06,Breakfast,Indian,247,260,false,false,false,31.0,0.0,90.578299,76.674377,8.326679,5.577243,synthetic
+2025-04-06,Lunch,North Indian,384,395,false,false,false,31.0,0.0,204.150929,178.332602,16.825410,8.992917,synthetic
+2025-04-06,Snacks,Savory,175,176,false,false,false,31.0,0.0,47.150762,42.583735,3.227345,1.339682,synthetic
+2025-04-06,Dinner,South Indian,329,310,false,false,false,31.0,0.0,146.486063,126.823817,10.573785,9.088461,synthetic
+2025-04-07,Breakfast,Light,533,529,false,false,false,34.2,0.0,178.612314,157.224761,13.737870,7.649683,synthetic
+2025-04-07,Lunch,North Indian,821,824,false,false,false,34.2,0.0,482.735973,404.215223,42.436140,36.084610,synthetic
+2025-04-07,Snacks,Beverage and snack,375,376,false,false,false,34.2,0.0,95.631875,86.107995,5.573906,3.949974,synthetic
+2025-04-07,Dinner,South Indian,725,700,false,false,false,34.2,0.0,322.848639,277.319495,22.216072,23.313072,synthetic
+2025-04-08,Breakfast,Continental,588,578,false,false,false,31.7,16.2,220.518822,188.007421,16.515837,15.995564,synthetic
+2025-04-08,Lunch,North Indian,947,987,false,false,false,31.7,16.2,531.510047,461.871930,51.055376,18.582741,synthetic
+2025-04-08,Snacks,Beverage and snack,431,459,false,false,false,31.7,16.2,119.872786,111.141996,4.221837,4.508953,synthetic
+2025-04-08,Dinner,North Indian,837,761,false,false,false,31.7,16.2,408.620705,363.997498,30.917080,13.706127,synthetic
+2025-04-09,Breakfast,Continental,305,309,false,false,false,24.3,0.0,124.841483,106.471349,13.545455,4.824679,synthetic
+2025-04-09,Lunch,Rice-based,470,436,false,false,false,24.3,0.0,248.927274,233.774414,8.879710,6.273150,synthetic
+2025-04-09,Snacks,Fried,222,209,false,false,false,24.3,0.0,55.244799,51.808959,1.646552,1.789288,synthetic
+2025-04-09,Dinner,North Indian,401,437,false,false,false,24.3,0.0,214.972068,195.623327,13.854686,5.494055,synthetic
+2025-04-10,Breakfast,Light,608,623,false,false,false,19.7,0.0,220.026648,203.135629,9.170832,7.720187,synthetic
+2025-04-10,Lunch,Rice-based,914,959,false,false,false,19.7,0.0,473.987001,445.131659,21.894233,6.961109,synthetic
+2025-04-10,Snacks,Savory,437,458,false,false,false,19.7,0.0,107.999665,92.919900,7.963251,7.116514,synthetic
+2025-04-10,Dinner,South Indian,840,857,false,false,false,19.7,0.0,405.446713,375.202815,20.887742,9.356156,synthetic
+2025-04-11,Breakfast,Indian,497,533,false,false,false,27.2,0.0,186.567898,167.642698,13.636694,5.288506,synthetic
+2025-04-11,Lunch,North Indian,769,825,false,false,false,27.2,0.0,518.306125,456.555862,38.788552,22.961711,synthetic
+2025-04-11,Snacks,Fried,357,344,false,false,false,27.2,0.0,90.117287,75.142829,7.360660,7.613798,synthetic
+2025-04-11,Dinner,Rice-based,677,660,false,false,false,27.2,0.0,288.751277,258.008375,14.400813,16.342089,synthetic
+2025-04-12,Breakfast,Light,343,377,false,false,false,17.6,0.0,130.393661,110.196242,14.139805,6.057614,synthetic
+2025-04-12,Lunch,Mixed,548,563,false,false,false,17.6,0.0,292.571172,255.501024,25.625512,11.444636,synthetic
+2025-04-12,Snacks,Savory,257,240,false,false,false,17.6,0.0,56.556597,47.976009,4.267820,4.312768,synthetic
+2025-04-12,Dinner,Mixed,463,461,false,false,false,17.6,0.0,227.632555,191.674839,16.466508,19.491208,synthetic
+2025-04-13,Breakfast,Continental,314,311,false,false,false,18.0,0.0,105.715095,89.119544,11.836536,4.759015,synthetic
+2025-04-13,Lunch,North Indian,489,472,false,false,false,18.0,0.0,283.255958,251.792182,16.863839,14.599937,synthetic
+2025-04-13,Snacks,Beverage and snack,223,208,false,false,false,18.0,0.0,53.511600,49.118536,2.959301,1.433763,synthetic
+2025-04-13,Dinner,North Indian,429,413,false,false,false,18.0,0.0,221.952824,199.545225,13.155641,9.251958,synthetic
+2025-04-14,Breakfast,Continental,499,530,false,false,false,32.9,0.0,177.180782,156.245956,14.114278,6.820548,synthetic
+2025-04-14,Lunch,Rice-based,786,792,false,false,false,32.9,0.0,475.736606,404.278811,42.357946,29.099849,synthetic
+2025-04-14,Snacks,Savory,369,373,false,false,false,32.9,0.0,105.148775,90.973424,10.485626,3.689725,synthetic
+2025-04-14,Dinner,Mixed,689,747,false,false,false,32.9,0.0,412.283582,353.507800,29.649358,29.126424,synthetic
+2025-04-15,Breakfast,Indian,81,79,false,true,false,34.8,0.0,28.562185,24.845398,1.761333,1.955454,synthetic
+2025-04-15,Lunch,Rice-based,131,127,false,true,false,34.8,0.0,75.726751,63.360196,8.834608,3.531947,synthetic
+2025-04-15,Snacks,Fried,61,57,false,true,false,34.8,0.0,13.189334,11.672219,1.078950,0.438165,synthetic
+2025-04-15,Dinner,Rice-based,114,114,false,true,false,34.8,0.0,52.137244,48.207395,2.101547,1.828302,synthetic
+2025-04-16,Breakfast,Continental,597,617,false,false,false,22.7,0.0,212.837856,182.745694,13.951740,16.140422,synthetic
+2025-04-16,Lunch,North Indian,943,956,false,false,false,22.7,0.0,554.494108,480.432010,37.266188,36.795910,synthetic
+2025-04-16,Snacks,Fried,441,408,false,false,false,22.7,0.0,115.190856,104.445691,5.308765,5.436400,synthetic
+2025-04-16,Dinner,North Indian,816,881,false,false,false,22.7,0.0,472.856147,435.150157,17.880455,19.825535,synthetic
+2025-04-17,Breakfast,Light,567,598,false,false,false,18.3,0.0,235.003467,205.971528,16.182958,12.848981,synthetic
+2025-04-17,Lunch,South Indian,882,904,false,false,false,18.3,0.0,520.285660,475.740779,30.680636,13.864245,synthetic
+2025-04-17,Snacks,Savory,407,444,false,false,false,18.3,0.0,106.368344,97.952722,4.367928,4.047694,synthetic
+2025-04-17,Dinner,Mixed,776,820,false,false,false,18.3,0.0,373.819481,341.750862,14.994024,17.074595,synthetic
+2025-04-18,Breakfast,Continental,86,86,false,true,false,33.3,0.0,32.990230,29.807724,2.067358,1.115148,synthetic
+2025-04-18,Lunch,South Indian,134,121,false,true,false,33.3,0.0,68.786145,60.422985,5.456504,2.906656,synthetic
+2025-04-18,Snacks,Fried,61,61,false,true,false,33.3,0.0,15.471466,14.509788,0.644132,0.317546,synthetic
+2025-04-18,Dinner,Mixed,113,105,false,true,false,33.3,0.0,55.064472,46.123198,5.408340,3.532934,synthetic
+2025-04-19,Breakfast,Indian,419,413,false,false,false,31.8,0.0,167.339391,141.378856,15.541474,10.419061,synthetic
+2025-04-19,Lunch,North Indian,636,612,false,false,false,31.8,0.0,363.883477,328.394534,16.764940,18.724003,synthetic
+2025-04-19,Snacks,Beverage and snack,295,308,false,false,false,31.8,0.0,70.489848,66.442948,2.887541,1.159359,synthetic
+2025-04-19,Dinner,Mixed,563,540,false,false,false,31.8,0.0,323.625479,273.213746,27.534520,22.877213,synthetic
+2025-04-20,Breakfast,Indian,301,311,false,false,false,17.1,0.0,113.782035,105.910195,6.056533,1.815307,synthetic
+2025-04-20,Lunch,South Indian,474,443,false,false,false,17.1,0.0,251.232850,231.535577,13.432952,6.264321,synthetic
+2025-04-20,Snacks,Savory,220,202,false,false,false,17.1,0.0,49.856185,42.427026,4.561989,2.867170,synthetic
+2025-04-20,Dinner,Mixed,408,394,false,false,false,17.1,0.0,199.305868,166.472393,15.186082,17.647393,synthetic
+2025-04-21,Breakfast,Continental,498,487,false,false,false,31.4,16.9,181.747999,159.556629,10.300880,11.890490,synthetic
+2025-04-21,Lunch,North Indian,772,810,false,false,false,31.4,16.9,490.040095,434.598619,29.089038,26.352438,synthetic
+2025-04-21,Snacks,Savory,363,332,false,false,false,31.4,16.9,97.491078,81.560006,7.591030,8.340042,synthetic
+2025-04-21,Dinner,Mixed,684,677,false,false,false,31.4,16.9,374.470229,322.053300,27.549000,24.867929,synthetic
+2025-04-22,Breakfast,Continental,338,337,false,false,false,24.2,0.0,118.119956,98.787731,10.160348,9.171877,synthetic
+2025-04-22,Lunch,North Indian,528,506,false,false,false,24.2,0.0,285.063640,240.493238,27.332227,17.238175,synthetic
+2025-04-22,Snacks,Savory,241,258,false,false,false,24.2,0.0,68.946654,60.200260,6.661219,2.085175,synthetic
+2025-04-22,Dinner,Mixed,468,486,false,false,false,24.2,0.0,262.061772,221.143563,31.062084,9.856125,synthetic
+2025-04-23,Breakfast,Continental,390,390,false,false,false,25.6,0.0,141.414710,126.873191,10.863934,3.677585,synthetic
+2025-04-23,Lunch,Mixed,606,591,false,false,false,25.6,0.0,317.173180,265.021081,33.437588,18.714511,synthetic
+2025-04-23,Snacks,Fried,281,265,false,false,false,25.6,0.0,63.017535,56.166528,4.726299,2.124708,synthetic
+2025-04-23,Dinner,South Indian,526,500,false,false,false,25.6,0.0,246.262881,228.951414,9.938061,7.373406,synthetic
+2025-04-24,Breakfast,Indian,299,313,false,false,false,25.1,0.0,112.594712,105.218508,3.344920,4.031284,synthetic
+2025-04-24,Lunch,Rice-based,450,442,false,false,false,25.1,0.0,258.027531,227.533420,20.795069,9.699042,synthetic
+2025-04-24,Snacks,Savory,215,214,false,false,false,25.1,0.0,44.786607,41.703308,1.532310,1.550989,synthetic
+2025-04-24,Dinner,Rice-based,391,408,false,false,false,25.1,0.0,191.335339,166.734677,11.188771,13.411891,synthetic
+2025-04-25,Breakfast,Continental,300,304,false,false,false,32.6,0.0,103.991378,98.047423,4.221962,1.721993,synthetic
+2025-04-25,Lunch,South Indian,481,463,false,false,false,32.6,0.0,240.003093,223.731069,7.851165,8.420859,synthetic
+2025-04-25,Snacks,Savory,219,226,false,false,false,32.6,0.0,55.379481,48.574718,3.634987,3.169776,synthetic
+2025-04-25,Dinner,Mixed,409,399,false,false,false,32.6,0.0,215.000089,200.736681,9.009865,5.253543,synthetic
+2025-04-26,Breakfast,Continental,513,516,false,false,false,35.8,11.5,184.152299,164.411735,9.889869,9.850695,synthetic
+2025-04-26,Lunch,South Indian,823,845,false,false,false,35.8,11.5,452.757400,381.341753,49.895659,21.519988,synthetic
+2025-04-26,Snacks,Savory,361,394,false,false,false,35.8,11.5,93.469340,83.493630,7.315459,2.660251,synthetic
+2025-04-26,Dinner,South Indian,718,749,false,false,false,35.8,11.5,408.293096,353.202625,26.489900,28.600571,synthetic
+2025-04-27,Breakfast,Indian,417,384,false,false,false,25.1,0.0,134.361087,121.008102,7.546129,5.806856,synthetic
+2025-04-27,Lunch,North Indian,637,631,false,false,false,25.1,0.0,385.932167,331.907275,39.654610,14.370282,synthetic
+2025-04-27,Snacks,Savory,288,276,false,false,false,25.1,0.0,68.834757,58.856016,5.647115,4.331626,synthetic
+2025-04-27,Dinner,South Indian,544,575,false,false,false,25.1,0.0,286.701185,263.496259,15.142840,8.062086,synthetic
+2025-04-28,Breakfast,Light,520,511,false,false,false,21.5,0.0,192.986749,163.153508,22.273130,7.560111,synthetic
+2025-04-28,Lunch,Rice-based,849,804,false,false,false,21.5,0.0,446.735062,399.249791,21.778128,25.707143,synthetic
+2025-04-28,Snacks,Savory,371,352,false,false,false,21.5,0.0,83.473614,73.732757,6.664014,3.076843,synthetic
+2025-04-28,Dinner,Mixed,713,675,false,false,false,21.5,0.0,352.750349,302.181548,33.120930,17.447871,synthetic
+2025-04-29,Breakfast,Continental,454,480,false,false,false,30.2,0.0,175.106009,156.494828,10.500991,8.110190,synthetic
+2025-04-29,Lunch,Mixed,673,716,false,false,false,30.2,0.0,474.217918,395.871797,45.451752,32.894369,synthetic
+2025-04-29,Snacks,Beverage and snack,322,307,false,false,false,30.2,0.0,83.586453,71.157180,6.860119,5.569154,synthetic
+2025-04-29,Dinner,North Indian,594,618,false,false,false,30.2,0.0,299.597167,251.618198,35.143308,12.835661,synthetic
+2025-04-30,Breakfast,Light,575,581,false,false,false,17.1,0.0,228.339527,190.977209,24.549498,12.812820,synthetic
+2025-04-30,Lunch,Mixed,906,946,false,false,false,17.1,0.0,513.664332,456.735970,37.659747,19.268615,synthetic
+2025-04-30,Snacks,Savory,425,443,false,false,false,17.1,0.0,114.155821,107.434895,3.824371,2.896555,synthetic
+2025-04-30,Dinner,South Indian,799,761,false,false,false,17.1,0.0,431.623228,371.442021,39.558147,20.623060,synthetic
+2025-05-01,Breakfast,Indian,305,305,false,false,false,18.3,0.0,114.755869,106.385988,5.490529,2.879352,synthetic
+2025-05-01,Lunch,Mixed,468,436,false,false,false,18.3,0.0,238.777135,202.377896,17.475061,18.924178,synthetic
+2025-05-01,Snacks,Beverage and snack,206,223,false,false,false,18.3,0.0,49.813191,44.811972,3.066615,1.934604,synthetic
+2025-05-01,Dinner,North Indian,399,427,false,false,false,18.3,0.0,204.113470,188.145129,7.349367,8.618974,synthetic
+2025-05-02,Breakfast,Indian,584,566,false,false,false,32.5,0.0,199.919146,183.459848,8.391706,8.067592,synthetic
+2025-05-02,Lunch,South Indian,903,863,false,false,false,32.5,0.0,514.666631,444.776504,44.077497,25.812630,synthetic
+2025-05-02,Snacks,Beverage and snack,410,429,false,false,false,32.5,0.0,120.865575,101.778432,13.889676,5.197467,synthetic
+2025-05-02,Dinner,Mixed,775,817,false,false,false,32.5,0.0,435.418696,396.641370,26.389358,12.387968,synthetic
+2025-05-03,Breakfast,Continental,80,83,false,true,false,25.5,5.5,27.276825,24.757691,1.308335,1.210799,synthetic
+2025-05-03,Lunch,South Indian,120,121,false,true,false,25.5,5.5,64.830362,56.968365,5.421691,2.440306,synthetic
+2025-05-03,Snacks,Savory,57,52,false,true,false,25.5,5.5,13.381425,12.260634,0.698317,0.422474,synthetic
+2025-05-03,Dinner,North Indian,109,111,false,true,false,25.5,5.5,55.654727,49.758270,4.480809,1.415648,synthetic
+2025-05-04,Breakfast,Continental,401,413,false,false,false,30.3,0.0,156.314765,142.920281,9.299645,4.094839,synthetic
+2025-05-04,Lunch,North Indian,619,665,false,false,false,30.3,0.0,393.902215,370.810764,16.772814,6.318637,synthetic
+2025-05-04,Snacks,Savory,282,307,false,false,false,30.3,0.0,84.304480,74.480241,5.421221,4.403018,synthetic
+2025-05-04,Dinner,South Indian,534,575,false,false,false,30.3,0.0,293.142650,258.811742,16.787591,17.543317,synthetic
+2025-05-05,Breakfast,Continental,420,411,true,false,false,24.2,0.0,148.131323,126.180782,15.669842,6.280699,synthetic
+2025-05-05,Lunch,Mixed,655,666,true,false,false,24.2,0.0,362.423978,312.203298,37.237051,12.983629,synthetic
+2025-05-05,Snacks,Fried,297,306,true,false,false,24.2,0.0,71.697698,64.452284,4.816245,2.429169,synthetic
+2025-05-05,Dinner,Mixed,598,619,true,false,false,24.2,0.0,315.311215,285.587450,20.787092,8.936673,synthetic
+2025-05-06,Breakfast,Continental,313,325,false,false,false,21.6,14.8,100.626088,94.828818,4.062321,1.734949,synthetic
+2025-05-06,Lunch,Mixed,492,525,false,false,false,21.6,14.8,290.810037,257.562963,25.605079,7.641995,synthetic
+2025-05-06,Snacks,Savory,231,226,false,false,false,21.6,14.8,58.425821,49.233762,6.402124,2.789935,synthetic
+2025-05-06,Dinner,North Indian,432,451,false,false,false,21.6,14.8,259.344278,225.704159,16.930211,16.709908,synthetic
+2025-05-07,Breakfast,Light,446,460,false,false,false,21.7,0.0,146.293700,133.562492,9.702553,3.028655,synthetic
+2025-05-07,Lunch,Mixed,719,700,false,false,false,21.7,0.0,431.006458,389.670170,31.482143,9.854145,synthetic
+2025-05-07,Snacks,Beverage and snack,332,343,false,false,false,21.7,0.0,91.911344,84.416852,3.399552,4.094940,synthetic
+2025-05-07,Dinner,North Indian,614,604,false,false,false,21.7,0.0,342.396817,300.371764,27.445536,14.579517,synthetic
+2025-05-08,Breakfast,Light,577,630,false,false,false,32.0,12.2,206.849422,193.152689,7.474585,6.222148,synthetic
+2025-05-08,Lunch,Mixed,891,861,false,false,false,32.0,12.2,486.976204,424.056926,42.232914,20.686364,synthetic
+2025-05-08,Snacks,Savory,420,438,false,false,false,32.0,12.2,114.881437,105.961106,4.033721,4.886610,synthetic
+2025-05-08,Dinner,South Indian,784,853,false,false,false,32.0,12.2,447.322917,413.959423,24.558949,8.804545,synthetic
+2025-05-09,Breakfast,Continental,497,493,false,false,false,33.4,14.8,178.327425,164.327128,8.200862,5.799435,synthetic
+2025-05-09,Lunch,Mixed,765,776,false,false,false,33.4,14.8,473.568901,396.170402,49.130469,28.268030,synthetic
+2025-05-09,Snacks,Fried,347,324,false,false,false,33.4,14.8,92.887940,77.412218,9.609309,5.866413,synthetic
+2025-05-09,Dinner,South Indian,656,604,false,false,false,33.4,14.8,345.132833,294.810185,31.272499,19.050149,synthetic
+2025-05-10,Breakfast,Continental,347,350,true,false,false,33.2,10.2,119.227971,100.178086,10.545843,8.504042,synthetic
+2025-05-10,Lunch,Mixed,552,575,true,false,false,33.2,10.2,319.624490,298.108147,16.528007,4.988336,synthetic
+2025-05-10,Snacks,Fried,258,241,true,false,false,33.2,10.2,63.421717,53.283578,6.999727,3.138412,synthetic
+2025-05-10,Dinner,Rice-based,491,474,true,false,false,33.2,10.2,249.830196,209.787840,25.749371,14.292985,synthetic
+2025-05-11,Breakfast,Light,433,464,false,false,false,30.1,0.0,149.113960,134.669704,7.189572,7.254684,synthetic
+2025-05-11,Lunch,South Indian,670,623,false,false,false,30.1,0.0,363.316954,303.432437,31.543191,28.341326,synthetic
+2025-05-11,Snacks,Savory,311,304,false,false,false,30.1,0.0,66.595318,59.978111,4.608155,2.009052,synthetic
+2025-05-11,Dinner,North Indian,580,598,false,false,false,30.1,0.0,303.327211,253.908697,22.619756,26.798758,synthetic
+2025-05-12,Breakfast,Light,496,485,false,false,false,25.7,18.2,171.558612,161.788299,7.582184,2.188129,synthetic
+2025-05-12,Lunch,North Indian,755,799,false,false,false,25.7,18.2,393.276818,359.402708,21.435641,12.438469,synthetic
+2025-05-12,Snacks,Beverage and snack,356,338,false,false,false,25.7,18.2,90.029592,77.749049,6.297890,5.982653,synthetic
+2025-05-12,Dinner,Mixed,670,704,false,false,false,25.7,18.2,352.851692,299.380493,34.236949,19.234250,synthetic
+2025-05-13,Breakfast,Indian,278,298,false,false,false,24.0,10.1,109.707839,95.622416,8.113003,5.972420,synthetic
+2025-05-13,Lunch,Rice-based,433,414,false,false,false,24.0,10.1,223.663920,207.588493,11.359089,4.716338,synthetic
+2025-05-13,Snacks,Savory,202,202,false,false,false,24.0,10.1,56.685364,47.318687,6.343256,3.023421,synthetic
+2025-05-13,Dinner,Mixed,391,377,false,false,false,24.0,10.1,199.564185,169.509112,13.950192,16.104881,synthetic
+2025-05-14,Breakfast,Continental,443,402,false,false,false,17.5,0.0,126.039325,114.969107,8.383042,2.687176,synthetic
+2025-05-14,Lunch,Rice-based,674,699,false,false,false,17.5,0.0,429.874037,371.711554,32.671630,25.490853,synthetic
+2025-05-14,Snacks,Fried,311,336,false,false,false,17.5,0.0,88.642424,76.535640,7.192831,4.913953,synthetic
+2025-05-14,Dinner,Mixed,582,546,false,false,false,17.5,0.0,265.782221,237.890521,13.975686,13.916014,synthetic
+2025-05-15,Breakfast,Continental,107,101,false,true,false,29.4,0.0,33.307386,31.299383,1.468085,0.539918,synthetic
+2025-05-15,Lunch,South Indian,167,153,false,true,false,29.4,0.0,83.594661,72.502554,5.245358,5.846749,synthetic
+2025-05-15,Snacks,Beverage and snack,77,76,false,true,false,29.4,0.0,19.972502,17.445965,1.958661,0.567876,synthetic
+2025-05-15,Dinner,Rice-based,144,152,false,true,false,29.4,0.0,73.621459,65.171420,6.562145,1.887894,synthetic
+2025-05-16,Breakfast,Indian,402,360,false,false,false,32.8,0.0,113.137317,105.823214,5.550385,1.763718,synthetic
+2025-05-16,Lunch,Mixed,621,611,false,false,false,32.8,0.0,334.450192,303.898734,14.288830,16.262628,synthetic
+2025-05-16,Snacks,Savory,280,280,false,false,false,32.8,0.0,61.921779,56.613788,2.636900,2.671091,synthetic
+2025-05-16,Dinner,North Indian,538,495,false,false,false,32.8,0.0,229.900709,206.268353,11.494827,12.137529,synthetic
+2025-05-17,Breakfast,Indian,260,274,false,false,false,27.8,0.0,104.886732,91.468258,7.604534,5.813940,synthetic
+2025-05-17,Lunch,South Indian,409,374,false,false,false,27.8,0.0,201.213274,181.529163,9.556949,10.127162,synthetic
+2025-05-17,Snacks,Beverage and snack,186,176,false,false,false,27.8,0.0,41.180735,37.082044,2.741145,1.357546,synthetic
+2025-05-17,Dinner,North Indian,346,354,false,false,false,27.8,0.0,158.675971,146.807666,8.929400,2.938905,synthetic
+2025-05-18,Breakfast,Light,503,533,false,false,false,25.5,0.0,203.229524,173.974512,17.802340,11.452672,synthetic
+2025-05-18,Lunch,South Indian,765,786,false,false,false,25.5,0.0,402.898542,356.105931,27.418561,19.374050,synthetic
+2025-05-18,Snacks,Beverage and snack,356,381,false,false,false,25.5,0.0,107.512468,93.021304,9.350473,5.140691,synthetic
+2025-05-18,Dinner,Mixed,673,702,false,false,false,25.5,0.0,339.336592,313.058092,12.533767,13.744733,synthetic
+2025-05-19,Breakfast,Light,377,336,false,false,false,17.8,0.0,130.158064,117.539240,6.548832,6.069992,synthetic
+2025-05-19,Lunch,Rice-based,586,525,false,false,false,17.8,0.0,296.892457,279.693408,10.210135,6.988914,synthetic
+2025-05-19,Snacks,Beverage and snack,258,266,false,false,false,17.8,0.0,67.357003,61.754638,3.068975,2.533390,synthetic
+2025-05-19,Dinner,Mixed,496,519,false,false,false,17.8,0.0,260.643724,220.417711,24.675879,15.550134,synthetic
+2025-05-20,Breakfast,Indian,492,472,false,false,false,29.5,0.0,194.693783,167.781236,20.202231,6.710316,synthetic
+2025-05-20,Lunch,Mixed,782,736,false,false,false,29.5,0.0,380.910449,350.253871,19.149212,11.507366,synthetic
+2025-05-20,Snacks,Fried,360,354,false,false,false,29.5,0.0,88.461022,75.509142,7.155488,5.796392,synthetic
+2025-05-20,Dinner,South Indian,674,685,false,false,false,29.5,0.0,362.327616,328.159338,23.122934,11.045344,synthetic
+2025-05-21,Breakfast,Continental,465,485,false,false,false,19.5,0.3,179.747803,160.539557,14.708958,4.499288,synthetic
+2025-05-21,Lunch,Rice-based,728,701,false,false,false,19.5,0.3,410.384049,350.147027,37.559186,22.677836,synthetic
+2025-05-21,Snacks,Savory,329,312,false,false,false,19.5,0.3,67.316117,60.411561,3.480096,3.424460,synthetic
+2025-05-21,Dinner,Mixed,645,652,false,false,false,19.5,0.3,344.466355,322.672770,14.777722,7.015863,synthetic
+2025-05-22,Breakfast,Light,453,459,false,false,false,29.0,23.3,164.422321,143.905296,9.305539,11.211486,synthetic
+2025-05-22,Lunch,South Indian,698,678,false,false,false,29.0,23.3,428.526539,364.032837,41.544924,22.948778,synthetic
+2025-05-22,Snacks,Savory,327,341,false,false,false,29.0,23.3,94.934030,83.082021,7.935325,3.916684,synthetic
+2025-05-22,Dinner,South Indian,607,628,false,false,false,29.0,23.3,288.225984,247.363567,31.782428,9.079989,synthetic
+2025-05-23,Breakfast,Light,310,311,false,false,false,20.9,0.0,96.616869,88.191623,6.210882,2.214364,synthetic
+2025-05-23,Lunch,South Indian,499,517,false,false,false,20.9,0.0,299.095609,263.416508,24.079844,11.599257,synthetic
+2025-05-23,Snacks,Beverage and snack,224,235,false,false,false,20.9,0.0,60.710130,53.731335,3.656204,3.322591,synthetic
+2025-05-23,Dinner,Rice-based,435,431,false,false,false,20.9,0.0,190.851518,178.976068,7.055006,4.820444,synthetic
+2025-05-24,Breakfast,Continental,324,336,false,false,false,17.2,0.0,121.435773,104.116564,10.509051,6.810158,synthetic
+2025-05-24,Lunch,Mixed,485,468,false,false,false,17.2,0.0,229.570052,215.454847,8.494830,5.620375,synthetic
+2025-05-24,Snacks,Beverage and snack,230,219,false,false,false,17.2,0.0,48.553399,44.305771,2.741566,1.506062,synthetic
+2025-05-24,Dinner,South Indian,424,436,false,false,false,17.2,0.0,224.692862,197.461500,15.191551,12.039811,synthetic
+2025-05-25,Breakfast,Continental,521,503,false,false,false,28.2,0.0,173.490600,149.383743,17.911053,6.195804,synthetic
+2025-05-25,Lunch,North Indian,812,745,false,false,false,28.2,0.0,417.500677,388.965680,15.005099,13.529898,synthetic
+2025-05-25,Snacks,Savory,355,358,false,false,false,28.2,0.0,81.951021,69.676791,7.765639,4.508591,synthetic
+2025-05-25,Dinner,Rice-based,675,652,false,false,false,28.2,0.0,293.227764,252.995405,22.729447,17.502912,synthetic
+2025-05-26,Breakfast,Continental,535,569,false,false,false,32.1,0.0,219.464688,198.872446,11.975189,8.617053,synthetic
+2025-05-26,Lunch,Mixed,831,888,false,false,false,32.1,0.0,478.774196,404.509111,37.797434,36.467651,synthetic
+2025-05-26,Snacks,Beverage and snack,400,362,false,false,false,32.1,0.0,100.551337,88.503564,8.455674,3.592099,synthetic
+2025-05-26,Dinner,South Indian,724,772,false,false,false,32.1,0.0,412.996526,346.294629,44.892255,21.809642,synthetic
+2025-05-27,Breakfast,Indian,345,356,false,false,false,26.4,3.3,137.429295,118.306325,14.407765,4.715205,synthetic
+2025-05-27,Lunch,Mixed,537,492,false,false,false,26.4,3.3,280.967543,262.750854,13.776739,4.439950,synthetic
+2025-05-27,Snacks,Savory,255,240,false,false,false,26.4,3.3,58.453055,54.324295,2.117826,2.010934,synthetic
+2025-05-27,Dinner,South Indian,484,455,false,false,false,26.4,3.3,243.809334,204.880101,22.973676,15.955557,synthetic
+2025-05-28,Breakfast,Indian,378,351,false,false,false,20.2,23.2,125.516128,107.483538,9.706745,8.325845,synthetic
+2025-05-28,Lunch,North Indian,576,558,false,false,false,20.2,23.2,304.636430,258.874987,33.155627,12.605816,synthetic
+2025-05-28,Snacks,Beverage and snack,273,281,false,false,false,20.2,23.2,77.905618,65.403218,7.182279,5.320121,synthetic
+2025-05-28,Dinner,Rice-based,524,556,false,false,false,20.2,23.2,273.513913,253.272027,12.169738,8.072148,synthetic
+2025-05-29,Breakfast,Light,519,498,false,false,false,29.5,0.0,188.151801,167.226314,10.871989,10.053498,synthetic
+2025-05-29,Lunch,South Indian,785,776,false,false,false,29.5,0.0,383.597194,357.888482,17.582794,8.125918,synthetic
+2025-05-29,Snacks,Beverage and snack,365,387,false,false,false,29.5,0.0,101.582515,93.714533,5.946758,1.921224,synthetic
+2025-05-29,Dinner,Rice-based,685,720,false,false,false,29.5,0.0,365.872600,310.706438,39.880297,15.285865,synthetic
+2025-05-30,Breakfast,Continental,274,302,false,false,false,33.9,0.0,104.509233,88.271083,8.442926,7.795224,synthetic
+2025-05-30,Lunch,Mixed,440,454,false,false,false,33.9,0.0,278.470862,239.256610,26.872339,12.341913,synthetic
+2025-05-30,Snacks,Savory,195,185,false,false,false,33.9,0.0,40.834975,38.034213,1.892336,0.908426,synthetic
+2025-05-30,Dinner,South Indian,372,365,false,false,false,33.9,0.0,191.367874,172.039466,13.411932,5.916476,synthetic
+2025-05-31,Breakfast,Continental,313,340,false,false,false,22.8,7.3,134.239779,114.286097,14.750769,5.202913,synthetic
+2025-05-31,Lunch,Rice-based,495,498,false,false,false,22.8,7.3,285.816079,254.367823,22.016413,9.431843,synthetic
+2025-05-31,Snacks,Fried,232,238,false,false,false,22.8,7.3,59.356468,50.538007,5.242546,3.575915,synthetic
+2025-05-31,Dinner,North Indian,431,448,false,false,false,22.8,7.3,215.645275,186.307762,18.944991,10.392522,synthetic
+2025-06-01,Breakfast,Continental,396,415,false,false,false,24.9,23.8,168.406416,144.072375,13.533661,10.800380,synthetic
+2025-06-01,Lunch,South Indian,591,583,false,false,false,24.9,23.8,313.866959,272.829361,30.450541,10.587057,synthetic
+2025-06-01,Snacks,Beverage and snack,278,265,false,false,false,24.9,23.8,63.261346,59.505950,1.920033,1.835363,synthetic
+2025-06-01,Dinner,South Indian,516,553,false,false,false,24.9,23.8,242.726898,224.157683,9.487789,9.081426,synthetic
+2025-06-02,Breakfast,Indian,375,404,false,false,false,24.5,0.0,129.802637,122.402556,4.787415,2.612666,synthetic
+2025-06-02,Lunch,Rice-based,580,582,false,false,false,24.5,0.0,314.312931,273.533937,20.829525,19.949469,synthetic
+2025-06-02,Snacks,Beverage and snack,274,283,false,false,false,24.5,0.0,72.345998,61.076917,5.831975,5.437106,synthetic
+2025-06-02,Dinner,Rice-based,507,532,false,false,false,24.5,0.0,249.365934,214.227232,25.985431,9.153271,synthetic
+2025-06-03,Breakfast,Indian,570,572,false,false,false,27.2,0.0,185.420520,169.416030,11.831429,4.173061,synthetic
+2025-06-03,Lunch,South Indian,870,839,false,false,false,27.2,0.0,437.569489,409.162289,13.167575,15.239625,synthetic
+2025-06-03,Snacks,Fried,401,361,false,false,false,27.2,0.0,90.716784,83.849540,4.920775,1.946469,synthetic
+2025-06-03,Dinner,Rice-based,765,729,false,false,false,27.2,0.0,322.294611,287.794150,17.903281,16.597180,synthetic
+2025-06-04,Breakfast,Light,602,569,false,false,false,17.5,0.0,213.805479,198.520454,10.999900,4.285125,synthetic
+2025-06-04,Lunch,North Indian,924,959,false,false,false,17.5,0.0,609.266639,527.973055,37.230740,44.062844,synthetic
+2025-06-04,Snacks,Savory,437,452,false,false,false,17.5,0.0,126.438562,109.775137,9.355274,7.308151,synthetic
+2025-06-04,Dinner,North Indian,818,887,false,false,false,17.5,0.0,492.582356,443.674561,29.342844,19.564951,synthetic
+2025-06-05,Breakfast,Light,404,441,false,false,false,30.2,0.0,143.789829,134.372607,6.701612,2.715610,synthetic
+2025-06-05,Lunch,South Indian,638,634,false,false,false,30.2,0.0,352.093697,306.946938,23.298125,21.848634,synthetic
+2025-06-05,Snacks,Savory,301,288,false,false,false,30.2,0.0,66.544674,60.467256,3.727944,2.349474,synthetic
+2025-06-05,Dinner,North Indian,567,576,false,false,false,30.2,0.0,317.483655,275.577605,31.691332,10.214718,synthetic
+2025-06-06,Breakfast,Continental,470,479,false,false,false,31.0,0.0,151.929755,135.668899,12.234608,4.026248,synthetic
+2025-06-06,Lunch,Mixed,717,788,false,false,false,31.0,0.0,407.002904,380.825429,18.689022,7.488453,synthetic
+2025-06-06,Snacks,Fried,340,356,false,false,false,31.0,0.0,104.504576,89.443632,8.500360,6.560584,synthetic
+2025-06-06,Dinner,South Indian,625,600,false,false,false,31.0,0.0,263.656196,241.875742,12.815896,8.964558,synthetic
+2025-06-07,Breakfast,Indian,262,283,false,false,false,26.1,0.0,98.169921,86.180465,7.753504,4.235952,synthetic
+2025-06-07,Lunch,Mixed,410,436,false,false,false,26.1,0.0,279.816970,240.373715,29.239343,10.203912,synthetic
+2025-06-07,Snacks,Savory,192,205,false,false,false,26.1,0.0,54.962305,48.162064,5.009703,1.790538,synthetic
+2025-06-07,Dinner,Mixed,351,353,false,false,false,26.1,0.0,160.903027,144.187964,7.762954,8.952109,synthetic
+2025-06-08,Breakfast,Light,309,333,false,false,false,17.4,0.0,119.490680,109.922296,4.461212,5.107172,synthetic
+2025-06-08,Lunch,North Indian,491,468,false,false,false,17.4,0.0,262.045289,246.030427,11.149049,4.865813,synthetic
+2025-06-08,Snacks,Fried,219,241,false,false,false,17.4,0.0,63.644008,56.289873,4.896375,2.457760,synthetic
+2025-06-08,Dinner,South Indian,432,422,false,false,false,17.4,0.0,202.545798,174.391542,16.783834,11.370422,synthetic
+2025-06-09,Breakfast,Light,479,453,false,false,false,30.0,0.0,166.778489,140.475305,17.269476,9.033708,synthetic
+2025-06-09,Lunch,Rice-based,744,756,false,false,false,30.0,0.0,420.641979,390.970292,22.183657,7.488030,synthetic
+2025-06-09,Snacks,Savory,339,322,false,false,false,30.0,0.0,70.369740,64.659522,4.097905,1.612313,synthetic
+2025-06-09,Dinner,South Indian,668,675,false,false,false,30.0,0.0,345.697122,312.511565,24.429707,8.755850,synthetic
+2025-06-10,Breakfast,Indian,591,639,false,false,false,23.0,0.0,223.985682,208.105949,10.451041,5.428692,synthetic
+2025-06-10,Lunch,Rice-based,926,918,false,false,false,23.0,0.0,528.608298,452.744982,53.444147,22.419169,synthetic
+2025-06-10,Snacks,Fried,444,429,false,false,false,23.0,0.0,126.136343,106.458121,12.783270,6.894952,synthetic
+2025-06-10,Dinner,South Indian,811,872,false,false,false,23.0,0.0,383.076439,347.275515,20.440966,15.359958,synthetic
+2025-06-11,Breakfast,Indian,477,450,false,false,false,27.8,0.0,160.068898,147.727037,7.314919,5.026942,synthetic
+2025-06-11,Lunch,Mixed,742,743,false,false,false,27.8,0.0,432.540581,366.307376,47.174427,19.058778,synthetic
+2025-06-11,Snacks,Beverage and snack,327,360,false,false,false,27.8,0.0,99.827279,87.873620,7.700931,4.252728,synthetic
+2025-06-11,Dinner,Rice-based,621,660,false,false,false,27.8,0.0,348.350709,310.974289,17.013610,20.362810,synthetic
+2025-06-12,Breakfast,Light,365,371,true,false,false,36.0,0.9,128.295214,119.843024,3.864936,4.587254,synthetic
+2025-06-12,Lunch,North Indian,573,607,true,false,false,36.0,0.9,362.812172,326.140034,18.943307,17.728831,synthetic
+2025-06-12,Snacks,Beverage and snack,261,259,true,false,false,36.0,0.9,54.431769,50.891512,1.973576,1.566681,synthetic
+2025-06-12,Dinner,South Indian,491,459,true,false,false,36.0,0.9,216.046763,196.593197,11.722636,7.730930,synthetic
+2025-06-13,Breakfast,Light,471,461,false,false,false,33.9,22.5,173.304227,160.938140,8.013655,4.352432,synthetic
+2025-06-13,Lunch,North Indian,727,698,false,false,false,33.9,22.5,395.927179,363.691633,25.106128,7.129418,synthetic
+2025-06-13,Snacks,Fried,338,355,false,false,false,33.9,22.5,105.824694,88.761447,13.208546,3.854701,synthetic
+2025-06-13,Dinner,South Indian,619,586,false,false,false,33.9,22.5,328.739266,278.908767,29.809010,20.021489,synthetic
+2025-06-14,Breakfast,Continental,364,355,false,false,false,26.4,22.2,126.348886,106.693597,10.508451,9.146838,synthetic
+2025-06-14,Lunch,Mixed,577,547,false,false,false,26.4,22.2,311.836152,278.052373,23.570103,10.213676,synthetic
+2025-06-14,Snacks,Beverage and snack,263,252,false,false,false,26.4,22.2,64.999935,55.606242,5.833713,3.559980,synthetic
+2025-06-14,Dinner,Mixed,487,528,false,false,false,26.4,22.2,274.379418,256.212694,8.618930,9.547794,synthetic
+2025-06-15,Breakfast,Continental,497,491,false,false,false,23.7,24.0,152.985331,143.914032,5.407834,3.663465,synthetic
+2025-06-15,Lunch,North Indian,762,815,false,false,false,23.7,24.0,500.326215,438.355176,37.353777,24.617262,synthetic
+2025-06-15,Snacks,Fried,352,360,false,false,false,23.7,24.0,98.813769,89.763501,5.358758,3.691510,synthetic
+2025-06-15,Dinner,South Indian,675,653,false,false,false,23.7,24.0,336.270660,282.258058,31.666791,22.345811,synthetic
+2025-06-16,Breakfast,Continental,369,397,false,false,false,30.8,0.0,149.063104,124.903127,18.700119,5.459858,synthetic
+2025-06-16,Lunch,Rice-based,594,532,false,false,false,30.8,0.0,256.582964,240.526576,11.975428,4.080960,synthetic
+2025-06-16,Snacks,Savory,266,271,false,false,false,30.8,0.0,61.313157,53.455541,6.093567,1.764049,synthetic
+2025-06-16,Dinner,North Indian,522,478,false,false,false,30.8,0.0,221.400144,203.853316,10.146160,7.400668,synthetic
+2025-06-17,Breakfast,Indian,381,413,false,false,false,19.5,0.0,134.418703,121.334982,6.364139,6.719582,synthetic
+2025-06-17,Lunch,Mixed,598,551,false,false,false,19.5,0.0,333.732274,279.685836,33.893809,20.152629,synthetic
+2025-06-17,Snacks,Fried,274,264,false,false,false,19.5,0.0,78.270500,65.420343,8.859431,3.990726,synthetic
+2025-06-17,Dinner,Rice-based,507,526,false,false,false,19.5,0.0,259.583760,222.788726,18.795668,17.999366,synthetic
+2025-06-18,Breakfast,Indian,300,280,false,false,false,30.7,0.0,98.667494,87.959887,5.639881,5.067726,synthetic
+2025-06-18,Lunch,South Indian,467,498,false,false,false,30.7,0.0,276.736689,234.338699,22.712182,19.685808,synthetic
+2025-06-18,Snacks,Savory,215,216,false,false,false,30.7,0.0,49.511612,43.271986,4.310905,1.928721,synthetic
+2025-06-18,Dinner,South Indian,403,421,false,false,false,30.7,0.0,237.657407,198.493899,18.450970,20.712538,synthetic
+2025-06-19,Breakfast,Continental,310,306,false,false,false,26.7,14.6,116.221738,100.559495,9.943906,5.718337,synthetic
+2025-06-19,Lunch,South Indian,464,502,false,false,false,26.7,14.6,279.269557,245.042021,26.156754,8.070782,synthetic
+2025-06-19,Snacks,Beverage and snack,212,234,false,false,false,26.7,14.6,55.117305,51.353018,2.081486,1.682801,synthetic
+2025-06-19,Dinner,Rice-based,410,388,false,false,false,26.7,14.6,179.531281,166.896293,8.633688,4.001300,synthetic
+2025-06-20,Breakfast,Continental,503,476,true,false,false,30.2,5.1,190.576340,168.279645,16.730137,5.566558,synthetic
+2025-06-20,Lunch,North Indian,761,764,true,false,false,30.2,5.1,392.390377,360.506401,18.198955,13.685021,synthetic
+2025-06-20,Snacks,Savory,358,370,true,false,false,30.2,5.1,91.306875,80.946142,7.084931,3.275802,synthetic
+2025-06-20,Dinner,Rice-based,683,651,true,false,false,30.2,5.1,352.296821,299.403376,33.038303,19.855142,synthetic
+2025-06-21,Breakfast,Light,406,381,false,false,false,20.5,7.4,131.811387,110.079288,15.318604,6.413495,synthetic
+2025-06-21,Lunch,North Indian,610,648,false,false,false,20.5,7.4,382.579180,319.543075,36.341150,26.694955,synthetic
+2025-06-21,Snacks,Fried,282,286,false,false,false,20.5,7.4,73.188497,61.379647,7.745237,4.063613,synthetic
+2025-06-21,Dinner,North Indian,526,559,false,false,false,20.5,7.4,255.278242,228.640302,19.715962,6.921978,synthetic
+2025-06-22,Breakfast,Light,481,494,false,false,false,35.6,12.0,169.330019,159.062729,6.258599,4.008691,synthetic
+2025-06-22,Lunch,South Indian,726,675,false,false,false,35.6,12.0,333.222958,289.180856,26.796572,17.245530,synthetic
+2025-06-22,Snacks,Fried,349,355,false,false,false,35.6,12.0,102.688687,89.260131,9.969087,3.459469,synthetic
+2025-06-22,Dinner,Rice-based,656,655,false,false,false,35.6,12.0,337.505271,297.627869,28.962542,10.914860,synthetic
+2025-06-23,Breakfast,Light,444,458,false,false,false,20.1,13.4,174.259998,148.953256,13.192474,12.114268,synthetic
+2025-06-23,Lunch,South Indian,712,728,false,false,false,20.1,13.4,336.195742,310.422947,16.684940,9.087855,synthetic
+2025-06-23,Snacks,Beverage and snack,331,298,false,false,false,20.1,13.4,73.522613,64.395473,4.870342,4.256798,synthetic
+2025-06-23,Dinner,North Indian,614,566,false,false,false,20.1,13.4,310.811974,281.099121,21.510763,8.202090,synthetic
+2025-06-24,Breakfast,Continental,457,485,false,false,false,19.0,0.0,149.833025,138.613178,5.111958,6.107889,synthetic
+2025-06-24,Lunch,South Indian,702,719,false,false,false,19.0,0.0,350.412915,318.372956,24.505311,7.534648,synthetic
+2025-06-24,Snacks,Fried,341,351,false,false,false,19.0,0.0,98.820445,88.333159,7.202896,3.284390,synthetic
+2025-06-24,Dinner,Rice-based,627,595,false,false,false,19.0,0.0,255.451356,231.635946,14.967797,8.847613,synthetic
+2025-06-25,Breakfast,Light,448,419,false,false,false,35.7,0.0,140.721660,119.311087,13.413245,7.997328,synthetic
+2025-06-25,Lunch,Mixed,687,637,false,false,false,35.7,0.0,380.568137,317.317422,34.679559,28.571156,synthetic
+2025-06-25,Snacks,Beverage and snack,313,302,false,false,false,35.7,0.0,74.323092,63.675412,6.037564,4.610116,synthetic
+2025-06-25,Dinner,South Indian,601,637,false,false,false,35.7,0.0,286.452855,249.808997,25.032510,11.611348,synthetic
+2025-06-26,Breakfast,Indian,438,417,false,false,false,20.5,0.0,150.605220,140.961458,7.325544,2.318218,synthetic
+2025-06-26,Lunch,South Indian,687,683,false,false,false,20.5,0.0,375.381715,333.836013,27.460857,14.084845,synthetic
+2025-06-26,Snacks,Fried,319,324,false,false,false,20.5,0.0,85.017843,73.663849,7.644064,3.709930,synthetic
+2025-06-26,Dinner,Rice-based,602,573,false,false,false,20.5,0.0,279.899681,248.925703,19.299229,11.674749,synthetic
+2025-06-27,Breakfast,Continental,587,596,false,false,false,35.1,0.0,192.086733,171.212141,14.011932,6.862660,synthetic
+2025-06-27,Lunch,South Indian,916,887,false,false,false,35.1,0.0,475.964288,412.023966,34.986333,28.953989,synthetic
+2025-06-27,Snacks,Fried,416,459,false,false,false,35.1,0.0,120.567550,102.844934,11.751433,5.971183,synthetic
+2025-06-27,Dinner,Mixed,785,748,false,false,false,35.1,0.0,337.479225,313.593316,14.983595,8.902314,synthetic
+2025-06-28,Breakfast,Light,271,250,false,false,false,32.9,0.0,94.301155,88.915159,3.707608,1.678388,synthetic
+2025-06-28,Lunch,Rice-based,414,407,false,false,false,32.9,0.0,230.341155,202.023870,13.050335,15.266950,synthetic
+2025-06-28,Snacks,Fried,191,207,false,false,false,32.9,0.0,56.498401,52.140764,2.877341,1.480296,synthetic
+2025-06-28,Dinner,North Indian,372,353,false,false,false,32.9,0.0,164.875825,153.145696,5.353752,6.376377,synthetic
+2025-06-29,Breakfast,Light,485,459,false,false,false,27.4,11.6,146.982270,132.267103,11.199175,3.515992,synthetic
+2025-06-29,Lunch,North Indian,730,736,false,false,false,27.4,11.6,453.226740,400.599945,39.110514,13.516281,synthetic
+2025-06-29,Snacks,Savory,351,340,false,false,false,27.4,11.6,82.954853,75.812915,4.495289,2.646649,synthetic
+2025-06-29,Dinner,Rice-based,660,672,false,false,false,27.4,11.6,319.642505,290.197950,17.892598,11.551957,synthetic
+2025-06-30,Breakfast,Indian,372,390,false,false,false,26.9,23.8,158.217054,139.598503,12.925371,5.693180,synthetic
+2025-06-30,Lunch,Mixed,576,624,false,false,false,26.9,23.8,408.024670,344.811410,37.678846,25.534414,synthetic
+2025-06-30,Snacks,Savory,269,286,false,false,false,26.9,23.8,72.219174,61.556659,5.777842,4.884673,synthetic
+2025-06-30,Dinner,South Indian,527,471,false,false,false,26.9,23.8,262.819337,231.505305,22.132201,9.181831,synthetic
+2025-07-01,Breakfast,Light,390,369,false,false,false,21.3,0.0,137.828907,127.309138,5.768394,4.751375,synthetic
+2025-07-01,Lunch,Mixed,609,651,false,false,false,21.3,0.0,414.445795,351.667091,29.469542,33.309162,synthetic
+2025-07-01,Snacks,Fried,275,262,false,false,false,21.3,0.0,59.463399,53.765226,4.153023,1.545150,synthetic
+2025-07-01,Dinner,South Indian,524,513,false,false,false,21.3,0.0,250.011827,210.993190,21.869179,17.149458,synthetic
+2025-07-02,Breakfast,Light,508,497,false,false,false,23.6,0.0,205.339736,174.337333,20.476428,10.525975,synthetic
+2025-07-02,Lunch,South Indian,824,733,false,false,false,23.6,0.0,412.371846,348.897746,40.965896,22.508204,synthetic
+2025-07-02,Snacks,Beverage and snack,369,352,false,false,false,23.6,0.0,85.328031,72.338923,8.596132,4.392976,synthetic
+2025-07-02,Dinner,South Indian,699,710,false,false,false,23.6,0.0,342.565332,287.381269,27.629845,27.554218,synthetic
+2025-07-03,Breakfast,Indian,493,459,false,false,false,22.4,0.0,164.066894,147.928699,11.335486,4.802709,synthetic
+2025-07-03,Lunch,South Indian,774,801,false,false,false,22.4,0.0,447.951933,408.123259,20.623186,19.205488,synthetic
+2025-07-03,Snacks,Savory,344,341,false,false,false,22.4,0.0,83.691549,76.993807,4.577986,2.119756,synthetic
+2025-07-03,Dinner,South Indian,656,662,false,false,false,22.4,0.0,324.068593,271.141618,28.795456,24.131519,synthetic
+2025-07-04,Breakfast,Light,368,381,false,false,false,19.4,0.0,143.750853,127.298640,10.343056,6.109157,synthetic
+2025-07-04,Lunch,South Indian,568,549,false,false,false,19.4,0.0,273.416304,236.031851,25.198236,12.186217,synthetic
+2025-07-04,Snacks,Fried,252,276,false,false,false,19.4,0.0,60.288898,56.159356,2.183015,1.946527,synthetic
+2025-07-04,Dinner,South Indian,490,450,false,false,false,19.4,0.0,220.613593,188.419566,24.165621,8.028406,synthetic
+2025-07-05,Breakfast,Light,359,362,false,false,false,29.7,0.0,125.129162,109.605479,8.032565,7.491118,synthetic
+2025-07-05,Lunch,Rice-based,557,552,false,false,false,29.7,0.0,305.676311,281.722387,13.817224,10.136700,synthetic
+2025-07-05,Snacks,Beverage and snack,266,253,false,false,false,29.7,0.0,68.648978,59.760420,4.099740,4.788818,synthetic
+2025-07-05,Dinner,South Indian,511,526,false,false,false,29.7,0.0,246.923597,223.277746,17.158167,6.487684,synthetic
+2025-07-06,Breakfast,Continental,424,391,false,false,false,31.5,20.5,157.747976,133.347839,12.806492,11.593645,synthetic
+2025-07-06,Lunch,Mixed,635,616,false,false,false,31.5,20.5,352.157537,302.616091,23.646621,25.894825,synthetic
+2025-07-06,Snacks,Fried,299,278,false,false,false,31.5,20.5,82.144823,71.135265,7.056915,3.952643,synthetic
+2025-07-06,Dinner,South Indian,585,604,false,false,false,31.5,20.5,275.670340,241.585311,17.829243,16.255786,synthetic
+2025-07-07,Breakfast,Continental,456,427,false,false,false,25.3,0.0,164.418761,137.031877,18.918428,8.468456,synthetic
+2025-07-07,Lunch,Rice-based,708,637,false,false,false,25.3,0.0,344.142143,314.327837,13.701924,16.112382,synthetic
+2025-07-07,Snacks,Savory,321,296,false,false,false,25.3,0.0,74.954963,66.963910,4.948023,3.043030,synthetic
+2025-07-07,Dinner,South Indian,610,629,false,false,false,25.3,0.0,274.133915,258.313434,11.535202,4.285279,synthetic
+2025-07-08,Breakfast,Indian,591,575,false,false,false,19.0,0.0,173.832059,162.772055,5.792590,5.267414,synthetic
+2025-07-08,Lunch,Mixed,933,885,false,false,false,19.0,0.0,546.118596,485.239598,39.797736,21.081262,synthetic
+2025-07-08,Snacks,Savory,422,398,false,false,false,19.0,0.0,90.330986,80.188829,5.344432,4.797725,synthetic
+2025-07-08,Dinner,North Indian,840,821,false,false,false,19.0,0.0,477.717992,410.554441,49.250793,17.912758,synthetic
+2025-07-09,Breakfast,Indian,421,405,false,false,false,27.0,0.0,157.924245,140.519033,12.936365,4.468847,synthetic
+2025-07-09,Lunch,South Indian,646,601,false,false,false,27.0,0.0,321.599616,290.321894,23.695001,7.582721,synthetic
+2025-07-09,Snacks,Beverage and snack,302,288,false,false,false,27.0,0.0,76.785983,65.640164,7.303265,3.842554,synthetic
+2025-07-09,Dinner,Mixed,576,589,false,false,false,27.0,0.0,331.161664,283.035918,31.983633,16.142113,synthetic
+2025-07-10,Breakfast,Light,363,388,false,false,false,26.7,0.0,138.143579,128.967577,5.710406,3.465596,synthetic
+2025-07-10,Lunch,Mixed,573,594,false,false,false,26.7,0.0,338.729302,298.097967,24.203730,16.427605,synthetic
+2025-07-10,Snacks,Beverage and snack,251,247,false,false,false,26.7,0.0,56.531523,51.588717,2.458774,2.484032,synthetic
+2025-07-10,Dinner,Rice-based,499,495,false,false,false,26.7,0.0,267.817799,242.557344,18.002114,7.258341,synthetic
+2025-07-11,Breakfast,Continental,586,558,false,false,false,27.9,0.0,191.851217,176.485463,10.817322,4.548432,synthetic
+2025-07-11,Lunch,Rice-based,888,851,false,false,false,27.9,0.0,425.982596,376.702623,24.353808,24.926165,synthetic
+2025-07-11,Snacks,Fried,396,384,false,false,false,27.9,0.0,107.328371,92.818277,8.933257,5.576837,synthetic
+2025-07-11,Dinner,North Indian,762,828,false,false,false,27.9,0.0,421.653402,372.458283,29.556222,19.638897,synthetic
+2025-07-12,Breakfast,Indian,382,370,false,false,false,32.9,0.0,149.612321,130.112490,9.744723,9.755108,synthetic
+2025-07-12,Lunch,Mixed,587,589,false,false,false,32.9,0.0,350.262976,322.820965,18.781415,8.660596,synthetic
+2025-07-12,Snacks,Beverage and snack,277,248,false,false,false,32.9,0.0,60.827325,56.494390,2.791251,1.541684,synthetic
+2025-07-12,Dinner,Mixed,517,512,false,false,false,32.9,0.0,283.820421,239.780278,31.751534,12.288609,synthetic
+2025-07-13,Breakfast,Continental,363,396,false,false,false,23.5,0.0,145.573484,124.337438,12.348930,8.887116,synthetic
+2025-07-13,Lunch,South Indian,583,544,false,false,false,23.5,0.0,333.197406,281.995690,37.702577,13.499139,synthetic
+2025-07-13,Snacks,Beverage and snack,261,285,false,false,false,23.5,0.0,69.048839,60.576782,5.480637,2.991420,synthetic
+2025-07-13,Dinner,South Indian,511,476,false,false,false,23.5,0.0,240.168160,207.343773,17.630491,15.193896,synthetic
+2025-07-14,Breakfast,Continental,564,600,false,false,false,19.8,0.0,196.647827,176.373030,12.793465,7.481332,synthetic
+2025-07-14,Lunch,South Indian,887,821,false,false,false,19.8,0.0,438.617706,407.990253,16.271859,14.355594,synthetic
+2025-07-14,Snacks,Fried,408,429,false,false,false,19.8,0.0,99.840124,87.345448,6.652007,5.842669,synthetic
+2025-07-14,Dinner,North Indian,789,774,false,false,false,19.8,0.0,460.019965,386.862258,42.809785,30.347922,synthetic
+2025-07-15,Breakfast,Light,256,246,true,false,false,28.7,0.0,79.400743,70.178180,4.536849,4.685714,synthetic
+2025-07-15,Lunch,South Indian,409,379,true,false,false,28.7,0.0,199.965090,176.712828,12.890694,10.361568,synthetic
+2025-07-15,Snacks,Savory,184,167,true,false,false,28.7,0.0,38.673434,32.440221,4.712753,1.520460,synthetic
+2025-07-15,Dinner,North Indian,350,340,true,false,false,28.7,0.0,156.741139,142.399046,9.630782,4.711311,synthetic
+2025-07-16,Breakfast,Indian,97,90,false,true,false,27.0,0.0,31.111142,28.388678,1.866726,0.855738,synthetic
+2025-07-16,Lunch,Mixed,149,149,false,true,false,27.0,0.0,84.109930,72.149297,8.871542,3.089091,synthetic
+2025-07-16,Snacks,Savory,69,65,false,true,false,27.0,0.0,16.178886,15.234726,0.441472,0.502688,synthetic
+2025-07-16,Dinner,Mixed,133,126,false,true,false,27.0,0.0,56.386677,53.080746,1.861940,1.443991,synthetic
+2025-07-17,Breakfast,Continental,477,465,false,false,false,25.0,0.0,146.631532,136.916053,6.579852,3.135627,synthetic
+2025-07-17,Lunch,North Indian,762,711,false,false,false,25.0,0.0,410.996914,376.162236,20.603464,14.231214,synthetic
+2025-07-17,Snacks,Fried,356,344,false,false,false,25.0,0.0,87.454293,78.659554,4.350870,4.443869,synthetic
+2025-07-17,Dinner,Rice-based,647,649,false,false,false,25.0,0.0,313.874110,295.766460,11.368221,6.739429,synthetic
+2025-07-18,Breakfast,Light,322,322,false,false,false,19.8,0.0,115.602201,107.694007,4.920125,2.988069,synthetic
+2025-07-18,Lunch,Mixed,502,515,false,false,false,19.8,0.0,305.587465,280.979401,18.574438,6.033626,synthetic
+2025-07-18,Snacks,Savory,235,252,false,false,false,19.8,0.0,67.448982,57.365893,7.572069,2.511020,synthetic
+2025-07-18,Dinner,Rice-based,455,470,false,false,false,19.8,0.0,252.642310,230.944662,16.767049,4.930599,synthetic
+2025-07-19,Breakfast,Continental,266,238,false,false,false,35.4,0.0,83.126226,76.667708,3.669082,2.789436,synthetic
+2025-07-19,Lunch,South Indian,391,367,false,false,false,35.4,0.0,228.853008,197.291827,23.376405,8.184776,synthetic
+2025-07-19,Snacks,Beverage and snack,184,190,false,false,false,35.4,0.0,45.881848,40.870636,2.985519,2.025693,synthetic
+2025-07-19,Dinner,Rice-based,344,360,false,false,false,35.4,0.0,168.946565,148.215004,11.380988,9.350573,synthetic
+2025-07-20,Breakfast,Indian,407,375,false,false,false,34.9,0.0,129.559584,110.194937,10.830776,8.533871,synthetic
+2025-07-20,Lunch,Mixed,610,581,false,false,false,34.9,0.0,341.896180,295.025962,36.101439,10.768779,synthetic
+2025-07-20,Snacks,Savory,278,293,false,false,false,34.9,0.0,69.312043,65.058615,2.843089,1.410339,synthetic
+2025-07-20,Dinner,Rice-based,529,506,false,false,false,34.9,0.0,218.687616,197.470955,14.182629,7.034032,synthetic
+2025-07-21,Breakfast,Continental,558,559,false,false,false,20.5,13.9,185.890253,165.764211,14.115795,6.010247,synthetic
+2025-07-21,Lunch,South Indian,844,839,false,false,false,20.5,13.9,400.723651,355.349822,34.930216,10.443613,synthetic
+2025-07-21,Snacks,Beverage and snack,393,406,false,false,false,20.5,13.9,99.300211,85.221770,7.259018,6.819423,synthetic
+2025-07-21,Dinner,Mixed,755,689,false,false,false,20.5,13.9,372.648351,337.093200,24.935923,10.619228,synthetic
+2025-07-22,Breakfast,Indian,436,422,false,false,false,18.8,13.0,143.014157,124.754745,13.219150,5.040262,synthetic
+2025-07-22,Lunch,South Indian,686,674,false,false,false,18.8,13.0,416.670890,353.574321,35.822413,27.274156,synthetic
+2025-07-22,Snacks,Savory,316,289,false,false,false,18.8,13.0,67.284675,57.849971,5.973831,3.460873,synthetic
+2025-07-22,Dinner,Rice-based,608,567,false,false,false,18.8,13.0,251.866671,234.882443,11.087386,5.896842,synthetic
+2025-07-23,Breakfast,Light,292,267,true,false,false,27.1,0.0,98.296610,86.074181,6.478348,5.744081,synthetic
+2025-07-23,Lunch,Mixed,450,432,true,false,false,27.1,0.0,248.653331,222.689879,17.160678,8.802774,synthetic
+2025-07-23,Snacks,Savory,201,204,true,false,false,27.1,0.0,48.989154,44.029559,3.633517,1.326078,synthetic
+2025-07-23,Dinner,South Indian,385,413,true,false,false,27.1,0.0,211.976270,181.859452,19.140999,10.975819,synthetic
+2025-07-24,Breakfast,Indian,317,303,false,false,false,19.7,0.0,113.280277,103.172115,5.335596,4.772566,synthetic
+2025-07-24,Lunch,Rice-based,478,500,false,false,false,19.7,0.0,264.608478,229.939607,22.626388,12.042483,synthetic
+2025-07-24,Snacks,Beverage and snack,218,237,false,false,false,19.7,0.0,60.634647,50.991820,6.186885,3.455942,synthetic
+2025-07-24,Dinner,Mixed,416,404,false,false,false,19.7,0.0,196.829637,169.681919,20.534940,6.612778,synthetic
+2025-07-25,Breakfast,Indian,336,348,false,false,false,25.9,15.9,122.507950,114.915040,4.605765,2.987145,synthetic
+2025-07-25,Lunch,South Indian,520,552,false,false,false,25.9,15.9,331.789511,284.377137,29.554579,17.857795,synthetic
+2025-07-25,Snacks,Savory,252,239,false,false,false,25.9,15.9,61.711950,57.088028,2.689087,1.934835,synthetic
+2025-07-25,Dinner,South Indian,460,446,false,false,false,25.9,15.9,245.785341,208.492042,24.422359,12.870940,synthetic
+2025-07-26,Breakfast,Indian,270,254,false,false,false,34.0,18.1,86.245621,72.704391,7.901237,5.639993,synthetic
+2025-07-26,Lunch,Mixed,441,457,false,false,false,34.0,18.1,220.154919,206.629303,8.017554,5.508062,synthetic
+2025-07-26,Snacks,Fried,196,181,false,false,false,34.0,18.1,45.864525,41.897282,2.264486,1.702757,synthetic
+2025-07-26,Dinner,South Indian,382,356,false,false,false,34.0,18.1,172.760869,162.099269,6.010831,4.650769,synthetic
+2025-07-27,Breakfast,Light,290,295,false,false,false,30.0,0.0,114.082546,96.974302,8.383230,8.725014,synthetic
+2025-07-27,Lunch,Rice-based,433,430,false,false,false,30.0,0.0,257.577617,223.314263,22.752307,11.511047,synthetic
+2025-07-27,Snacks,Beverage and snack,202,203,false,false,false,30.0,0.0,53.637801,45.144524,5.412676,3.080601,synthetic
+2025-07-27,Dinner,North Indian,391,355,false,false,false,30.0,0.0,177.316805,165.346042,7.841423,4.129340,synthetic
+2025-07-28,Breakfast,Light,581,603,false,false,false,31.9,2.1,207.429187,186.304901,10.174447,10.949839,synthetic
+2025-07-28,Lunch,South Indian,892,804,false,false,false,31.9,2.1,455.794969,406.253262,32.004352,17.537355,synthetic
+2025-07-28,Snacks,Fried,409,432,false,false,false,31.9,2.1,115.880552,101.876846,8.430304,5.573402,synthetic
+2025-07-28,Dinner,North Indian,750,817,false,false,false,31.9,2.1,407.609053,342.364246,36.439701,28.805106,synthetic
+2025-07-29,Breakfast,Light,310,328,false,false,false,28.9,0.0,121.543424,107.065021,8.450411,6.027992,synthetic
+2025-07-29,Lunch,South Indian,481,513,false,false,false,28.9,0.0,297.973805,271.479241,13.511579,12.982985,synthetic
+2025-07-29,Snacks,Beverage and snack,226,205,false,false,false,28.9,0.0,48.300481,40.831693,3.688222,3.780566,synthetic
+2025-07-29,Dinner,Rice-based,434,452,false,false,false,28.9,0.0,229.319691,197.891464,20.696348,10.731879,synthetic
+2025-07-30,Breakfast,Indian,613,567,false,false,false,24.6,0.0,200.002175,167.288457,19.081344,13.632374,synthetic
+2025-07-30,Lunch,South Indian,917,867,false,false,false,24.6,0.0,487.925970,457.188652,19.226807,11.510511,synthetic
+2025-07-30,Snacks,Savory,438,440,false,false,false,24.6,0.0,112.904653,98.982025,10.638264,3.284364,synthetic
+2025-07-30,Dinner,South Indian,827,744,false,false,false,24.6,0.0,394.590995,344.014980,29.337308,21.238707,synthetic
+2025-07-31,Breakfast,Indian,444,424,false,false,false,26.3,0.0,163.135572,142.626739,12.443474,8.065359,synthetic
+2025-07-31,Lunch,South Indian,685,716,false,false,false,26.3,0.0,409.448868,348.898475,30.891549,29.658844,synthetic
+2025-07-31,Snacks,Savory,318,325,false,false,false,26.3,0.0,87.075356,74.746551,6.632338,5.696467,synthetic
+2025-07-31,Dinner,South Indian,608,643,false,false,false,26.3,0.0,275.159955,253.726735,13.421440,8.011780,synthetic
+2025-08-01,Breakfast,Light,412,431,false,false,false,18.4,0.0,162.502631,143.578475,13.325320,5.598836,synthetic
+2025-08-01,Lunch,South Indian,640,654,false,false,false,18.4,0.0,385.863574,331.359589,40.837098,13.666887,synthetic
+2025-08-01,Snacks,Fried,285,279,false,false,false,18.4,0.0,72.293831,65.477655,4.296977,2.519199,synthetic
+2025-08-01,Dinner,South Indian,548,563,false,false,false,18.4,0.0,291.529949,273.272186,8.342074,9.915689,synthetic
+2025-08-02,Breakfast,Continental,516,471,false,false,false,33.6,0.0,148.026060,133.832901,7.014071,7.179088,synthetic
+2025-08-02,Lunch,North Indian,790,775,false,false,false,33.6,0.0,490.471011,423.801028,49.765512,16.904471,synthetic
+2025-08-02,Snacks,Savory,371,382,false,false,false,33.6,0.0,84.987057,76.916399,6.229046,1.841612,synthetic
+2025-08-02,Dinner,South Indian,721,707,false,false,false,33.6,0.0,353.364570,316.597312,20.553555,16.213703,synthetic
+2025-08-03,Breakfast,Light,472,473,false,false,false,32.1,0.0,164.606043,150.377933,7.777020,6.451090,synthetic
+2025-08-03,Lunch,South Indian,724,774,false,false,false,32.1,0.0,376.063284,345.074178,14.222954,16.766152,synthetic
+2025-08-03,Snacks,Beverage and snack,330,335,false,false,false,32.1,0.0,92.268725,81.845723,6.991557,3.431445,synthetic
+2025-08-03,Dinner,South Indian,653,596,false,false,false,32.1,0.0,269.502566,242.784635,12.890200,13.827731,synthetic
+2025-08-04,Breakfast,Indian,354,355,false,false,false,18.5,12.5,121.072812,107.087415,6.451090,7.534307,synthetic
+2025-08-04,Lunch,North Indian,554,503,false,false,false,18.5,12.5,311.872346,271.168498,24.783281,15.920567,synthetic
+2025-08-04,Snacks,Beverage and snack,248,232,false,false,false,18.5,12.5,59.543563,54.568744,2.567685,2.407134,synthetic
+2025-08-04,Dinner,South Indian,484,498,false,false,false,18.5,12.5,252.213664,235.099547,9.543842,7.570275,synthetic
+2025-08-05,Breakfast,Light,427,447,false,false,false,28.5,21.1,177.181333,155.074457,10.286028,11.820848,synthetic
+2025-08-05,Lunch,North Indian,643,622,false,false,false,28.5,21.1,355.063888,301.706618,40.066935,13.290335,synthetic
+2025-08-05,Snacks,Beverage and snack,302,309,false,false,false,28.5,21.1,66.917600,61.252819,3.583320,2.081461,synthetic
+2025-08-05,Dinner,North Indian,556,590,false,false,false,28.5,21.1,334.119062,282.903266,37.380718,13.835078,synthetic
+2025-08-06,Breakfast,Light,415,459,false,false,false,26.1,0.0,169.324079,149.864693,14.998616,4.460770,synthetic
+2025-08-06,Lunch,Rice-based,674,660,false,false,false,26.1,0.0,364.876659,319.150144,23.103498,22.623017,synthetic
+2025-08-06,Snacks,Savory,308,325,false,false,false,26.1,0.0,76.124126,68.774919,4.838884,2.510323,synthetic
+2025-08-06,Dinner,South Indian,580,570,false,false,false,26.1,0.0,300.310756,268.357437,23.326812,8.626507,synthetic
+2025-08-07,Breakfast,Light,108,98,false,true,false,22.6,10.9,34.820474,29.764178,3.547083,1.509213,synthetic
+2025-08-07,Lunch,North Indian,164,175,false,true,false,22.6,10.9,96.151403,86.488991,5.041938,4.620474,synthetic
+2025-08-07,Snacks,Fried,73,70,false,true,false,22.6,10.9,16.440950,14.315271,1.068933,1.056746,synthetic
+2025-08-07,Dinner,Rice-based,145,137,false,true,false,22.6,10.9,63.294545,55.826713,3.407231,4.060601,synthetic
+2025-08-08,Breakfast,Indian,417,401,false,false,false,20.0,0.0,137.226294,122.686893,6.760607,7.778794,synthetic
+2025-08-08,Lunch,South Indian,671,692,false,false,false,20.0,0.0,375.271541,334.366234,18.935314,21.969993,synthetic
+2025-08-08,Snacks,Beverage and snack,298,296,false,false,false,20.0,0.0,77.073369,65.576848,7.804930,3.691591,synthetic
+2025-08-08,Dinner,Rice-based,569,569,false,false,false,20.0,0.0,245.208247,226.114190,10.090710,9.003347,synthetic
+2025-08-09,Breakfast,Light,398,376,false,false,false,23.6,12.2,134.896485,116.562242,8.274780,10.059463,synthetic
+2025-08-09,Lunch,Rice-based,637,662,false,false,false,23.6,12.2,381.148219,330.349800,24.417450,26.380969,synthetic
+2025-08-09,Snacks,Savory,289,283,false,false,false,23.6,12.2,65.172213,58.105490,5.376144,1.690579,synthetic
+2025-08-09,Dinner,Mixed,546,507,false,false,false,23.6,12.2,284.350675,250.777926,19.892753,13.679996,synthetic
+2025-08-10,Breakfast,Light,247,235,false,false,false,30.1,0.0,79.475787,71.241543,3.737551,4.496693,synthetic
+2025-08-10,Lunch,Rice-based,386,374,false,false,false,30.1,0.0,210.957931,182.914514,14.698287,13.345130,synthetic
+2025-08-10,Snacks,Beverage and snack,174,185,false,false,false,30.1,0.0,41.079801,36.149094,3.330774,1.599933,synthetic
+2025-08-10,Dinner,South Indian,336,303,false,false,false,30.1,0.0,136.192763,122.877265,8.036486,5.279012,synthetic
+2025-08-11,Breakfast,Light,290,305,false,false,false,30.0,3.5,100.072637,90.769806,6.434755,2.868076,synthetic
+2025-08-11,Lunch,Mixed,447,448,false,false,false,30.0,3.5,261.459741,222.320724,27.074132,12.064885,synthetic
+2025-08-11,Snacks,Savory,201,208,false,false,false,30.0,3.5,54.663365,49.362962,4.037265,1.263138,synthetic
+2025-08-11,Dinner,Mixed,396,386,false,false,false,30.0,3.5,215.383431,179.858783,22.488734,13.035914,synthetic
+2025-08-12,Breakfast,Continental,429,432,false,false,false,29.5,0.0,145.613898,131.876911,7.409550,6.327437,synthetic
+2025-08-12,Lunch,Rice-based,664,684,false,false,false,29.5,0.0,404.975217,353.516442,38.576283,12.882492,synthetic
+2025-08-12,Snacks,Fried,313,314,false,false,false,29.5,0.0,74.044909,65.369795,5.492820,3.182294,synthetic
+2025-08-12,Dinner,North Indian,579,576,false,false,false,29.5,0.0,313.457786,277.399477,17.413397,18.644912,synthetic
+2025-08-13,Breakfast,Indian,458,431,false,false,false,18.5,0.0,156.859117,141.531475,10.734172,4.593470,synthetic
+2025-08-13,Lunch,Rice-based,670,640,false,false,false,18.5,0.0,345.266811,290.054790,41.198752,14.013269,synthetic
+2025-08-13,Snacks,Beverage and snack,316,316,false,false,false,18.5,0.0,65.848891,61.186750,2.277090,2.385051,synthetic
+2025-08-13,Dinner,Rice-based,605,585,false,false,false,18.5,0.0,251.528674,234.812830,7.963631,8.752213,synthetic
+2025-08-14,Breakfast,Indian,401,410,false,false,false,17.8,12.4,142.254752,130.205460,7.374180,4.675112,synthetic
+2025-08-14,Lunch,Mixed,627,648,false,false,false,17.8,12.4,323.730331,299.317208,18.072413,6.340710,synthetic
+2025-08-14,Snacks,Fried,284,261,false,false,false,17.8,12.4,62.605511,55.832921,4.636816,2.135774,synthetic
+2025-08-14,Dinner,South Indian,554,574,false,false,false,17.8,12.4,314.038530,271.884682,20.443837,21.710011,synthetic
+2025-08-15,Breakfast,Light,510,493,false,false,false,28.4,0.0,196.614618,168.745111,20.660765,7.208742,synthetic
+2025-08-15,Lunch,Rice-based,775,834,false,false,false,28.4,0.0,437.700646,410.478863,20.636305,6.585478,synthetic
+2025-08-15,Snacks,Savory,364,377,false,false,false,28.4,0.0,92.787292,78.269585,7.524636,6.993071,synthetic
+2025-08-15,Dinner,North Indian,695,735,false,false,false,28.4,0.0,418.600271,353.205785,48.007799,17.386687,synthetic
+2025-08-16,Breakfast,Indian,282,293,false,false,false,20.2,13.7,118.525209,102.274680,8.367145,7.883384,synthetic
+2025-08-16,Lunch,South Indian,432,432,false,false,false,20.2,13.7,244.694982,225.541626,13.694875,5.458481,synthetic
+2025-08-16,Snacks,Beverage and snack,204,202,false,false,false,20.2,13.7,44.926088,41.641810,1.773433,1.510845,synthetic
+2025-08-16,Dinner,South Indian,382,352,false,false,false,20.2,13.7,187.265002,160.592201,17.037622,9.635179,synthetic
+2025-08-17,Breakfast,Continental,367,344,false,false,false,29.3,0.0,113.044111,98.104427,9.850842,5.088842,synthetic
+2025-08-17,Lunch,Rice-based,560,580,false,false,false,29.3,0.0,272.313267,249.012530,15.658450,7.642287,synthetic
+2025-08-17,Snacks,Beverage and snack,250,257,false,false,false,29.3,0.0,73.936957,62.900904,7.355447,3.680606,synthetic
+2025-08-17,Dinner,Mixed,474,494,false,false,false,29.3,0.0,246.331945,216.538760,15.575909,14.217276,synthetic
+2025-08-18,Breakfast,Light,561,581,false,false,false,28.1,0.0,223.900134,195.431681,14.013523,14.454930,synthetic
+2025-08-18,Lunch,North Indian,863,820,false,false,false,28.1,0.0,400.599789,366.691260,18.794847,15.113682,synthetic
+2025-08-18,Snacks,Beverage and snack,395,384,false,false,false,28.1,0.0,104.234296,86.940323,12.138376,5.155597,synthetic
+2025-08-18,Dinner,North Indian,737,729,false,false,false,28.1,0.0,396.810221,335.645499,30.512199,30.652523,synthetic
+2025-08-19,Breakfast,Continental,284,299,false,false,false,24.7,0.0,118.893359,104.749654,10.753942,3.389763,synthetic
+2025-08-19,Lunch,Rice-based,424,420,false,false,false,24.7,0.0,216.912053,184.161164,22.567834,10.183055,synthetic
+2025-08-19,Snacks,Fried,201,193,false,false,false,24.7,0.0,46.088421,40.421614,2.635355,3.031452,synthetic
+2025-08-19,Dinner,Rice-based,380,349,false,false,false,24.7,0.0,180.057749,157.460648,12.694941,9.902160,synthetic
+2025-08-20,Breakfast,Indian,466,472,false,false,false,23.6,12.5,166.690996,153.199510,6.193380,7.298106,synthetic
+2025-08-20,Lunch,Rice-based,747,697,false,false,false,23.6,12.5,342.929582,298.495154,27.610262,16.824166,synthetic
+2025-08-20,Snacks,Beverage and snack,338,335,false,false,false,23.6,12.5,81.363198,71.809300,5.210198,4.343700,synthetic
+2025-08-20,Dinner,Rice-based,635,600,false,false,false,23.6,12.5,289.291101,250.314581,27.292284,11.684236,synthetic
+2025-08-21,Breakfast,Continental,423,400,false,false,false,30.3,0.7,150.614033,137.016455,8.134863,5.462715,synthetic
+2025-08-21,Lunch,Mixed,668,670,false,false,false,30.3,0.7,395.318405,331.892310,40.364637,23.061458,synthetic
+2025-08-21,Snacks,Fried,302,292,false,false,false,30.3,0.7,79.989882,73.638073,2.925356,3.426453,synthetic
+2025-08-21,Dinner,Mixed,566,562,false,false,false,30.3,0.7,302.157694,264.879741,19.045592,18.232361,synthetic
+2025-08-22,Breakfast,Light,296,274,false,false,false,23.9,0.0,107.943679,97.149809,6.602172,4.191698,synthetic
+2025-08-22,Lunch,North Indian,461,494,false,false,false,23.9,0.0,265.211481,229.929842,27.021724,8.259915,synthetic
+2025-08-22,Snacks,Savory,213,195,false,false,false,23.9,0.0,44.217065,38.358210,3.214606,2.644249,synthetic
+2025-08-22,Dinner,South Indian,417,428,false,false,false,23.9,0.0,184.662945,170.060141,11.169087,3.433717,synthetic
+2025-08-23,Breakfast,Indian,386,368,false,false,false,33.8,13.2,129.102397,108.107032,10.120699,10.874666,synthetic
+2025-08-23,Lunch,North Indian,618,561,false,false,false,33.8,13.2,296.871620,270.752917,12.657699,13.461004,synthetic
+2025-08-23,Snacks,Beverage and snack,278,264,false,false,false,33.8,13.2,67.524355,57.289250,6.338057,3.897048,synthetic
+2025-08-23,Dinner,Mixed,552,493,false,false,false,33.8,13.2,273.148151,242.378528,23.380834,7.388789,synthetic
+2025-08-24,Breakfast,Light,287,285,false,false,false,28.0,23.9,104.586382,96.976075,3.568693,4.041614,synthetic
+2025-08-24,Lunch,Rice-based,449,444,false,false,false,28.0,23.9,222.884858,199.164065,11.394521,12.326272,synthetic
+2025-08-24,Snacks,Beverage and snack,207,210,false,false,false,28.0,23.9,52.964910,44.658601,5.662009,2.644300,synthetic
+2025-08-24,Dinner,Rice-based,390,374,false,false,false,28.0,23.9,197.559484,182.310139,8.292662,6.956683,synthetic
+2025-08-25,Breakfast,Continental,508,501,false,false,false,24.1,11.8,160.224460,142.382225,11.404004,6.438231,synthetic
+2025-08-25,Lunch,Mixed,791,746,false,false,false,24.1,11.8,467.654632,403.192700,46.672602,17.789330,synthetic
+2025-08-25,Snacks,Savory,357,368,false,false,false,24.1,11.8,86.903880,72.850589,6.641880,7.411411,synthetic
+2025-08-25,Dinner,North Indian,692,730,false,false,false,24.1,11.8,433.372037,369.884708,47.105635,16.381694,synthetic
+2025-08-26,Breakfast,Indian,362,331,false,false,false,34.5,0.0,111.999658,96.247293,8.946646,6.805719,synthetic
+2025-08-26,Lunch,Rice-based,545,588,false,false,false,34.5,0.0,306.464507,265.054088,21.573061,19.837358,synthetic
+2025-08-26,Snacks,Savory,258,255,false,false,false,34.5,0.0,56.288230,50.727271,3.750973,1.809986,synthetic
+2025-08-26,Dinner,North Indian,473,505,false,false,false,34.5,0.0,253.383739,214.082523,30.477989,8.823227,synthetic
+2025-08-27,Breakfast,Indian,370,351,false,false,false,23.5,0.0,134.198430,124.096212,5.005447,5.096771,synthetic
+2025-08-27,Lunch,Mixed,570,570,false,false,false,23.5,0.0,307.940369,256.893227,23.716312,27.330830,synthetic
+2025-08-27,Snacks,Fried,272,276,false,false,false,23.5,0.0,69.271121,63.572923,3.298227,2.399971,synthetic
+2025-08-27,Dinner,Mixed,505,489,false,false,false,23.5,0.0,219.474955,202.352585,7.863413,9.258957,synthetic
+2025-08-28,Breakfast,Continental,423,413,false,false,false,33.0,0.0,153.983253,131.528508,17.203924,5.250821,synthetic
+2025-08-28,Lunch,South Indian,672,601,false,false,false,33.0,0.0,342.641929,290.623198,30.008998,22.009733,synthetic
+2025-08-28,Snacks,Fried,307,284,false,false,false,33.0,0.0,73.310036,67.152297,3.510565,2.647174,synthetic
+2025-08-28,Dinner,South Indian,577,598,false,false,false,33.0,0.0,271.341827,242.143404,20.694315,8.504108,synthetic
+2025-08-29,Breakfast,Continental,418,422,false,false,false,21.2,0.0,152.970406,137.243357,12.010584,3.716465,synthetic
+2025-08-29,Lunch,Rice-based,676,695,false,false,false,21.2,0.0,420.371071,356.217445,36.501361,27.652265,synthetic
+2025-08-29,Snacks,Fried,298,306,false,false,false,21.2,0.0,80.613541,72.089878,6.208819,2.314844,synthetic
+2025-08-29,Dinner,Rice-based,584,580,false,false,false,21.2,0.0,267.361393,245.211943,16.747797,5.401653,synthetic
+2025-08-30,Breakfast,Indian,292,273,false,false,false,32.3,0.0,92.866190,85.296922,5.130312,2.438956,synthetic
+2025-08-30,Lunch,Rice-based,447,435,false,false,false,32.3,0.0,254.922238,221.188876,25.242317,8.491045,synthetic
+2025-08-30,Snacks,Fried,212,197,false,false,false,32.3,0.0,46.210038,43.505021,1.820238,0.884779,synthetic
+2025-08-30,Dinner,Rice-based,410,380,false,false,false,32.3,0.0,196.351316,183.547164,7.918512,4.885640,synthetic
+2025-08-31,Breakfast,Indian,285,268,false,false,false,26.6,0.0,105.681448,95.561753,6.423480,3.696215,synthetic
+2025-08-31,Lunch,North Indian,425,400,false,false,false,26.6,0.0,241.425110,211.810860,15.782099,13.832151,synthetic
+2025-08-31,Snacks,Fried,194,212,false,false,false,26.6,0.0,48.742786,44.825211,2.327100,1.590475,synthetic
+2025-08-31,Dinner,Rice-based,366,362,false,false,false,26.6,0.0,169.231827,151.235767,12.523852,5.472208,synthetic
+2025-09-01,Breakfast,Indian,355,356,false,false,false,31.6,8.2,138.743998,124.449581,8.508251,5.786166,synthetic
+2025-09-01,Lunch,North Indian,575,538,false,false,false,31.6,8.2,300.783927,278.002800,16.681309,6.099818,synthetic
+2025-09-01,Snacks,Beverage and snack,266,263,false,false,false,31.6,8.2,61.627878,56.665400,3.449288,1.513190,synthetic
+2025-09-01,Dinner,North Indian,500,463,false,false,false,31.6,8.2,233.991634,213.031905,14.412025,6.547704,synthetic
+2025-09-02,Breakfast,Continental,565,574,false,false,false,24.6,7.1,223.748993,187.748730,21.140655,14.859608,synthetic
+2025-09-02,Lunch,Rice-based,894,860,false,false,false,24.6,7.1,481.619656,425.525902,26.847733,29.246021,synthetic
+2025-09-02,Snacks,Beverage and snack,417,385,false,false,false,24.6,7.1,99.221909,92.200383,4.036680,2.984846,synthetic
+2025-09-02,Dinner,South Indian,788,715,false,false,false,24.6,7.1,387.105161,328.954605,31.231370,26.919186,synthetic
+2025-09-03,Breakfast,Light,293,276,false,false,false,31.4,5.6,88.776808,78.022862,7.301766,3.452180,synthetic
+2025-09-03,Lunch,Mixed,448,468,false,false,false,31.4,5.6,244.890689,210.364116,17.814556,16.712017,synthetic
+2025-09-03,Snacks,Savory,208,200,false,false,false,31.4,5.6,52.940925,48.714872,2.717742,1.508311,synthetic
+2025-09-03,Dinner,Rice-based,381,376,false,false,false,31.4,5.6,198.108085,177.181277,9.755984,11.170824,synthetic
+2025-09-04,Breakfast,Continental,592,549,false,false,false,22.9,0.0,199.709350,177.207833,16.048906,6.452611,synthetic
+2025-09-04,Lunch,Rice-based,887,917,false,false,false,22.9,0.0,430.798159,397.301306,20.388737,13.108116,synthetic
+2025-09-04,Snacks,Savory,415,424,false,false,false,22.9,0.0,114.805560,95.798482,10.602703,8.404375,synthetic
+2025-09-04,Dinner,Mixed,806,838,false,false,false,22.9,0.0,424.384553,380.691300,21.760185,21.933068,synthetic
+2025-09-05,Breakfast,Light,548,548,false,false,false,27.8,0.0,190.258583,179.015085,8.437955,2.805543,synthetic
+2025-09-05,Lunch,South Indian,832,889,false,false,false,27.8,0.0,440.671195,403.262306,27.600328,9.808561,synthetic
+2025-09-05,Snacks,Fried,387,413,false,false,false,27.8,0.0,112.639611,98.713446,8.208612,5.717553,synthetic
+2025-09-05,Dinner,South Indian,731,728,false,false,false,27.8,0.0,367.163012,336.857077,22.314986,7.990949,synthetic
+2025-09-06,Breakfast,Indian,504,497,false,false,false,36.0,0.0,208.678004,177.435031,15.158620,16.084353,synthetic
+2025-09-06,Lunch,North Indian,784,848,false,false,false,36.0,0.0,472.891323,400.185646,52.215686,20.489991,synthetic
+2025-09-06,Snacks,Fried,378,392,false,false,false,36.0,0.0,106.873261,94.374810,7.895165,4.603286,synthetic
+2025-09-06,Dinner,Mixed,716,697,false,false,false,36.0,0.0,392.085534,333.524462,29.648601,28.912471,synthetic
+2025-09-07,Breakfast,Light,365,372,false,false,false,17.4,22.7,124.693993,108.078995,12.762352,3.852646,synthetic
+2025-09-07,Lunch,Mixed,558,546,false,false,false,17.4,22.7,280.249076,259.829364,15.719696,4.700016,synthetic
+2025-09-07,Snacks,Beverage and snack,255,252,false,false,false,17.4,22.7,58.388806,52.154447,3.642590,2.591769,synthetic
+2025-09-07,Dinner,North Indian,470,458,false,false,false,17.4,22.7,217.788398,199.187666,8.658642,9.942090,synthetic
+2025-09-08,Breakfast,Continental,584,608,false,false,false,24.7,0.0,194.861569,178.586635,10.073637,6.201297,synthetic
+2025-09-08,Lunch,North Indian,921,876,false,false,false,24.7,0.0,505.348791,474.145248,19.727500,11.476043,synthetic
+2025-09-08,Snacks,Savory,421,444,false,false,false,24.7,0.0,114.738176,107.461001,4.043781,3.233394,synthetic
+2025-09-08,Dinner,South Indian,795,762,false,false,false,24.7,0.0,436.663979,364.742895,52.684938,19.236146,synthetic
+2025-09-09,Breakfast,Light,612,572,false,false,false,34.0,16.4,218.856688,191.938285,13.634378,13.284025,synthetic
+2025-09-09,Lunch,South Indian,955,941,false,false,false,34.0,16.4,502.604622,473.294632,13.602672,15.707318,synthetic
+2025-09-09,Snacks,Beverage and snack,436,459,false,false,false,34.0,16.4,114.844209,96.839679,13.681847,4.322683,synthetic
+2025-09-09,Dinner,North Indian,799,774,false,false,false,34.0,16.4,421.695444,386.753298,24.687319,10.254827,synthetic
+2025-09-10,Breakfast,Light,596,558,false,false,false,24.8,7.9,189.599992,168.321737,10.114769,11.163486,synthetic
+2025-09-10,Lunch,Mixed,953,912,false,false,false,24.8,7.9,565.494898,498.966758,51.397536,15.130604,synthetic
+2025-09-10,Snacks,Beverage and snack,424,442,false,false,false,24.8,7.9,120.977524,105.894997,7.908432,7.174095,synthetic
+2025-09-10,Dinner,South Indian,800,776,false,false,false,24.8,7.9,368.097412,336.189583,22.604979,9.302850,synthetic
+2025-09-11,Breakfast,Continental,454,416,false,false,false,31.2,11.9,156.305086,133.625940,17.095797,5.583349,synthetic
+2025-09-11,Lunch,North Indian,672,660,false,false,false,31.2,11.9,317.907558,290.337487,20.250418,7.319653,synthetic
+2025-09-11,Snacks,Savory,317,324,false,false,false,31.2,11.9,89.234604,77.322131,9.222388,2.690085,synthetic
+2025-09-11,Dinner,North Indian,608,551,false,false,false,31.2,11.9,249.425089,230.642278,13.356037,5.426774,synthetic
+2025-09-12,Breakfast,Light,296,317,false,false,false,24.9,0.0,106.401522,93.005203,9.429538,3.966781,synthetic
+2025-09-12,Lunch,North Indian,465,458,false,false,false,24.9,0.0,288.765544,247.042227,27.233253,14.490064,synthetic
+2025-09-12,Snacks,Savory,216,222,false,false,false,24.9,0.0,63.941905,53.526511,6.185337,4.230057,synthetic
+2025-09-12,Dinner,North Indian,397,427,false,false,false,24.9,0.0,219.457106,191.091144,19.693388,8.672574,synthetic
+2025-09-13,Breakfast,Continental,399,416,false,false,false,21.0,20.0,147.327046,127.074756,12.203118,8.049172,synthetic
+2025-09-13,Lunch,North Indian,613,592,false,false,false,21.0,20.0,320.420733,275.508009,22.699478,22.213246,synthetic
+2025-09-13,Snacks,Fried,283,313,false,false,false,21.0,20.0,79.437513,72.207239,3.568117,3.662157,synthetic
+2025-09-13,Dinner,Mixed,559,562,false,false,false,21.0,20.0,314.128527,287.579576,12.450919,14.098032,synthetic
+2025-09-14,Breakfast,Continental,495,469,false,false,false,18.4,15.5,176.684801,147.870035,19.186067,9.628699,synthetic
+2025-09-14,Lunch,Mixed,783,709,false,false,false,18.4,15.5,431.129216,373.576004,36.388588,21.164624,synthetic
+2025-09-14,Snacks,Fried,357,325,false,false,false,18.4,15.5,82.324245,77.472255,3.768998,1.082992,synthetic
+2025-09-14,Dinner,North Indian,683,659,false,false,false,18.4,15.5,395.016293,331.677036,32.394594,30.944663,synthetic
+2025-09-15,Breakfast,Continental,358,346,false,false,false,26.0,0.0,114.042066,101.659730,6.164559,6.217777,synthetic
+2025-09-15,Lunch,Mixed,530,565,false,false,false,26.0,0.0,265.742793,249.175523,10.507373,6.059897,synthetic
+2025-09-15,Snacks,Fried,259,233,false,false,false,26.0,0.0,65.271425,58.038304,4.544212,2.688909,synthetic
+2025-09-15,Dinner,Mixed,465,472,false,false,false,26.0,0.0,236.520704,209.140429,12.408264,14.972011,synthetic
+2025-09-16,Breakfast,Continental,127,134,false,true,false,26.9,0.0,46.561412,41.825634,2.834542,1.901236,synthetic
+2025-09-16,Lunch,Mixed,198,216,false,true,false,26.9,0.0,110.214094,95.769272,8.983603,5.461219,synthetic
+2025-09-16,Snacks,Fried,95,87,false,true,false,26.9,0.0,20.812344,18.957019,0.907611,0.947714,synthetic
+2025-09-16,Dinner,Mixed,176,164,false,true,false,26.9,0.0,95.593103,83.028071,8.388575,4.176457,synthetic
+2025-09-17,Breakfast,Continental,281,273,false,false,false,25.0,7.6,105.017840,91.048980,8.345964,5.622896,synthetic
+2025-09-17,Lunch,North Indian,440,450,false,false,false,25.0,7.6,244.867074,205.449055,30.359887,9.058132,synthetic
+2025-09-17,Snacks,Savory,199,192,false,false,false,25.0,7.6,44.857481,38.550777,4.460555,1.846149,synthetic
+2025-09-17,Dinner,Mixed,376,388,false,false,false,25.0,7.6,192.568290,169.204544,17.438514,5.925232,synthetic
+2025-09-18,Breakfast,Light,564,548,false,false,false,20.3,0.0,200.463026,188.626178,5.667631,6.169217,synthetic
+2025-09-18,Lunch,Mixed,920,882,false,false,false,20.3,0.0,490.049082,425.766746,49.060093,15.222243,synthetic
+2025-09-18,Snacks,Beverage and snack,408,379,false,false,false,20.3,0.0,92.894851,77.837256,10.581430,4.476165,synthetic
+2025-09-18,Dinner,Mixed,799,763,false,false,false,20.3,0.0,414.771310,355.237392,39.739144,19.794774,synthetic
+2025-09-19,Breakfast,Light,448,442,true,false,false,20.0,0.0,165.832194,142.281648,15.806499,7.744047,synthetic
+2025-09-19,Lunch,Rice-based,700,698,true,false,false,20.0,0.0,399.707667,348.018415,35.162455,16.526797,synthetic
+2025-09-19,Snacks,Beverage and snack,335,330,true,false,false,20.0,0.0,75.999049,70.370457,4.040838,1.587754,synthetic
+2025-09-19,Dinner,Rice-based,632,630,true,false,false,20.0,0.0,330.007002,288.420831,25.425438,16.160733,synthetic
+2025-09-20,Breakfast,Indian,388,411,false,false,false,20.8,0.0,151.151315,126.322053,16.774875,8.054387,synthetic
+2025-09-20,Lunch,North Indian,613,580,false,false,false,20.8,0.0,311.361966,286.812159,15.208446,9.341361,synthetic
+2025-09-20,Snacks,Fried,284,274,false,false,false,20.8,0.0,80.408583,68.092972,8.711712,3.603899,synthetic
+2025-09-20,Dinner,South Indian,546,540,false,false,false,20.8,0.0,290.036174,255.128096,17.525566,17.382512,synthetic
+2025-09-21,Breakfast,Light,487,479,false,false,false,19.1,0.0,199.644168,167.102468,21.328832,11.212868,synthetic
+2025-09-21,Lunch,Rice-based,739,749,false,false,false,19.1,0.0,387.411555,347.901944,25.367424,14.142187,synthetic
+2025-09-21,Snacks,Beverage and snack,345,318,false,false,false,19.1,0.0,80.973368,71.353563,7.472627,2.147178,synthetic
+2025-09-21,Dinner,South Indian,654,708,false,false,false,19.1,0.0,369.565127,319.757700,29.181446,20.625981,synthetic
+2025-09-22,Breakfast,Continental,512,492,false,false,false,26.6,0.0,168.876029,143.814510,17.459307,7.602212,synthetic
+2025-09-22,Lunch,Mixed,792,786,false,false,false,26.6,0.0,430.418462,380.732719,35.535461,14.150282,synthetic
+2025-09-22,Snacks,Fried,359,357,false,false,false,26.6,0.0,80.985719,74.123251,4.210300,2.652168,synthetic
+2025-09-22,Dinner,North Indian,697,709,false,false,false,26.6,0.0,373.209182,328.834866,28.797212,15.577104,synthetic
+2025-09-23,Breakfast,Light,451,435,false,false,false,33.0,0.0,144.479881,133.817955,7.194427,3.467499,synthetic
+2025-09-23,Lunch,North Indian,737,764,false,false,false,33.0,0.0,426.360582,363.366868,44.320155,18.673559,synthetic
+2025-09-23,Snacks,Beverage and snack,337,351,false,false,false,33.0,0.0,82.476532,71.432253,6.448943,4.595336,synthetic
+2025-09-23,Dinner,Rice-based,621,587,false,false,false,33.0,0.0,313.993882,277.211077,18.821084,17.961721,synthetic
+2025-09-24,Breakfast,Light,505,464,false,false,false,28.0,0.0,167.792784,156.813716,5.195005,5.784063,synthetic
+2025-09-24,Lunch,North Indian,767,714,false,false,false,28.0,0.0,428.916142,383.090738,27.576624,18.248780,synthetic
+2025-09-24,Snacks,Fried,363,370,false,false,false,28.0,0.0,84.684988,77.853553,4.587429,2.244006,synthetic
+2025-09-24,Dinner,Rice-based,699,689,false,false,false,28.0,0.0,348.389864,301.283755,32.763472,14.342637,synthetic
+2025-09-25,Breakfast,Light,556,597,false,false,false,18.1,0.0,204.671484,176.577334,17.713569,10.380581,synthetic
+2025-09-25,Lunch,North Indian,887,829,false,false,false,18.1,0.0,442.446068,398.422559,21.459768,22.563741,synthetic
+2025-09-25,Snacks,Fried,399,399,false,false,false,18.1,0.0,93.765426,87.267148,3.796599,2.701679,synthetic
+2025-09-25,Dinner,Rice-based,769,725,false,false,false,18.1,0.0,358.765491,337.205633,12.768504,8.791354,synthetic
+2025-09-26,Breakfast,Indian,505,487,false,false,false,24.8,0.0,168.876139,150.223856,10.071130,8.581153,synthetic
+2025-09-26,Lunch,North Indian,807,766,false,false,false,24.8,0.0,447.061091,404.345052,21.969680,20.746359,synthetic
+2025-09-26,Snacks,Fried,371,370,false,false,false,24.8,0.0,107.249642,89.617069,8.077948,9.554625,synthetic
+2025-09-26,Dinner,South Indian,681,676,false,false,false,24.8,0.0,382.052628,321.851335,45.586805,14.614488,synthetic
+2025-09-27,Breakfast,Indian,73,68,false,true,false,32.8,0.0,22.236311,19.721397,1.432286,1.082628,synthetic
+2025-09-27,Lunch,South Indian,114,106,false,true,false,32.8,0.0,59.219813,51.414204,4.705341,3.100268,synthetic
+2025-09-27,Snacks,Beverage and snack,51,49,false,true,false,32.8,0.0,12.023147,10.688494,0.899057,0.435596,synthetic
+2025-09-27,Dinner,Rice-based,102,106,false,true,false,32.8,0.0,49.644122,41.838697,4.592132,3.213293,synthetic
+2025-09-28,Breakfast,Light,410,403,false,false,false,32.8,0.0,145.369378,130.567513,9.652623,5.149242,synthetic
+2025-09-28,Lunch,North Indian,655,620,false,false,false,32.8,0.0,318.065254,276.654735,20.046375,21.364144,synthetic
+2025-09-28,Snacks,Savory,296,296,false,false,false,32.8,0.0,68.633048,63.787220,2.292756,2.553072,synthetic
+2025-09-28,Dinner,North Indian,584,540,false,false,false,32.8,0.0,296.579343,262.393710,21.445309,12.740324,synthetic
+2025-09-29,Breakfast,Continental,297,293,false,false,false,31.6,0.0,111.298946,94.180863,10.512859,6.605224,synthetic
+2025-09-29,Lunch,South Indian,442,444,false,false,false,31.6,0.0,245.970242,217.343092,19.718878,8.908272,synthetic
+2025-09-29,Snacks,Savory,212,218,false,false,false,31.6,0.0,53.577396,47.564304,4.644686,1.368406,synthetic
+2025-09-29,Dinner,South Indian,407,387,false,false,false,31.6,0.0,219.557411,187.850758,17.021818,14.684835,synthetic
+2025-09-30,Breakfast,Indian,452,481,false,false,false,23.3,0.0,179.315287,159.171155,9.137717,11.006415,synthetic
+2025-09-30,Lunch,North Indian,711,650,false,false,false,23.3,0.0,380.894258,357.414140,11.173677,12.306441,synthetic
+2025-09-30,Snacks,Beverage and snack,328,322,false,false,false,23.3,0.0,86.385735,75.775967,5.543155,5.066613,synthetic
+2025-09-30,Dinner,Rice-based,610,578,false,false,false,23.3,0.0,308.434425,276.566280,16.157905,15.710240,synthetic
+2025-10-01,Breakfast,Light,610,604,false,false,false,23.9,0.0,216.603370,200.003314,9.154981,7.445075,synthetic
+2025-10-01,Lunch,Mixed,934,872,false,false,false,23.9,0.0,456.002057,388.156789,33.594956,34.250312,synthetic
+2025-10-01,Snacks,Savory,418,420,false,false,false,23.9,0.0,88.118730,81.924637,3.903264,2.290829,synthetic
+2025-10-01,Dinner,Rice-based,809,790,false,false,false,23.9,0.0,408.973941,345.690054,44.453852,18.830035,synthetic
+2025-10-02,Breakfast,Continental,483,474,false,false,false,25.6,0.0,170.336886,151.907656,12.976360,5.452870,synthetic
+2025-10-02,Lunch,South Indian,754,735,false,false,false,25.6,0.0,372.885486,315.797712,36.679161,20.408613,synthetic
+2025-10-02,Snacks,Fried,347,331,false,false,false,25.6,0.0,78.735786,70.419505,4.030592,4.285689,synthetic
+2025-10-02,Dinner,Mixed,665,644,false,false,false,25.6,0.0,373.940737,321.242752,27.433448,25.264537,synthetic
+2025-10-03,Breakfast,Light,443,430,false,false,false,27.0,0.0,157.194125,140.529947,12.718017,3.946161,synthetic
+2025-10-03,Lunch,North Indian,653,627,false,false,false,27.0,0.0,321.775778,297.711002,18.160087,5.904689,synthetic
+2025-10-03,Snacks,Beverage and snack,314,311,false,false,false,27.0,0.0,84.175087,73.738256,7.149695,3.287136,synthetic
+2025-10-03,Dinner,South Indian,593,629,false,false,false,27.0,0.0,346.488907,297.185083,29.528319,19.775505,synthetic
+2025-10-04,Breakfast,Light,536,523,false,false,true,34.5,21.2,185.406688,156.021797,19.941616,9.443275,synthetic
+2025-10-04,Lunch,Mixed,851,865,false,false,true,34.5,21.2,497.412253,445.835612,28.556622,23.020019,synthetic
+2025-10-04,Snacks,Savory,384,393,false,false,true,34.5,21.2,90.486070,81.926057,6.602190,1.957823,synthetic
+2025-10-04,Dinner,Rice-based,749,761,false,false,true,34.5,21.2,419.389966,351.985221,45.110495,22.294250,synthetic
+2025-10-05,Breakfast,Continental,321,296,false,false,false,34.3,0.0,120.585524,101.977927,13.672476,4.935121,synthetic
+2025-10-05,Lunch,Rice-based,499,482,false,false,false,34.3,0.0,272.070623,252.848058,14.430090,4.792475,synthetic
+2025-10-05,Snacks,Savory,238,249,false,false,false,34.3,0.0,58.604186,54.885577,2.036622,1.681987,synthetic
+2025-10-05,Dinner,Rice-based,430,460,false,false,false,34.3,0.0,245.270928,224.506644,13.844154,6.920130,synthetic
+2025-10-06,Breakfast,Indian,330,306,false,false,false,32.1,1.1,95.827972,86.931881,4.843723,4.052368,synthetic
+2025-10-06,Lunch,South Indian,500,482,false,false,false,32.1,1.1,279.343344,255.717944,15.953841,7.671559,synthetic
+2025-10-06,Snacks,Beverage and snack,236,227,false,false,false,32.1,1.1,62.964392,53.866013,6.810396,2.287983,synthetic
+2025-10-06,Dinner,Mixed,435,446,false,false,false,32.1,1.1,228.679952,204.652877,13.467619,10.559456,synthetic
+2025-10-07,Breakfast,Light,527,529,false,false,false,21.4,0.0,188.774228,176.435475,6.144549,6.194204,synthetic
+2025-10-07,Lunch,Rice-based,826,786,false,false,false,21.4,0.0,468.575000,407.485530,46.821756,14.267714,synthetic
+2025-10-07,Snacks,Fried,385,361,false,false,false,21.4,0.0,89.663970,82.761844,4.494304,2.407822,synthetic
+2025-10-07,Dinner,South Indian,696,729,false,false,false,21.4,0.0,336.881444,315.723646,10.690050,10.467748,synthetic
+2025-10-08,Breakfast,Indian,555,565,false,false,false,17.3,0.0,174.786393,162.338605,6.328444,6.119344,synthetic
+2025-10-08,Lunch,North Indian,853,790,false,false,false,17.3,0.0,457.337564,412.752703,30.496935,14.087926,synthetic
+2025-10-08,Snacks,Beverage and snack,405,406,false,false,false,17.3,0.0,112.877464,96.046360,11.420141,5.410963,synthetic
+2025-10-08,Dinner,North Indian,781,781,false,false,false,17.3,0.0,418.764394,361.337883,28.027166,29.399345,synthetic
+2025-10-09,Breakfast,Light,314,333,false,false,false,22.3,3.0,131.692552,119.032450,5.845585,6.814517,synthetic
+2025-10-09,Lunch,South Indian,502,526,false,false,false,22.3,3.0,302.658600,254.652932,23.233904,24.771764,synthetic
+2025-10-09,Snacks,Fried,225,216,false,false,false,22.3,3.0,53.912204,45.774588,3.677751,4.459865,synthetic
+2025-10-09,Dinner,Rice-based,442,439,false,false,false,22.3,3.0,213.131111,181.885780,15.045514,16.199817,synthetic
+2025-10-10,Breakfast,Light,301,311,false,false,false,27.9,0.0,119.134808,100.251993,14.637509,4.245306,synthetic
+2025-10-10,Lunch,North Indian,455,438,false,false,false,27.9,0.0,256.902338,240.320893,11.775680,4.805765,synthetic
+2025-10-10,Snacks,Fried,216,202,false,false,false,27.9,0.0,57.518504,50.972767,3.244676,3.301061,synthetic
+2025-10-10,Dinner,Mixed,409,383,false,false,false,27.9,0.0,208.827903,175.010776,18.477567,15.339560,synthetic
+2025-10-11,Breakfast,Continental,365,346,true,false,false,23.9,0.0,142.274318,121.413135,10.819259,10.041924,synthetic
+2025-10-11,Lunch,Mixed,561,502,true,false,false,23.9,0.0,277.954580,234.163400,30.545864,13.245316,synthetic
+2025-10-11,Snacks,Fried,248,242,true,false,false,23.9,0.0,61.822068,57.857364,2.727448,1.237256,synthetic
+2025-10-11,Dinner,North Indian,469,443,true,false,false,23.9,0.0,229.837967,197.153158,24.678767,8.006042,synthetic
+2025-10-12,Breakfast,Continental,310,287,false,false,false,32.9,0.0,98.827098,83.392826,8.555180,6.879092,synthetic
+2025-10-12,Lunch,North Indian,477,494,false,false,false,32.9,0.0,308.263615,272.159621,27.200006,8.903988,synthetic
+2025-10-12,Snacks,Savory,219,228,false,false,false,32.9,0.0,62.019029,54.821248,3.937688,3.260093,synthetic
+2025-10-12,Dinner,Mixed,410,382,false,false,false,32.9,0.0,191.091107,178.773930,6.102952,6.214225,synthetic
+2025-10-13,Breakfast,Light,503,479,false,false,false,33.3,0.0,184.607983,158.150856,19.707786,6.749341,synthetic
+2025-10-13,Lunch,South Indian,735,780,false,false,false,33.3,0.0,426.955121,391.303464,25.082014,10.569643,synthetic
+2025-10-13,Snacks,Beverage and snack,345,354,false,false,false,33.3,0.0,75.397868,69.875285,3.805393,1.717190,synthetic
+2025-10-13,Dinner,North Indian,648,613,false,false,false,33.3,0.0,327.165239,302.412754,15.394803,9.357682,synthetic
+2025-10-14,Breakfast,Light,428,426,false,false,false,30.3,4.1,143.614328,133.289903,6.651788,3.672637,synthetic
+2025-10-14,Lunch,North Indian,633,693,false,false,false,30.3,4.1,432.989446,362.778602,35.709773,34.501071,synthetic
+2025-10-14,Snacks,Beverage and snack,300,322,false,false,false,30.3,4.1,91.574244,76.398180,7.082379,8.093685,synthetic
+2025-10-14,Dinner,South Indian,580,568,false,false,false,30.3,4.1,273.470937,236.166872,21.957155,15.346910,synthetic
+2025-10-15,Breakfast,Continental,288,306,false,false,false,34.9,5.9,106.577219,95.312587,5.326248,5.938384,synthetic
+2025-10-15,Lunch,Mixed,447,447,false,false,false,34.9,5.9,213.229762,198.624420,8.504010,6.101332,synthetic
+2025-10-15,Snacks,Savory,207,202,false,false,false,34.9,5.9,45.182403,40.160950,3.238083,1.783370,synthetic
+2025-10-15,Dinner,North Indian,396,396,false,false,false,34.9,5.9,209.342653,191.114124,12.550485,5.678044,synthetic
+2025-10-16,Breakfast,Light,491,531,false,false,false,24.0,0.0,223.405731,187.932952,16.228716,19.244063,synthetic
+2025-10-16,Lunch,Rice-based,771,776,false,false,false,24.0,0.0,386.675578,346.951342,23.481273,16.242963,synthetic
+2025-10-16,Snacks,Beverage and snack,354,359,false,false,false,24.0,0.0,96.740528,83.836224,9.010004,3.894300,synthetic
+2025-10-16,Dinner,Rice-based,659,701,false,false,false,24.0,0.0,319.885146,286.220925,19.710989,13.953232,synthetic
+2025-10-17,Breakfast,Indian,294,273,false,false,false,21.4,3.3,98.987400,91.393280,4.089662,3.504458,synthetic
+2025-10-17,Lunch,Rice-based,441,439,false,false,false,21.4,3.3,253.292869,227.578749,19.338121,6.375999,synthetic
+2025-10-17,Snacks,Beverage and snack,209,206,false,false,false,21.4,3.3,48.887592,42.085484,4.387753,2.414355,synthetic
+2025-10-17,Dinner,North Indian,402,390,false,false,false,21.4,3.3,213.000228,187.261024,15.836138,9.903066,synthetic
+2025-10-18,Breakfast,Light,469,493,false,false,false,24.7,0.0,199.141084,172.430840,19.096053,7.614191,synthetic
+2025-10-18,Lunch,South Indian,741,683,false,false,false,24.7,0.0,384.738027,336.617590,23.862410,24.258027,synthetic
+2025-10-18,Snacks,Fried,346,356,false,false,false,24.7,0.0,98.926764,85.049540,7.961878,5.915346,synthetic
+2025-10-18,Dinner,North Indian,667,653,false,false,false,24.7,0.0,294.072537,267.477097,17.890999,8.704441,synthetic
+2025-10-19,Breakfast,Indian,484,484,false,false,false,25.7,4.2,181.415792,153.858027,15.053386,12.504379,synthetic
+2025-10-19,Lunch,South Indian,749,711,false,false,false,25.7,4.2,412.619654,352.917333,29.942373,29.759948,synthetic
+2025-10-19,Snacks,Savory,349,365,false,false,false,25.7,4.2,90.284487,78.453972,6.364614,5.465901,synthetic
+2025-10-19,Dinner,South Indian,660,630,false,false,false,25.7,4.2,307.449390,257.986912,23.910227,25.552251,synthetic
+2025-10-20,Breakfast,Continental,544,528,false,false,false,29.0,0.0,187.833264,160.368739,19.367811,8.096714,synthetic
+2025-10-20,Lunch,Mixed,885,827,false,false,false,29.0,0.0,414.723089,370.604164,20.041712,24.077213,synthetic
+2025-10-20,Snacks,Fried,397,420,false,false,false,29.0,0.0,93.453285,85.064132,5.261157,3.127996,synthetic
+2025-10-20,Dinner,North Indian,749,785,false,false,false,29.0,0.0,368.900133,343.709960,11.957506,13.232667,synthetic
+2025-10-21,Breakfast,Light,605,627,false,false,true,26.4,19.9,217.972572,201.069939,9.037690,7.864943,synthetic
+2025-10-21,Lunch,South Indian,986,961,false,false,true,26.4,19.9,580.586202,486.374128,46.080675,48.131399,synthetic
+2025-10-21,Snacks,Fried,453,415,false,false,true,26.4,19.9,112.888384,104.353635,5.281235,3.253514,synthetic
+2025-10-21,Dinner,Rice-based,845,871,false,false,true,26.4,19.9,458.546517,407.540001,32.155988,18.850528,synthetic
+2025-10-22,Breakfast,Continental,512,516,true,false,false,29.1,0.0,166.711473,146.039679,11.205790,9.466004,synthetic
+2025-10-22,Lunch,Mixed,777,775,true,false,false,29.1,0.0,417.681417,374.579867,27.337006,15.764544,synthetic
+2025-10-22,Snacks,Savory,369,360,true,false,false,29.1,0.0,85.427902,75.072415,6.671547,3.683940,synthetic
+2025-10-22,Dinner,North Indian,674,695,true,false,false,29.1,0.0,377.574344,324.062152,25.173870,28.338322,synthetic
+2025-10-23,Breakfast,Continental,308,313,false,false,false,19.2,3.1,107.903345,98.480424,5.238674,4.184247,synthetic
+2025-10-23,Lunch,Rice-based,500,483,false,false,false,19.2,3.1,241.539287,222.794802,12.773725,5.970760,synthetic
+2025-10-23,Snacks,Fried,221,226,false,false,false,19.2,3.1,55.652208,49.822892,3.489709,2.339607,synthetic
+2025-10-23,Dinner,North Indian,438,395,false,false,false,19.2,3.1,192.986974,165.150797,12.691519,15.144658,synthetic
+2025-10-24,Breakfast,Continental,527,511,false,false,false,29.5,0.0,180.674839,151.784352,21.370618,7.519869,synthetic
+2025-10-24,Lunch,North Indian,843,771,false,false,false,29.5,0.0,437.760807,381.699231,25.648640,30.412936,synthetic
+2025-10-24,Snacks,Fried,367,372,false,false,false,29.5,0.0,96.851590,87.673931,5.762479,3.415180,synthetic
+2025-10-24,Dinner,South Indian,702,732,false,false,false,29.5,0.0,421.505650,358.912488,44.965449,17.627713,synthetic
+2025-10-25,Breakfast,Continental,532,502,false,false,false,18.3,0.0,164.950720,143.795170,15.474306,5.681244,synthetic
+2025-10-25,Lunch,South Indian,804,863,false,false,false,18.3,0.0,437.036218,387.150588,38.211564,11.674066,synthetic
+2025-10-25,Snacks,Savory,380,377,false,false,false,18.3,0.0,96.404888,88.597188,3.870879,3.936821,synthetic
+2025-10-25,Dinner,Rice-based,706,738,false,false,false,18.3,0.0,369.347606,316.772806,26.148050,26.426750,synthetic
+2025-10-26,Breakfast,Indian,521,537,false,false,false,30.6,0.0,222.824849,185.692078,25.112872,12.019899,synthetic
+2025-10-26,Lunch,Mixed,813,820,false,false,false,30.6,0.0,466.163815,401.475805,39.795260,24.892750,synthetic
+2025-10-26,Snacks,Beverage and snack,381,351,false,false,false,30.6,0.0,82.515491,69.546994,9.594460,3.374037,synthetic
+2025-10-26,Dinner,Rice-based,720,746,false,false,false,30.6,0.0,361.871539,314.184290,34.446424,13.240825,synthetic
+2025-10-27,Breakfast,Continental,310,317,false,false,false,18.1,0.0,100.757692,91.386636,5.059208,4.311848,synthetic
+2025-10-27,Lunch,North Indian,468,449,false,false,false,18.1,0.0,235.436291,203.479603,24.848039,7.108649,synthetic
+2025-10-27,Snacks,Beverage and snack,220,220,false,false,false,18.1,0.0,61.476567,52.706491,4.874665,3.895411,synthetic
+2025-10-27,Dinner,North Indian,413,435,false,false,false,18.1,0.0,244.926142,207.855654,24.653719,12.416769,synthetic
+2025-10-28,Breakfast,Indian,289,298,false,false,false,17.4,0.0,105.318941,98.409139,5.238755,1.671047,synthetic
+2025-10-28,Lunch,South Indian,453,455,false,false,false,17.4,0.0,235.290848,197.006248,24.337203,13.947397,synthetic
+2025-10-28,Snacks,Savory,209,189,false,false,false,17.4,0.0,51.800036,44.248134,5.542302,2.009600,synthetic
+2025-10-28,Dinner,Rice-based,384,394,false,false,false,17.4,0.0,205.932683,177.004561,18.173322,10.754800,synthetic
+2025-10-29,Breakfast,Light,290,307,false,false,false,20.8,0.0,124.269091,106.964242,12.444620,4.860229,synthetic
+2025-10-29,Lunch,South Indian,456,413,false,false,false,20.8,0.0,213.428917,190.006428,13.954516,9.467973,synthetic
+2025-10-29,Snacks,Fried,213,222,false,false,false,20.8,0.0,58.675973,53.237923,2.923528,2.514522,synthetic
+2025-10-29,Dinner,North Indian,397,409,false,false,false,20.8,0.0,218.764833,182.720533,22.966023,13.078277,synthetic
+2025-10-30,Breakfast,Light,282,309,false,false,false,30.4,0.0,96.975271,90.905445,3.296067,2.773759,synthetic
+2025-10-30,Lunch,North Indian,455,418,false,false,false,30.4,0.0,217.854989,186.607496,22.880493,8.367000,synthetic
+2025-10-30,Snacks,Beverage and snack,211,202,false,false,false,30.4,0.0,43.758188,39.918003,2.732080,1.108105,synthetic
+2025-10-30,Dinner,Rice-based,404,376,false,false,false,30.4,0.0,204.538117,171.265924,25.056143,8.216050,synthetic
+2025-10-31,Breakfast,Continental,289,277,false,false,false,20.7,0.0,102.700359,91.091343,8.549527,3.059489,synthetic
+2025-10-31,Lunch,South Indian,443,432,false,false,false,20.7,0.0,237.768885,214.984872,12.225355,10.558658,synthetic
+2025-10-31,Snacks,Savory,202,223,false,false,false,20.7,0.0,52.010461,46.810005,2.509573,2.690883,synthetic
+2025-10-31,Dinner,South Indian,386,383,false,false,false,20.7,0.0,201.059352,170.007481,17.343833,13.708038,synthetic
+2025-11-01,Breakfast,Continental,368,349,false,false,false,31.6,0.0,122.889496,104.709813,12.161451,6.018232,synthetic
+2025-11-01,Lunch,Rice-based,595,585,false,false,false,31.6,0.0,317.982362,282.445872,24.676043,10.860447,synthetic
+2025-11-01,Snacks,Fried,263,263,false,false,false,31.6,0.0,72.887601,65.664606,3.638234,3.584761,synthetic
+2025-11-01,Dinner,Mixed,527,522,false,false,false,31.6,0.0,273.581981,232.596846,19.925821,21.059314,synthetic
+2025-11-02,Breakfast,Indian,468,476,false,false,false,23.4,0.0,190.702212,161.758558,13.321950,15.621704,synthetic
+2025-11-02,Lunch,Rice-based,711,710,false,false,false,23.4,0.0,385.179075,326.769105,39.993629,18.416341,synthetic
+2025-11-02,Snacks,Savory,333,315,false,false,false,23.4,0.0,77.455298,69.444031,6.121512,1.889755,synthetic
+2025-11-02,Dinner,North Indian,644,654,false,false,false,23.4,0.0,321.294453,290.093638,14.060868,17.139947,synthetic
+2025-11-03,Breakfast,Continental,119,120,false,true,false,34.3,0.0,44.606799,39.309972,2.623947,2.672880,synthetic
+2025-11-03,Lunch,North Indian,175,169,false,true,false,34.3,0.0,89.865392,79.889294,4.857419,5.118679,synthetic
+2025-11-03,Snacks,Beverage and snack,84,80,false,true,false,34.3,0.0,21.170582,18.463551,1.575951,1.131080,synthetic
+2025-11-03,Dinner,North Indian,157,144,false,true,false,34.3,0.0,65.978261,59.013783,5.031676,1.932802,synthetic
+2025-11-04,Breakfast,Continental,352,329,false,false,false,26.4,0.0,121.972358,105.286179,10.137837,6.548342,synthetic
+2025-11-04,Lunch,South Indian,545,544,false,false,false,26.4,0.0,267.404482,238.735137,16.284261,12.385084,synthetic
+2025-11-04,Snacks,Fried,241,226,false,false,false,26.4,0.0,58.226026,50.869661,4.967877,2.388488,synthetic
+2025-11-04,Dinner,North Indian,460,487,false,false,false,26.4,0.0,250.114497,221.514770,17.143391,11.456336,synthetic
+2025-11-05,Breakfast,Continental,388,397,false,false,false,26.0,0.0,123.374232,113.845070,4.677789,4.851373,synthetic
+2025-11-05,Lunch,Rice-based,579,594,false,false,false,26.0,0.0,327.030657,280.547341,34.817743,11.665573,synthetic
+2025-11-05,Snacks,Fried,280,265,false,false,false,26.0,0.0,66.073798,56.566832,6.758062,2.748904,synthetic
+2025-11-05,Dinner,South Indian,510,510,false,false,false,26.0,0.0,267.133223,223.466193,32.804579,10.862451,synthetic
+2025-11-06,Breakfast,Continental,415,376,false,false,false,31.2,6.9,155.615186,133.734962,15.391780,6.488444,synthetic
+2025-11-06,Lunch,South Indian,620,654,false,false,false,31.2,6.9,320.072430,277.748269,32.970458,9.353703,synthetic
+2025-11-06,Snacks,Fried,298,290,false,false,false,31.2,6.9,72.756694,62.133441,5.570781,5.052472,synthetic
+2025-11-06,Dinner,Rice-based,568,524,false,false,false,31.2,6.9,265.327148,225.543030,23.835039,15.949079,synthetic
+2025-11-07,Breakfast,Indian,555,568,false,false,false,23.9,0.0,229.687511,194.975131,20.630767,14.081613,synthetic
+2025-11-07,Lunch,South Indian,857,864,false,false,false,23.9,0.0,492.155154,425.796127,38.379206,27.979821,synthetic
+2025-11-07,Snacks,Beverage and snack,395,385,false,false,false,23.9,0.0,89.317945,79.420421,7.527747,2.369777,synthetic
+2025-11-07,Dinner,Rice-based,763,688,false,false,false,23.9,0.0,306.025106,284.844780,11.670648,9.509678,synthetic
+2025-11-08,Breakfast,Light,83,81,false,true,false,35.0,15.1,29.656017,24.798429,3.693665,1.163923,synthetic
+2025-11-08,Lunch,Rice-based,129,128,false,true,false,35.0,15.1,62.453203,55.951473,2.926685,3.575045,synthetic
+2025-11-08,Snacks,Beverage and snack,59,59,false,true,false,35.0,15.1,14.254360,12.147832,1.572611,0.533917,synthetic
+2025-11-08,Dinner,South Indian,111,106,false,true,false,35.0,15.1,58.726412,49.902938,4.237542,4.585932,synthetic
+2025-11-09,Breakfast,Indian,274,258,false,false,false,17.9,0.0,87.350597,73.149962,9.217938,4.982697,synthetic
+2025-11-09,Lunch,North Indian,420,449,false,false,false,17.9,0.0,279.557897,233.808472,30.553304,15.196121,synthetic
+2025-11-09,Snacks,Beverage and snack,192,189,false,false,false,17.9,0.0,43.779177,37.052067,4.714917,2.012193,synthetic
+2025-11-09,Dinner,Rice-based,363,392,false,false,false,17.9,0.0,194.562161,165.001151,21.699303,7.861707,synthetic
+2025-11-10,Breakfast,Continental,264,239,true,false,false,26.2,0.0,81.698005,70.158258,5.258575,6.281172,synthetic
+2025-11-10,Lunch,North Indian,397,430,true,false,false,26.2,0.0,217.600528,192.497286,15.504374,9.598868,synthetic
+2025-11-10,Snacks,Fried,186,171,true,false,false,26.2,0.0,39.993861,36.012530,3.045470,0.935861,synthetic
+2025-11-10,Dinner,Mixed,342,361,true,false,false,26.2,0.0,177.412083,162.162611,8.970623,6.278849,synthetic
+2025-11-11,Breakfast,Continental,562,596,false,false,false,28.2,5.5,246.184233,210.764263,23.619968,11.800002,synthetic
+2025-11-11,Lunch,Rice-based,856,801,false,false,false,28.2,5.5,383.352124,347.600655,24.936210,10.815259,synthetic
+2025-11-11,Snacks,Savory,394,394,false,false,false,28.2,5.5,96.878210,82.643955,9.672659,4.561596,synthetic
+2025-11-11,Dinner,North Indian,745,725,false,false,false,28.2,5.5,338.216494,314.165720,18.395861,5.654913,synthetic
+2025-11-12,Breakfast,Indian,295,319,false,false,false,34.2,0.0,118.749483,101.768544,8.823337,8.157602,synthetic
+2025-11-12,Lunch,South Indian,451,473,false,false,false,34.2,0.0,267.062929,250.772048,9.925738,6.365143,synthetic
+2025-11-12,Snacks,Fried,216,215,false,false,false,34.2,0.0,55.866639,50.185825,2.669409,3.011405,synthetic
+2025-11-12,Dinner,North Indian,407,397,false,false,false,34.2,0.0,189.327200,161.658132,15.354609,12.314459,synthetic
+2025-11-13,Breakfast,Continental,383,361,false,false,false,33.0,0.0,116.980726,108.268714,6.763943,1.948069,synthetic
+2025-11-13,Lunch,North Indian,574,616,false,false,false,33.0,0.0,318.893766,295.232384,13.585486,10.075896,synthetic
+2025-11-13,Snacks,Beverage and snack,276,275,false,false,false,33.0,0.0,65.125971,58.823707,4.579313,1.722951,synthetic
+2025-11-13,Dinner,Mixed,524,528,false,false,false,33.0,0.0,253.228946,235.020380,10.935255,7.273311,synthetic
+2025-11-14,Breakfast,Continental,383,362,false,false,false,26.1,0.0,118.936153,107.102733,9.009721,2.823699,synthetic
+2025-11-14,Lunch,Rice-based,608,593,false,false,false,26.1,0.0,324.538009,302.722300,14.855988,6.959721,synthetic
+2025-11-14,Snacks,Beverage and snack,270,288,false,false,false,26.1,0.0,66.961373,58.621958,5.665907,2.673508,synthetic
+2025-11-14,Dinner,South Indian,515,497,false,false,false,26.1,0.0,291.672171,244.551086,34.874784,12.246301,synthetic
+2025-11-15,Breakfast,Indian,377,405,false,false,false,33.9,12.2,135.909163,120.570188,11.890377,3.448598,synthetic
+2025-11-15,Lunch,South Indian,580,552,false,false,false,33.9,12.2,276.738668,253.604945,10.423165,12.710558,synthetic
+2025-11-15,Snacks,Savory,282,291,false,false,false,33.9,12.2,77.080378,68.262236,5.063743,3.754399,synthetic
+2025-11-15,Dinner,South Indian,526,531,false,false,false,33.9,12.2,264.660051,221.401488,24.561080,18.697483,synthetic
+2025-11-16,Breakfast,Light,464,448,false,false,false,34.9,0.0,154.454997,137.311796,10.242246,6.900955,synthetic
+2025-11-16,Lunch,South Indian,731,756,false,false,false,34.9,0.0,443.919471,388.827575,37.185638,17.906258,synthetic
+2025-11-16,Snacks,Beverage and snack,332,340,false,false,false,34.9,0.0,90.657939,77.765169,7.505102,5.387668,synthetic
+2025-11-16,Dinner,North Indian,642,605,false,false,false,34.9,0.0,308.094497,290.217161,10.357919,7.519417,synthetic
+2025-11-17,Breakfast,Indian,358,378,false,false,false,33.2,0.0,140.446234,131.279102,6.300688,2.866444,synthetic
+2025-11-17,Lunch,Mixed,560,548,false,false,false,33.2,0.0,330.762357,305.681869,13.656148,11.424340,synthetic
+2025-11-17,Snacks,Fried,261,266,false,false,false,33.2,0.0,64.826891,58.980183,3.065417,2.781291,synthetic
+2025-11-17,Dinner,Rice-based,500,467,false,false,false,33.2,0.0,198.178191,183.028938,8.263494,6.885759,synthetic
+2025-11-18,Breakfast,Continental,348,330,false,false,false,25.0,23.9,122.027199,102.448394,8.929275,10.649530,synthetic
+2025-11-18,Lunch,North Indian,517,542,false,false,false,25.0,23.9,356.915958,298.468750,38.856486,19.590722,synthetic
+2025-11-18,Snacks,Fried,252,259,false,false,false,25.0,23.9,60.161199,55.769958,2.915536,1.475705,synthetic
+2025-11-18,Dinner,Mixed,463,456,false,false,false,25.0,23.9,236.343139,219.987170,7.591021,8.764948,synthetic
+2025-11-19,Breakfast,Indian,534,554,false,false,false,19.1,0.0,172.960568,161.200646,7.843329,3.916593,synthetic
+2025-11-19,Lunch,North Indian,814,876,false,false,false,19.1,0.0,478.675875,428.605516,25.365032,24.705327,synthetic
+2025-11-19,Snacks,Savory,388,354,false,false,false,19.1,0.0,82.411513,73.507676,5.575793,3.328044,synthetic
+2025-11-19,Dinner,North Indian,718,683,false,false,false,19.1,0.0,343.170733,315.126695,15.488989,12.555049,synthetic
+2025-11-20,Breakfast,Light,276,266,false,false,false,26.0,0.0,85.234177,76.228937,5.653079,3.352161,synthetic
+2025-11-20,Lunch,Mixed,416,405,false,false,false,26.0,0.0,212.802299,192.131373,12.626289,8.044637,synthetic
+2025-11-20,Snacks,Beverage and snack,192,195,false,false,false,26.0,0.0,46.826671,40.275565,3.078872,3.472234,synthetic
+2025-11-20,Dinner,Mixed,371,366,false,false,false,26.0,0.0,166.821490,149.914017,11.481230,5.426243,synthetic
+2025-11-21,Breakfast,Continental,404,413,false,false,false,27.0,21.5,145.011451,129.324248,11.102937,4.584266,synthetic
+2025-11-21,Lunch,Mixed,595,635,false,false,false,27.0,21.5,357.976453,328.409884,19.259268,10.307301,synthetic
+2025-11-21,Snacks,Fried,284,275,false,false,false,27.0,21.5,68.553272,57.433155,7.743020,3.377097,synthetic
+2025-11-21,Dinner,North Indian,533,570,false,false,false,27.0,21.5,289.339597,251.435640,28.049469,9.854488,synthetic
+2025-11-22,Breakfast,Indian,265,288,true,false,false,23.8,0.0,115.705845,96.623082,14.799224,4.283539,synthetic
+2025-11-22,Lunch,Mixed,420,414,true,false,false,23.8,0.0,245.911398,225.659927,15.473392,4.778079,synthetic
+2025-11-22,Snacks,Savory,198,202,true,false,false,23.8,0.0,53.475264,45.298403,4.559782,3.617079,synthetic
+2025-11-22,Dinner,Mixed,376,380,true,false,false,23.8,0.0,181.804366,159.349943,14.613790,7.840633,synthetic
+2025-11-23,Breakfast,Indian,518,527,false,false,false,35.1,0.0,204.163095,182.127618,11.575431,10.460046,synthetic
+2025-11-23,Lunch,Rice-based,803,826,false,false,false,35.1,0.0,479.362943,412.680035,34.631581,32.051327,synthetic
+2025-11-23,Snacks,Beverage and snack,371,395,false,false,false,35.1,0.0,95.286875,88.370962,4.295722,2.620191,synthetic
+2025-11-23,Dinner,North Indian,690,707,false,false,false,35.1,0.0,320.131833,286.437323,15.472865,18.221645,synthetic
+2025-11-24,Breakfast,Indian,392,369,false,false,false,28.4,0.0,113.856839,104.611900,5.955254,3.289685,synthetic
+2025-11-24,Lunch,Rice-based,637,573,false,false,false,28.4,0.0,291.245733,258.664831,15.587241,16.993661,synthetic
+2025-11-24,Snacks,Savory,291,294,false,false,false,28.4,0.0,68.114293,61.370697,3.136099,3.607497,synthetic
+2025-11-24,Dinner,Mixed,541,569,false,false,false,28.4,0.0,290.754162,243.836107,30.884720,16.033335,synthetic
+2025-11-25,Breakfast,Indian,337,348,false,false,false,27.7,0.0,122.704213,109.019618,7.755188,5.929407,synthetic
+2025-11-25,Lunch,North Indian,541,497,false,false,false,27.7,0.0,308.250010,260.550602,27.489750,20.209658,synthetic
+2025-11-25,Snacks,Fried,247,227,false,false,false,27.7,0.0,50.672389,46.121688,3.108857,1.441844,synthetic
+2025-11-25,Dinner,Rice-based,451,469,false,false,false,27.7,0.0,209.105830,193.240021,8.957201,6.908608,synthetic
+2025-11-26,Breakfast,Continental,458,452,false,false,false,22.0,0.0,188.964417,159.218176,13.704677,16.041564,synthetic
+2025-11-26,Lunch,Mixed,731,701,false,false,false,22.0,0.0,361.599273,322.012211,20.159803,19.427259,synthetic
+2025-11-26,Snacks,Beverage and snack,332,302,false,false,false,22.0,0.0,65.274750,59.688901,3.718054,1.867795,synthetic
+2025-11-26,Dinner,Mixed,640,616,false,false,false,22.0,0.0,272.000916,250.018676,14.169000,7.813240,synthetic
+2025-11-27,Breakfast,Light,580,599,false,false,false,24.6,0.0,227.572325,211.673979,11.529562,4.368784,synthetic
+2025-11-27,Lunch,North Indian,890,869,false,false,false,24.6,0.0,509.458378,459.303891,38.179974,11.974513,synthetic
+2025-11-27,Snacks,Fried,410,382,false,false,false,24.6,0.0,89.521685,79.483423,5.288781,4.749481,synthetic
+2025-11-27,Dinner,South Indian,786,725,false,false,false,24.6,0.0,312.977615,289.126207,14.500078,9.351330,synthetic
+2025-11-28,Breakfast,Indian,537,576,false,false,false,27.9,0.0,177.080515,164.680725,8.556035,3.843755,synthetic
+2025-11-28,Lunch,Mixed,825,857,false,false,false,27.9,0.0,429.253856,392.223252,22.702895,14.327709,synthetic
+2025-11-28,Snacks,Savory,384,396,false,false,false,27.9,0.0,96.853044,82.773377,8.957471,5.122196,synthetic
+2025-11-28,Dinner,North Indian,746,720,false,false,false,27.9,0.0,401.153199,358.065386,27.832946,15.254867,synthetic
+2025-11-29,Breakfast,Light,371,387,false,false,false,22.0,10.3,152.943890,133.233649,15.163672,4.546569,synthetic
+2025-11-29,Lunch,South Indian,571,604,false,false,false,22.0,10.3,308.078165,285.417922,14.961709,7.698534,synthetic
+2025-11-29,Snacks,Fried,260,274,false,false,false,22.0,10.3,77.870811,67.147213,6.082061,4.641537,synthetic
+2025-11-29,Dinner,North Indian,492,504,false,false,false,22.0,10.3,296.869659,255.776197,25.442327,15.651135,synthetic
+2025-11-30,Breakfast,Light,520,481,false,false,false,34.7,0.0,179.613468,155.200622,15.411975,9.000871,synthetic
+2025-11-30,Lunch,Rice-based,806,830,false,false,false,34.7,0.0,391.898279,369.515831,10.099684,12.282764,synthetic
+2025-11-30,Snacks,Beverage and snack,366,382,false,false,false,34.7,0.0,91.657256,83.548237,4.913660,3.195359,synthetic
+2025-11-30,Dinner,Mixed,698,757,false,false,false,34.7,0.0,386.983193,347.657481,22.237273,17.088439,synthetic
+2025-12-01,Breakfast,Light,290,281,false,false,false,23.0,0.0,104.427981,89.317354,8.535042,6.575585,synthetic
+2025-12-01,Lunch,South Indian,444,470,false,false,false,23.0,0.0,238.142441,220.501950,13.555654,4.084837,synthetic
+2025-12-01,Snacks,Savory,206,213,false,false,false,23.0,0.0,62.081350,52.181350,5.751774,4.148226,synthetic
+2025-12-01,Dinner,South Indian,395,382,false,false,false,23.0,0.0,208.414896,174.500049,22.238658,11.676189,synthetic
+2025-12-02,Breakfast,Indian,472,467,true,false,false,30.0,0.0,166.033966,152.743252,8.114200,5.176514,synthetic
+2025-12-02,Lunch,Mixed,710,677,true,false,false,30.0,0.0,403.038389,353.190294,31.043260,18.804835,synthetic
+2025-12-02,Snacks,Fried,325,320,true,false,false,30.0,0.0,74.294082,65.991269,4.535535,3.767278,synthetic
+2025-12-02,Dinner,South Indian,635,624,true,false,false,30.0,0.0,332.694264,305.689973,12.786421,14.217870,synthetic
+2025-12-03,Breakfast,Light,467,488,false,false,true,22.2,0.0,162.701281,146.488362,7.930407,8.282512,synthetic
+2025-12-03,Lunch,Rice-based,710,736,false,false,true,22.2,0.0,332.362094,311.691212,10.645948,10.024934,synthetic
+2025-12-03,Snacks,Fried,330,349,false,false,true,22.2,0.0,80.819445,71.435087,4.732321,4.652037,synthetic
+2025-12-03,Dinner,Mixed,627,610,false,false,true,22.2,0.0,323.033404,285.276478,20.239962,17.516964,synthetic
+2025-12-04,Breakfast,Continental,644,626,false,false,true,20.7,0.0,238.164802,219.702898,11.630325,6.831579,synthetic
+2025-12-04,Lunch,North Indian,988,909,false,false,true,20.7,0.0,582.298699,490.676016,60.131358,31.491325,synthetic
+2025-12-04,Snacks,Fried,446,433,false,false,true,20.7,0.0,128.629463,107.908142,16.107041,4.614280,synthetic
+2025-12-04,Dinner,Rice-based,871,909,false,false,true,20.7,0.0,488.608131,430.758171,35.368904,22.481056,synthetic
+2025-12-05,Breakfast,Indian,301,308,false,false,false,33.3,0.0,121.429573,105.172606,10.247230,6.009737,synthetic
+2025-12-05,Lunch,Rice-based,468,506,false,false,false,33.3,0.0,276.058210,232.392371,32.824786,10.841053,synthetic
+2025-12-05,Snacks,Beverage and snack,223,199,false,false,false,33.3,0.0,54.880396,48.366335,3.983317,2.530744,synthetic
+2025-12-05,Dinner,North Indian,400,406,false,false,false,33.3,0.0,199.123614,180.418298,13.791717,4.913599,synthetic
+2025-12-06,Breakfast,Light,442,428,false,false,false,35.0,16.8,147.591121,130.834633,11.012494,5.743994,synthetic
+2025-12-06,Lunch,South Indian,664,636,false,false,false,35.0,16.8,356.385967,314.849548,31.748974,9.787445,synthetic
+2025-12-06,Snacks,Savory,302,324,false,false,false,35.0,16.8,89.442800,79.610241,5.063195,4.769364,synthetic
+2025-12-06,Dinner,Mixed,584,550,false,false,false,35.0,16.8,291.042706,267.388214,15.507185,8.147307,synthetic
+2025-12-07,Breakfast,Light,507,494,false,false,false,25.1,23.5,155.983787,139.372515,11.784151,4.827121,synthetic
+2025-12-07,Lunch,Rice-based,780,820,false,false,false,25.1,23.5,465.111955,404.699634,38.311936,22.100385,synthetic
+2025-12-07,Snacks,Fried,358,386,false,false,false,25.1,23.5,87.990655,80.635685,4.715935,2.639035,synthetic
+2025-12-07,Dinner,South Indian,697,633,false,false,false,25.1,23.5,306.425286,256.050711,28.040557,22.334018,synthetic
+2025-12-08,Breakfast,Continental,294,277,false,false,false,29.4,0.0,89.790340,83.207478,3.633008,2.949854,synthetic
+2025-12-08,Lunch,North Indian,453,421,false,false,false,29.4,0.0,226.311728,201.124541,14.141629,11.045558,synthetic
+2025-12-08,Snacks,Beverage and snack,204,190,false,false,false,29.4,0.0,40.584686,37.053544,2.159271,1.371871,synthetic
+2025-12-08,Dinner,Mixed,404,424,false,false,false,29.4,0.0,203.626251,188.476896,7.951764,7.197591,synthetic
+2025-12-09,Breakfast,Indian,297,277,false,false,false,35.7,9.7,112.627079,95.214520,8.572205,8.840354,synthetic
+2025-12-09,Lunch,Rice-based,459,424,false,false,false,35.7,9.7,232.887854,201.465102,24.410679,7.012073,synthetic
+2025-12-09,Snacks,Fried,209,221,false,false,false,35.7,9.7,59.969428,52.582221,5.747014,1.640193,synthetic
+2025-12-09,Dinner,North Indian,405,381,false,false,false,35.7,9.7,206.678914,190.835971,8.855901,6.987042,synthetic
+2025-12-10,Breakfast,Continental,556,517,false,false,false,29.5,0.0,171.387508,158.038628,6.852041,6.496839,synthetic
+2025-12-10,Lunch,Rice-based,845,875,false,false,false,29.5,0.0,464.578980,394.785658,35.801527,33.991795,synthetic
+2025-12-10,Snacks,Savory,381,388,false,false,false,29.5,0.0,104.831930,94.782107,7.270134,2.779689,synthetic
+2025-12-10,Dinner,North Indian,732,698,false,false,false,29.5,0.0,379.229923,323.578021,40.157738,15.494164,synthetic
+2025-12-11,Breakfast,Continental,449,424,false,false,false,17.7,0.0,142.134984,132.737779,6.207788,3.189417,synthetic
+2025-12-11,Lunch,North Indian,716,708,false,false,false,17.7,0.0,404.513376,358.475858,25.418195,20.619323,synthetic
+2025-12-11,Snacks,Savory,318,316,false,false,false,17.7,0.0,79.452412,68.381689,5.238706,5.832017,synthetic
+2025-12-11,Dinner,Rice-based,619,571,false,false,false,17.7,0.0,299.939195,278.509600,12.216263,9.213332,synthetic
+2025-12-12,Breakfast,Indian,453,404,false,false,false,22.1,0.0,149.888046,139.291874,5.350970,5.245202,synthetic
+2025-12-12,Lunch,Mixed,698,700,false,false,false,22.1,0.0,344.106139,317.622055,14.144566,12.339518,synthetic
+2025-12-12,Snacks,Fried,320,342,false,false,false,22.1,0.0,91.228346,82.304292,6.726038,2.198016,synthetic
+2025-12-12,Dinner,Rice-based,585,624,false,false,false,22.1,0.0,279.622992,247.662589,21.575359,10.385044,synthetic
+2025-12-13,Breakfast,Light,444,472,false,false,false,29.8,0.0,155.153977,134.391993,13.222155,7.539829,synthetic
+2025-12-13,Lunch,South Indian,683,645,false,false,false,29.8,0.0,342.597524,303.404209,28.436758,10.756557,synthetic
+2025-12-13,Snacks,Beverage and snack,323,312,false,false,false,29.8,0.0,85.144658,72.058597,6.371150,6.714911,synthetic
+2025-12-13,Dinner,Mixed,612,622,false,false,false,29.8,0.0,347.566903,304.740348,20.620593,22.205962,synthetic
+2025-12-14,Breakfast,Indian,290,290,true,false,false,32.7,0.0,98.413161,90.784436,4.611658,3.017067,synthetic
+2025-12-14,Lunch,Mixed,441,401,true,false,false,32.7,0.0,237.313622,205.618265,18.679261,13.016096,synthetic
+2025-12-14,Snacks,Fried,200,189,true,false,false,32.7,0.0,44.345305,38.715694,3.387746,2.241865,synthetic
+2025-12-14,Dinner,Mixed,372,399,true,false,false,32.7,0.0,230.789624,195.502965,23.315532,11.971127,synthetic
+2025-12-15,Breakfast,Light,77,71,false,true,false,30.6,21.0,24.981184,21.433735,2.180534,1.366915,synthetic
+2025-12-15,Lunch,Mixed,120,126,false,true,false,30.6,21.0,70.076068,64.885183,3.501013,1.689872,synthetic
+2025-12-15,Snacks,Beverage and snack,53,51,false,true,false,30.6,21.0,11.586946,10.043193,0.877041,0.666712,synthetic
+2025-12-15,Dinner,North Indian,105,101,false,true,false,30.6,21.0,51.684075,46.905129,2.767069,2.011877,synthetic
+2025-12-16,Breakfast,Indian,281,265,false,false,false,31.3,18.4,90.447597,85.133852,2.764285,2.549460,synthetic
+2025-12-16,Lunch,Rice-based,455,478,false,false,false,31.3,18.4,270.171514,231.118012,17.658316,21.395186,synthetic
+2025-12-16,Snacks,Beverage and snack,201,189,false,false,false,31.3,18.4,46.418500,41.476762,3.690843,1.250895,synthetic
+2025-12-16,Dinner,South Indian,378,376,false,false,false,31.3,18.4,174.471538,151.774777,12.542035,10.154726,synthetic
+2025-12-17,Breakfast,Continental,273,297,false,false,false,20.5,0.0,98.182385,85.032399,10.200558,2.949428,synthetic
+2025-12-17,Lunch,Rice-based,425,449,false,false,false,20.5,0.0,244.551965,212.921668,19.558440,12.071857,synthetic
+2025-12-17,Snacks,Beverage and snack,205,192,false,false,false,20.5,0.0,50.654679,46.582368,2.378792,1.693519,synthetic
+2025-12-17,Dinner,North Indian,369,375,false,false,false,20.5,0.0,192.595624,174.096801,11.568027,6.930796,synthetic
+2025-12-18,Breakfast,Light,298,326,false,false,false,28.7,0.0,124.318604,111.070039,9.837946,3.410619,synthetic
+2025-12-18,Lunch,North Indian,478,497,false,false,false,28.7,0.0,299.548253,277.387716,16.736407,5.424130,synthetic
+2025-12-18,Snacks,Savory,213,229,false,false,false,28.7,0.0,57.654605,48.375579,4.617884,4.661142,synthetic
+2025-12-18,Dinner,South Indian,410,435,false,false,false,28.7,0.0,184.153163,172.084615,8.803297,3.265251,synthetic
+2025-12-19,Breakfast,Indian,440,416,false,false,false,20.0,0.0,141.749594,119.972712,12.301967,9.474915,synthetic
+2025-12-19,Lunch,South Indian,671,662,false,false,false,20.0,0.0,416.419503,352.397518,46.698361,17.323624,synthetic
+2025-12-19,Snacks,Beverage and snack,313,305,false,false,false,20.0,0.0,73.694038,67.213744,3.655720,2.824574,synthetic
+2025-12-19,Dinner,North Indian,593,636,false,false,false,20.0,0.0,310.182892,259.470958,38.908560,11.803374,synthetic
+2025-12-20,Breakfast,Continental,250,249,false,false,false,34.1,11.6,88.204662,75.856540,6.612495,5.735627,synthetic
+2025-12-20,Lunch,South Indian,386,367,false,false,false,34.1,11.6,185.109057,172.905643,5.663877,6.539537,synthetic
+2025-12-20,Snacks,Savory,180,162,false,false,false,34.1,11.6,39.711177,37.354327,1.105444,1.251406,synthetic
+2025-12-20,Dinner,Mixed,335,353,false,false,false,34.1,11.6,181.999357,156.627049,18.263116,7.109192,synthetic
+2025-12-21,Breakfast,Indian,532,559,false,false,false,19.1,14.2,186.466933,165.380156,12.491957,8.594820,synthetic
+2025-12-21,Lunch,Mixed,826,768,false,false,false,19.1,14.2,419.354443,349.908355,43.283628,26.162460,synthetic
+2025-12-21,Snacks,Fried,390,363,false,false,false,19.1,14.2,98.167496,92.546173,3.764274,1.857049,synthetic
+2025-12-21,Dinner,North Indian,701,679,false,false,false,19.1,14.2,342.539767,321.541058,10.349970,10.648739,synthetic
+2025-12-22,Breakfast,Light,437,476,false,false,false,24.5,0.0,171.142563,147.095061,17.568048,6.479454,synthetic
+2025-12-22,Lunch,North Indian,699,666,false,false,false,24.5,0.0,402.468027,352.240772,22.617056,27.610199,synthetic
+2025-12-22,Snacks,Fried,317,294,false,false,false,24.5,0.0,63.980879,59.982059,2.440403,1.558417,synthetic
+2025-12-22,Dinner,North Indian,596,638,false,false,false,24.5,0.0,315.899477,290.049230,11.750195,14.100052,synthetic
+2025-12-23,Breakfast,Continental,434,436,false,false,false,31.3,0.0,163.235659,149.789449,7.065322,6.380888,synthetic
+2025-12-23,Lunch,North Indian,699,693,false,false,false,31.3,0.0,399.368481,369.026007,22.323758,8.018716,synthetic
+2025-12-23,Snacks,Savory,327,314,false,false,false,31.3,0.0,86.134572,71.863658,8.483561,5.787353,synthetic
+2025-12-23,Dinner,Rice-based,604,590,false,false,false,31.3,0.0,281.246557,235.774623,27.817697,17.654237,synthetic
+2025-12-24,Breakfast,Indian,598,563,false,false,false,25.4,10.9,193.049328,180.067799,8.424883,4.556646,synthetic
+2025-12-24,Lunch,North Indian,950,913,false,false,false,25.4,10.9,473.445598,432.116165,31.014420,10.315013,synthetic
+2025-12-24,Snacks,Savory,432,433,false,false,false,25.4,10.9,98.991933,87.469242,6.691754,4.830937,synthetic
+2025-12-24,Dinner,North Indian,833,828,false,false,false,25.4,10.9,464.215067,415.273519,26.534151,22.407397,synthetic
+2025-12-25,Breakfast,Indian,523,527,false,false,false,31.5,0.0,190.471161,164.540682,13.863320,12.067159,synthetic
+2025-12-25,Lunch,North Indian,810,821,false,false,false,31.5,0.0,419.175850,391.574033,17.593638,10.008179,synthetic
+2025-12-25,Snacks,Fried,367,337,false,false,false,31.5,0.0,83.422060,70.292480,7.354498,5.775082,synthetic
+2025-12-25,Dinner,North Indian,701,653,false,false,false,31.5,0.0,321.664948,288.556119,22.165045,10.943784,synthetic
+2025-12-26,Breakfast,Indian,427,446,true,false,false,25.2,0.0,171.435185,158.393821,5.968858,7.072506,synthetic
+2025-12-26,Lunch,North Indian,643,649,true,false,false,25.2,0.0,327.069448,295.477972,21.215313,10.376163,synthetic
+2025-12-26,Snacks,Savory,301,295,true,false,false,25.2,0.0,66.678929,57.881715,6.204789,2.592425,synthetic
+2025-12-26,Dinner,Rice-based,591,532,true,false,false,25.2,0.0,270.815107,239.404244,21.594215,9.816648,synthetic
+2025-12-27,Breakfast,Continental,532,528,false,false,false,35.9,0.0,198.841907,169.286969,14.581909,14.973029,synthetic
+2025-12-27,Lunch,North Indian,828,752,false,false,false,35.9,0.0,423.747485,355.317106,47.321704,21.108675,synthetic
+2025-12-27,Snacks,Beverage and snack,367,363,false,false,false,35.9,0.0,99.817900,83.360850,8.367726,8.089324,synthetic
+2025-12-27,Dinner,South Indian,707,682,false,false,false,35.9,0.0,338.387668,296.958857,25.266092,16.162719,synthetic
+2025-12-28,Breakfast,Indian,442,476,false,false,false,22.9,0.0,158.554474,143.047956,7.801969,7.704549,synthetic
+2025-12-28,Lunch,Rice-based,685,664,false,false,false,22.9,0.0,369.631792,337.914043,16.743177,14.974572,synthetic
+2025-12-28,Snacks,Beverage and snack,322,325,false,false,false,22.9,0.0,82.026798,73.400576,6.157198,2.469024,synthetic
+2025-12-28,Dinner,South Indian,591,595,false,false,false,22.9,0.0,308.693909,284.385749,11.233393,13.074767,synthetic
+2025-12-29,Breakfast,Indian,362,394,true,false,false,32.2,0.0,147.045053,134.041764,6.679524,6.323765,synthetic
+2025-12-29,Lunch,South Indian,564,610,true,false,false,32.2,0.0,364.810299,319.728220,23.589187,21.492892,synthetic
+2025-12-29,Snacks,Fried,264,241,true,false,false,32.2,0.0,63.716762,54.239311,6.101197,3.376254,synthetic
+2025-12-29,Dinner,Mixed,497,461,true,false,false,32.2,0.0,205.668853,187.132622,13.516236,5.019995,synthetic
+2025-12-30,Breakfast,Light,601,613,false,false,false,31.9,0.0,213.709493,180.711028,16.575556,16.422909,synthetic
+2025-12-30,Lunch,Mixed,886,962,false,false,false,31.9,0.0,597.450865,505.461975,51.636983,40.351907,synthetic
+2025-12-30,Snacks,Savory,432,414,false,false,false,31.9,0.0,104.174431,89.106065,8.572616,6.495750,synthetic
+2025-12-30,Dinner,North Indian,818,750,false,false,false,31.9,0.0,381.057974,334.108028,34.343836,12.606110,synthetic
+2025-12-31,Breakfast,Light,328,317,false,false,false,33.5,0.0,127.043639,108.966856,11.459330,6.617453,synthetic
+2025-12-31,Lunch,North Indian,514,512,false,false,false,33.5,0.0,297.583000,263.213483,24.302894,10.066623,synthetic
+2025-12-31,Snacks,Savory,239,231,false,false,false,33.5,0.0,64.521368,56.358939,4.537601,3.624828,synthetic
+2025-12-31,Dinner,North Indian,460,444,false,false,false,33.5,0.0,217.027121,185.165560,21.883635,9.977926,synthetic

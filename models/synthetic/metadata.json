@@ -1,0 +1,200 @@
+{
+  "result_label": "synthetic-data model results; not real-world accuracy",
+  "target_variable": "consumed_kg",
+  "target_type": "continuous regression",
+  "feature_list": [
+    "expected_students",
+    "day_of_week",
+    "month",
+    "temperature_c",
+    "rainfall_mm",
+    "exam_day",
+    "holiday",
+    "special_event",
+    "meal_period"
+  ],
+  "raw_prediction_inputs": [
+    "date",
+    "expected_students",
+    "meal_period",
+    "exam_day",
+    "holiday",
+    "special_event",
+    "temperature_c",
+    "rainfall_mm"
+  ],
+  "supported_input_ranges": {
+    "expected_students": {
+      "min": 44,
+      "max": 986
+    }
+  },
+  "attendance_range_note": "The supported expected_students interval is observed in the model fit rows (train + validation); it is derived from synthetic data and is not a real campus capacity. Test error by attendance band is descriptive only; within/outside counts distinguish observed support from test-set extrapolation.",
+  "forbidden_features": [
+    "actual_students",
+    "consumed_kg",
+    "discarded_waste_kg",
+    "edible_leftover_kg",
+    "prepared_kg"
+  ],
+  "dataset_source": "data\\synthetic\\mess_food_synthetic.csv",
+  "dataset_status": "synthetic",
+  "random_seed": 395,
+  "split_proportions_by_distinct_date": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "split_boundaries": {
+    "train": {
+      "start": "2025-01-01",
+      "end": "2025-09-12",
+      "dates": 255,
+      "rows": 1020
+    },
+    "validation": {
+      "start": "2025-09-13",
+      "end": "2025-11-06",
+      "dates": 55,
+      "rows": 220
+    },
+    "test": {
+      "start": "2025-11-07",
+      "end": "2025-12-31",
+      "dates": 55,
+      "rows": 220
+    }
+  },
+  "selection_metric": "validation MAE (lower is better)",
+  "validation_model_comparison": [
+    {
+      "model": "RandomForestRegressor",
+      "train_mae": 6.950327596268948,
+      "train_rmse": 10.269222312952305,
+      "train_r2": 0.9920344614182335,
+      "validation_mae": 13.388361877927201,
+      "validation_rmse": 18.24422016237406,
+      "validation_r2": 0.974548715370696,
+      "hyperparameters": "{\"bootstrap\": true, \"ccp_alpha\": 0.0, \"criterion\": \"squared_error\", \"max_depth\": null, \"max_features\": 1.0, \"max_leaf_nodes\": null, \"max_samples\": null, \"min_impurity_decrease\": 0.0, \"min_samples_leaf\": 2, \"min_samples_split\": 2, \"min_weight_fraction_leaf\": 0.0, \"monotonic_cst\": null, \"n_estimators\": 200, \"n_jobs\": -1, \"oob_score\": false, \"random_state\": 395, \"verbose\": 0, \"warm_start\": false}"
+    },
+    {
+      "model": "HistGradientBoostingRegressor",
+      "train_mae": 8.41839578303798,
+      "train_rmse": 12.009568037864197,
+      "train_r2": 0.9891058134498638,
+      "validation_mae": 13.899083983761251,
+      "validation_rmse": 18.99481215702673,
+      "validation_r2": 0.9724114354083554,
+      "hyperparameters": "{\"categorical_features\": \"from_dtype\", \"early_stopping\": \"auto\", \"interaction_cst\": null, \"l2_regularization\": 1.0, \"learning_rate\": 0.08, \"loss\": \"squared_error\", \"max_bins\": 255, \"max_depth\": null, \"max_features\": 1.0, \"max_iter\": 120, \"max_leaf_nodes\": 31, \"min_samples_leaf\": 20, \"monotonic_cst\": null, \"n_iter_no_change\": 10, \"quantile\": null, \"random_state\": 395, \"scoring\": \"loss\", \"tol\": 1e-07, \"validation_fraction\": 0.1, \"verbose\": 0, \"warm_start\": false}"
+    },
+    {
+      "model": "DecisionTreeRegressor",
+      "train_mae": 8.79128432700747,
+      "train_rmse": 12.743536145766509,
+      "train_r2": 0.9877335203069989,
+      "validation_mae": 15.643904843116886,
+      "validation_rmse": 21.22600096770091,
+      "validation_r2": 0.9655495056443006,
+      "hyperparameters": "{\"ccp_alpha\": 0.0, \"criterion\": \"squared_error\", \"max_depth\": null, \"max_features\": null, \"max_leaf_nodes\": null, \"min_impurity_decrease\": 0.0, \"min_samples_leaf\": 4, \"min_samples_split\": 2, \"min_weight_fraction_leaf\": 0.0, \"monotonic_cst\": null, \"random_state\": 395, \"splitter\": \"best\"}"
+    },
+    {
+      "model": "LinearRegression",
+      "train_mae": 17.614677098960332,
+      "train_rmse": 22.548912169727277,
+      "train_r2": 0.9615946945144469,
+      "validation_mae": 16.83359348540449,
+      "validation_rmse": 20.57758207699975,
+      "validation_r2": 0.9676221665943392,
+      "hyperparameters": "{\"copy_X\": true, \"fit_intercept\": true, \"n_jobs\": null, \"positive\": false, \"tol\": 1e-06}"
+    },
+    {
+      "model": "DummyRegressor",
+      "train_mae": 97.7542745148443,
+      "train_rmse": 115.06148717881331,
+      "train_r2": 0.0,
+      "validation_mae": 97.79302872433156,
+      "validation_rmse": 114.36544256856895,
+      "validation_r2": -0.00011220848152593277,
+      "hyperparameters": "{\"constant\": null, \"quantile\": null, \"strategy\": \"mean\"}"
+    }
+  ],
+  "selected_model": "RandomForestRegressor",
+  "selected_model_refit": "train + validation dates only; test dates excluded",
+  "test_evaluation_started_after_selection": "2025-11-07",
+  "final_test_metrics": {
+    "mae": 15.716548260887954,
+    "rmse": 21.98403653812732,
+    "r2": 0.9632080595342651
+  },
+  "test_metrics_by_expected_students_band": [
+    {
+      "expected_students_band": "0-250",
+      "records": 25,
+      "within_training_range_records": 25,
+      "outside_training_range_records": 0,
+      "within_training_range_metrics": {
+        "mae": 4.036758083297932,
+        "rmse": 5.022511423597839,
+        "r2": 0.8808951033963841
+      },
+      "mae": 4.036758083297932,
+      "rmse": 5.022511423597839,
+      "r2": 0.8808951033963841
+    },
+    {
+      "expected_students_band": "251-500",
+      "records": 108,
+      "within_training_range_records": 108,
+      "outside_training_range_records": 0,
+      "within_training_range_metrics": {
+        "mae": 11.065416716481229,
+        "rmse": 14.479565902617129,
+        "r2": 0.9318700635314511
+      },
+      "mae": 11.065416716481229,
+      "rmse": 14.479565902617129,
+      "r2": 0.9318700635314511
+    },
+    {
+      "expected_students_band": "501-750",
+      "records": 67,
+      "within_training_range_records": 67,
+      "outside_training_range_records": 0,
+      "within_training_range_metrics": {
+        "mae": 21.408924312823252,
+        "rmse": 26.723810769260794,
+        "r2": 0.809779141424442
+      },
+      "mae": 21.408924312823252,
+      "rmse": 26.723810769260794,
+      "r2": 0.809779141424442
+    },
+    {
+      "expected_students_band": "751-1000",
+      "records": 20,
+      "within_training_range_records": 19,
+      "outside_training_range_records": 1,
+      "within_training_range_metrics": {
+        "mae": 35.61858253530424,
+        "rmse": 41.45521590775981,
+        "r2": 0.4075685032747174
+      },
+      "mae": 36.36293654868854,
+      "rmse": 41.95413303143684,
+      "r2": 0.45512088826906116
+    }
+  ],
+  "metrics_note": "MAE and RMSE are kg; R2 is unitless. All values describe synthetic data only.",
+  "limitations": [
+    "The dataset is generated from assumptions and does not establish real-world predictive accuracy.",
+    "Actual attendance is a major latent driver in the generator and is intentionally excluded as unavailable before the meal.",
+    "menu_category remains in the synthetic source data and affects its target formula, but a validation-only ablation showed only a 0.297 kg Random Forest MAE change; it is omitted from model inputs, so this effect contributes residual uncertainty.",
+    "Weather inputs must be replaced by genuine forecast values available at prediction time for a real deployment.",
+    "One synthetic year is too limited to establish season-to-season robustness."
+  ],
+  "artifacts": {
+    "selected_pipeline": "models\\synthetic\\selected_model.joblib",
+    "comparison_csv": "outputs\\synthetic\\validation_model_comparison.csv",
+    "test_predictions_csv": "outputs\\synthetic\\selected_test_predictions.csv"
+  }
+}

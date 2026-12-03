@@ -1,0 +1,50 @@
+{
+  "experiment_id": "20261021T153940202843Z_DummyRegressor_161b0ab5ee",
+  "status": "completed",
+  "result_label": "synthetic-data experiment; not real-world accuracy",
+  "configuration": {
+    "model": "DummyRegressor",
+    "parameters": {},
+    "random_seed": 395,
+    "dataset_source": "D:\\ML Projects\\cse 395\\MessFoodPrediction\\data\\synthetic\\mess_food_synthetic.csv",
+    "dataset_status": "synthetic"
+  },
+  "features": [
+    "expected_students",
+    "day_of_week",
+    "month",
+    "temperature_c",
+    "rainfall_mm",
+    "exam_day",
+    "holiday",
+    "special_event",
+    "meal_period",
+    "menu_category"
+  ],
+  "target": "consumed_kg",
+  "train_boundaries": {
+    "start": "2025-01-01",
+    "end": "2025-09-12",
+    "dates": 255,
+    "rows": 1020
+  },
+  "validation_boundaries": {
+    "start": "2025-09-13",
+    "end": "2025-11-06",
+    "dates": 55,
+    "rows": 220
+  },
+  "test_set_used": false,
+  "training_metrics": {
+    "mae": 90.49181605723182,
+    "rmse": 98.98954452316,
+    "r2": 0.0
+  },
+  "validation_metrics": {
+    "mae": 92.69901245951871,
+    "rmse": 100.38694243547128,
+    "r2": -1.6548004837746433e-05
+  },
+  "pipeline_artifact": "20261021T153940202843Z_DummyRegressor_161b0ab5ee.joblib",
+  "limitation": "One synthetic split measures behavior against generated assumptions, not operational accuracy."
+}

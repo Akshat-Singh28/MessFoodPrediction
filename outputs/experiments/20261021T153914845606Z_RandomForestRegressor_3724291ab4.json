@@ -1,0 +1,54 @@
+{
+  "experiment_id": "20261021T153914845606Z_RandomForestRegressor_3724291ab4",
+  "status": "completed",
+  "result_label": "synthetic-data experiment; not real-world accuracy",
+  "configuration": {
+    "model": "RandomForestRegressor",
+    "parameters": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "min_samples_leaf": 2
+    },
+    "random_seed": 395,
+    "dataset_source": "D:\\ML Projects\\cse 395\\MessFoodPrediction\\data\\synthetic\\mess_food_synthetic.csv",
+    "dataset_status": "synthetic"
+  },
+  "features": [
+    "expected_students",
+    "day_of_week",
+    "month",
+    "temperature_c",
+    "rainfall_mm",
+    "exam_day",
+    "holiday",
+    "special_event",
+    "meal_period",
+    "menu_category"
+  ],
+  "target": "consumed_kg",
+  "train_boundaries": {
+    "start": "2025-01-01",
+    "end": "2025-09-12",
+    "dates": 255,
+    "rows": 1020
+  },
+  "validation_boundaries": {
+    "start": "2025-09-13",
+    "end": "2025-11-06",
+    "dates": 55,
+    "rows": 220
+  },
+  "test_set_used": false,
+  "training_metrics": {
+    "mae": 6.440369871951171,
+    "rmse": 9.226281667806365,
+    "r2": 0.991312901095724
+  },
+  "validation_metrics": {
+    "mae": 12.935043720588498,
+    "rmse": 17.487841252046465,
+    "r2": 0.9696523450446153
+  },
+  "pipeline_artifact": "20261021T153914845606Z_RandomForestRegressor_3724291ab4.joblib",
+  "limitation": "One synthetic split measures behavior against generated assumptions, not operational accuracy."
+}

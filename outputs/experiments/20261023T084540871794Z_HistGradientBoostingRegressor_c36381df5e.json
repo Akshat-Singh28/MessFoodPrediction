@@ -1,0 +1,52 @@
+{
+  "experiment_id": "20261023T084540871794Z_HistGradientBoostingRegressor_c36381df5e",
+  "status": "completed",
+  "result_label": "synthetic-data experiment; not real-world accuracy",
+  "configuration": {
+    "model": "HistGradientBoostingRegressor",
+    "parameters": {
+      "max_iter": 120,
+      "learning_rate": 0.08
+    },
+    "random_seed": 395,
+    "dataset_source": "D:\\ML Projects\\cse 395\\MessFoodPrediction\\data\\synthetic\\mess_food_synthetic.csv",
+    "dataset_status": "synthetic"
+  },
+  "features": [
+    "expected_students",
+    "day_of_week",
+    "month",
+    "temperature_c",
+    "rainfall_mm",
+    "exam_day",
+    "holiday",
+    "special_event",
+    "meal_period"
+  ],
+  "target": "consumed_kg",
+  "train_boundaries": {
+    "start": "2025-01-01",
+    "end": "2025-09-12",
+    "dates": 255,
+    "rows": 1020
+  },
+  "validation_boundaries": {
+    "start": "2025-09-13",
+    "end": "2025-11-06",
+    "dates": 55,
+    "rows": 220
+  },
+  "test_set_used": false,
+  "training_metrics": {
+    "mae": 8.41839578303798,
+    "rmse": 12.009568037864197,
+    "r2": 0.9891058134498638
+  },
+  "validation_metrics": {
+    "mae": 13.899083983761251,
+    "rmse": 18.99481215702673,
+    "r2": 0.9724114354083554
+  },
+  "pipeline_artifact": "20261023T084540871794Z_HistGradientBoostingRegressor_c36381df5e.joblib",
+  "limitation": "One synthetic split measures behavior against generated assumptions, not operational accuracy."
+}

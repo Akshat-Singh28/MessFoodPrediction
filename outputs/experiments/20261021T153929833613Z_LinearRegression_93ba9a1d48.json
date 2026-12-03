@@ -1,0 +1,52 @@
+{
+  "experiment_id": "20261021T153929833613Z_LinearRegression_93ba9a1d48",
+  "status": "completed",
+  "result_label": "synthetic-data experiment; not real-world accuracy",
+  "configuration": {
+    "model": "LinearRegression",
+    "parameters": {
+      "fit_intercept": true
+    },
+    "random_seed": 395,
+    "dataset_source": "D:\\ML Projects\\cse 395\\MessFoodPrediction\\data\\synthetic\\mess_food_synthetic.csv",
+    "dataset_status": "synthetic"
+  },
+  "features": [
+    "expected_students",
+    "day_of_week",
+    "month",
+    "temperature_c",
+    "rainfall_mm",
+    "exam_day",
+    "holiday",
+    "special_event",
+    "meal_period",
+    "menu_category"
+  ],
+  "target": "consumed_kg",
+  "train_boundaries": {
+    "start": "2025-01-01",
+    "end": "2025-09-12",
+    "dates": 255,
+    "rows": 1020
+  },
+  "validation_boundaries": {
+    "start": "2025-09-13",
+    "end": "2025-11-06",
+    "dates": 55,
+    "rows": 220
+  },
+  "test_set_used": false,
+  "training_metrics": {
+    "mae": 13.437648100740974,
+    "rmse": 17.694485149928415,
+    "r2": 0.9680480616638202
+  },
+  "validation_metrics": {
+    "mae": 13.247406904712204,
+    "rmse": 17.560007159309613,
+    "r2": 0.9694013609670226
+  },
+  "pipeline_artifact": "20261021T153929833613Z_LinearRegression_93ba9a1d48.joblib",
+  "limitation": "One synthetic split measures behavior against generated assumptions, not operational accuracy."
+}
